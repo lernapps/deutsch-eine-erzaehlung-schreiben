@@ -165,9 +165,9 @@ Beim **Nacherzählen** gibst du eine Geschichte weiter, die es schon gibt.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Mutter kochte Brei, bis die ganze Straße voll war. Danach ging das Mädchen in den Wald und bekam den Topf. – Die Reihenfolge ist vertauscht: Erst kommt der Topf, dann die Not.
   - ✗ Das Mädchen bekam den Topf. Die Mutter kochte allein, und die Nachbarn halfen ihr, den Topf anzuhalten. – Die Hilfe der Nachbarn ist erfunden und ändert die Handlung.
-  - ✓ Das Mädchen bekam im Wald den Topf. Die Mutter kochte allein, und Brei füllte die Stadt, bis das Kind „steh“ rief. – Reihenfolge und Ereignisse stimmen, die Wörter sind eigene.
+  - ✓ Das Mädchen bekam im Wald den Topf. Die Mutter kannte das Wort zum Aufhören nicht, und Brei füllte die Stadt, bis das Kind „steh“ rief. – Reihenfolge und Ereignisse stimmen, die Wörter sind eigene.
   - ✗ Das Mädchen ging in den Wald und traf eine alte Frau. Die beiden redeten lange über das Wetter und die Bäume. – Das Wichtigste fehlt: der Topf und die Not.
-- Lösung: Das Mädchen bekam im Wald den Topf. Die Mutter kochte allein, und Brei füllte die Stadt, bis das Kind „steh“ rief.
+- Lösung: Das Mädchen bekam im Wald den Topf. Die Mutter kannte das Wort zum Aufhören nicht, und Brei füllte die Stadt, bis das Kind „steh“ rief.
 - Erklärung: Eine Nacherzählung behält, was für die Handlung wichtig ist, in der richtigen Reihenfolge.
 - Link: [../?via=tutor#nacherzaehlung](../?via=tutor#nacherzaehlung)
 

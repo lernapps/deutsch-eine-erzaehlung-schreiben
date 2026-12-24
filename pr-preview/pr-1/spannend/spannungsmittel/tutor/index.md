@@ -161,7 +161,7 @@ Eine ganze Geschichte:
 
 ### Aufgabe wo-kurz
 
-- Aufgabe: An Stelle 5 werden die Sätze plötzlich ganz kurz. An welcher Stelle der Kurve sind wir?
+- Aufgabe: An Stelle 5 werden die Sätze plötzlich ganz kurz. In welchem Teil der Kurve sind wir?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ in der Einleitung – Die Einleitung ist Stelle 1: ruhig und ohne Problem.

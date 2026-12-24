@@ -45,7 +45,7 @@ Eine Geschichte aus der Sicht einer Figur erzählen, die nur weiß, was sie wiss
 
 ### Die Mutter erzählt
 
-So steht es im Märchen über die **Mutter**. Danach erzählt sie selbst und sagt „ich“.
+So steht es im Märchen über die **Mutter**. Erzählt sie selbst davon, sagt sie „ich“.
 
 > Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht.
 >

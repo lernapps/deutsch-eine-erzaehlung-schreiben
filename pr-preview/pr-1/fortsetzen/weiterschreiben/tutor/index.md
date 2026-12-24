@@ -127,7 +127,7 @@ Deine ganze **Erzähl-Checkliste**:
 
 - Aufgabe: Tom erzählt, was unten geschah. Bring seine Sätze in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Ich kletterte die Sprossen hinunter, nur ganz kurz, dachte ich., 2. Unten rutschte ich aus, und meine Füße fanden die Leiter nicht mehr., 3. Ich tastete im Dunkeln umher und stieß gegen Blech, dass es klapperte., 4. Da fiel von oben Licht auf mich, und ich hörte Pia meinen Namen rufen.
+- Lösung: 1. Ich stieg die Leiter hinunter., 2. Unten rutschte ich aus., 3. Im Dunkeln stieß ich gegen Blech., 4. Da rief oben Pia mit der Lampe.
 - Erklärung: Hinunter, ausrutschen, im Dunkeln suchen, gefunden werden: So wächst die Spannung und löst sich.
 - Tipp der App: Frag bei jedem Satz: Wo ist Tom gerade, und was muss vorher geschehen sein?
 - Link: [../?via=tutor#fortsetzung-ordnen](../?via=tutor#fortsetzung-ordnen)
@@ -173,7 +173,7 @@ Deine ganze **Erzähl-Checkliste**:
 
 ### Aufgabe eigene-geschichte
 
-- Aufgabe: Zum Abschluss: Hol deinen Plan von der Seite „Die Kurve prüfen“ (oder plane neu) und schreib daraus deine ganze Geschichte. Überarbeite sie danach mit den Fragen 1 bis 3.
+- Aufgabe: Zum Abschluss: Nimm den eigenen Plan, den du auf der Seite „Die Kurve prüfen“ unter „Jetzt du“ gemacht hast, oder mach einen neuen in Stichworten. Schreib daraus deine ganze Geschichte. Überarbeite sie danach mit den Fragen 1 bis 3.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Die Geschichte hat Einleitung, Hauptteil mit Höhepunkt und Schluss. Quelle: [/aufbau/erzaehlkurve/#regel](../../../aufbau/erzaehlkurve/#regel)

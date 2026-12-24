@@ -55,22 +55,22 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ### Kapitel „Erzählen nach Vorgaben“
 
-- keine Selbsteinschätzung
-- „Reizwörter“ · nicht abgefragt
-- „Bilder und Erzählkern“ · nicht abgefragt
+- Selbsteinschätzung des Kapitels
+- „Reizwörter“ · Aufgaben A11, A12
+- „Bilder und Erzählkern“ · Aufgaben A13, A14
 
 ### Kapitel „Nacherzählen“
 
 - Selbsteinschätzung des Kapitels
-- „Nach einer Vorlage erzählen“ · Aufgaben A11, A12
-- „Aus anderer Sicht erzählen“ · Aufgaben A13, A14
+- „Nach einer Vorlage erzählen“ · Aufgaben A15, A16
+- „Aus anderer Sicht erzählen“ · Aufgaben A17, A18
 
 ### Kapitel „Fortsetzen und umschreiben“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Leerstellen füllen“ · Aufgaben A15, A16
-- „Weiterschreiben und umschreiben“ · Aufgaben A17, A18
+- „Leerstellen füllen“ · Aufgaben A19, A20
+- „Weiterschreiben und umschreiben“ · Aufgaben A21, A22
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
@@ -84,11 +84,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A8: Aufgabe verzoegern der Seite „Spannungsmittel“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe vier-hilfen der Seite „Den Höhepunkt dehnen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A10: Aufgabe lebendiger der Seite „Den Höhepunkt dehnen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A11: Aufgabe brei-legen der Seite „Nach einer Vorlage erzählen“
-- A12: Aufgabe vergangenheit der Seite „Nach einer Vorlage erzählen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A13: Aufgabe wissen der Seite „Aus anderer Sicht erzählen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A14: Aufgabe wer-spricht der Seite „Aus anderer Sicht erzählen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A15: Aufgabe sicher der Seite „Leerstellen füllen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A16: Aufgabe gedanken-augenblick der Seite „Leerstellen füllen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A17: Aufgabe beleg der Seite „Weiterschreiben und umschreiben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A18: Aufgabe fortsetzung der Seite „Weiterschreiben und umschreiben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe tragend der Seite „Reizwörter“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A12: Aufgabe traegt-nicht der Seite „Reizwörter“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A13: Aufgabe bilder-ordnen der Seite „Bilder und Erzählkern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A14: Aufgabe dazwischen der Seite „Bilder und Erzählkern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe brei-legen der Seite „Nach einer Vorlage erzählen“
+- A16: Aufgabe vergangenheit der Seite „Nach einer Vorlage erzählen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe wissen der Seite „Aus anderer Sicht erzählen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A18: Aufgabe wer-spricht der Seite „Aus anderer Sicht erzählen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A19: Aufgabe sicher der Seite „Leerstellen füllen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A20: Aufgabe gedanken-augenblick der Seite „Leerstellen füllen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A21: Aufgabe beleg der Seite „Weiterschreiben und umschreiben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A22: Aufgabe fortsetzung der Seite „Weiterschreiben und umschreiben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

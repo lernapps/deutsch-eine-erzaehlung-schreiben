@@ -134,11 +134,11 @@ Deine **Erzähl-Checkliste**, Frage 2: Steigt die Spannung bis zum Höhepunkt, m
 
 ### Aufgabe rede
 
-- Aufgabe: Am Höhepunkt ruft jemand etwas. Welcher Satz mit eingeschobenem Begleitsatz ist richtig?
+- Aufgabe: Am Höhepunkt ruft jemand etwas. In welchem Satz steht der Begleitsatz in der Mitte, und alle Zeichen stimmen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Halt, rief Sara, die Brücke ist morsch!“ – Hier steht der Begleitsatz mit in den Anführungszeichen. Schließ die Rede vor ihm und öffne sie danach wieder.
-  - ✓ „Halt“, rief Sara, „die Brücke ist morsch!“ – Die Rede ist zweimal eingeschlossen, der Begleitsatz steht zwischen zwei Kommas.
+  - ✓ „Halt“, rief Sara, „die Brücke ist morsch!“ – Beide Teile der Rede haben eigene Anführungszeichen, der Begleitsatz steht zwischen zwei Kommas.
   - ✗ „Halt“ rief Sara „die Brücke ist morsch!“ – Vor und nach dem Begleitsatz fehlen die Kommas.
   - ✗ „Halt,“ rief Sara, „die Brücke ist morsch!“ – Das erste Komma steht hinter dem schließenden Anführungszeichen, nicht davor.
 - Lösung: „Halt“, rief Sara, „die Brücke ist morsch!“

@@ -53,13 +53,15 @@ Verben aus den Wortfeldern gehen und sagen passend zur Stimmung wählen.
 
 Ein **Wortfeld** sind Wörter mit ähnlicher Bedeutung. Frag dich zuerst: Wie fühlt sich die Figur, und wie soll die Stelle klingen? Wähle dann das Verb.
 
-*Schwere Wörter:* wispern, raunen: ganz leise sprechen · verkünden: feierlich mitteilen · prahlen: angeben · stolzieren: stolz und steif gehen.
+*Schwere Wörter:* wispern, raunen: ganz leise sprechen · verkünden: feierlich mitteilen · prahlen: angeben · stolzieren: stolz und steif gehen · tappen: unsicher und leise gehen · schlurfen: die Füße nachziehen · poltern: laut lärmen · bummeln: langsam spazieren · flehen: dringend bitten · hauchen: fast ohne Ton sprechen · murren, maulen: unzufrieden reden · stammeln: stockend sprechen.
 
 Wortfeld gehen:
 - So fühlt es sich an | Verben
 - leise, vorsichtig | schleichen, tappen, huschen
 - eilig | rennen, flitzen, stürmen
 - müde, traurig | trotten, schlurfen
+- wütend | stapfen
+- gemütlich | schlendern, bummeln
 - fröhlich | hüpfen, tänzeln
 
 Wortfeld sagen:
@@ -68,6 +70,8 @@ Wortfeld sagen:
 - laut | rufen, brüllen, schreien
 - ängstlich | stammeln, stottern
 - genervt | murren, maulen, stöhnen
+- bittend | flehen, betteln
+- für sich | murmeln
 - fröhlich | jubeln, lachen
 
 **Merke: Nicht übertreiben**

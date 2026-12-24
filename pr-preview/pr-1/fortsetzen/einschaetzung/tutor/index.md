@@ -55,7 +55,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ### Kapitel „Erzählen nach Vorgaben“
 
-- keine Selbsteinschätzung
+- Selbsteinschätzung des Kapitels
 - „Reizwörter“
 - „Bilder und Erzählkern“
 
