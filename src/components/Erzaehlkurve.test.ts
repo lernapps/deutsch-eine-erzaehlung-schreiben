@@ -59,10 +59,10 @@ const offen: Geschichte = {
 const texte: Props["texte"] = {
   aufgabe: "Leg {titel} auf die Kurve.",
   zonen: [
-    { id: "einleitung", name: "Einleitung", frage: "Stellt es jemanden vor?" },
+    { id: "einleitung", name: "Einleitung", frage: "Wer, wann, wo?" },
     { id: "spannungsaufbau", name: "Spannungsaufbau", frage: "Wird das Problem größer?" },
     { id: "hoehepunkt", name: "Höhepunkt", frage: "Entscheidet es sich hier?" },
-    { id: "schluss", name: "Schluss", frage: "Löst es sich?" },
+    { id: "schluss", name: "Schluss", frage: "Wie endet die Geschichte?" },
   ],
   vorrat: "Abschnitte",
   zone: "{n} {zone}, {anzahl} Karten",
@@ -119,7 +119,7 @@ test("planen: jedes Wort liegt, genau ein Höhepunkt, Einleitung und Schluss bel
     folge: ["Sturm", "Leiter"],
   };
   expect(check(task, ohneSchluss)).toBe(false);
-  expect(reason(task, ohneSchluss, planen)).toBe("Schluss ist leer. Löst es sich?");
+  expect(reason(task, ohneSchluss, planen)).toBe("Schluss ist leer. Wie endet die Geschichte?");
   expect(describe(task, planen, "de").task).toContain("Plane eine Lügengeschichte.");
 });
 

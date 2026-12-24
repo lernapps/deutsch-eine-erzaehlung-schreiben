@@ -47,7 +47,7 @@ blocks:
           - **Einleitung** (flach): Wer, wann, wo?
           - **Spannungsaufbau** (steigt): Welches Problem taucht auf und wird größer?
           - **Höhepunkt** (oben): Wie entscheidet es sich?
-          - **Schluss** (fällt): Wie endet es?
+          - **Schluss** (fällt): Wie endet die Geschichte?
       - type: figure
         image: images/erzaehlkurve.svg
         alt:
@@ -128,10 +128,10 @@ blocks:
               gehört. Im Spannungsaufbau zählt auch die Reihenfolge: Ordne dort mit „früher“ und „später“. Ein gelegter
               Satz kommt durch Antippen zurück."
             zonen:
-              - { id: einleitung, name: Einleitung, frage: "Stellt es jemanden vor?" }
+              - { id: einleitung, name: Einleitung, frage: "Wer, wann, wo?" }
               - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Wird das Problem größer?" }
               - { id: hoehepunkt, name: Höhepunkt, frage: "Entscheidet sich hier, wie es ausgeht?" }
-              - { id: schluss, name: Schluss, frage: "Löst es sich?" }
+              - { id: schluss, name: Schluss, frage: "Wie endet die Geschichte?" }
             vorrat: Sätze der Geschichte
             zone: "{n} {zone}, Sätze: {anzahl}"
             platz: "Platz {platz} von {von} im Spannungsaufbau"

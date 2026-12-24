@@ -65,7 +65,7 @@ blocks:
             zonen: &id001
               - id: einleitung
                 name: Einleitung
-                frage: Stellt es jemanden vor?
+                frage: Wer, wann, wo?
               - id: spannungsaufbau
                 name: Spannungsaufbau
                 frage: Wird das Problem größer?
@@ -74,7 +74,7 @@ blocks:
                 frage: Entscheidet sich hier, wie es ausgeht?
               - id: schluss
                 name: Schluss
-                frage: Löst es sich?
+                frage: Wie endet die Geschichte?
             vorrat: Sätze der Geschichte
             zone: "{n} {zone}, Sätze: {anzahl}"
             platz: Platz {platz} von {von} im Spannungsaufbau
