@@ -36,7 +36,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein **Wortfeld** sind Wörter mit ähnlicher Bedeutung. (*wispern, raunen:* ganz leise sprechen. *verkünden:* feierlich mitteilen. *prahlen:* angeben. *stolzieren:* stolz und steif gehen.) Frag dich zuerst: Wie fühlt sich die Figur, und wie soll die Stelle klingen? Wähle dann das Verb.
+          Ein **Wortfeld** sind Wörter mit ähnlicher Bedeutung. Frag dich zuerst: Wie fühlt sich die Figur, und wie soll die Stelle klingen? Wähle dann das Verb.
+
+          *Schwere Wörter:* wispern, raunen: ganz leise sprechen · verkünden: feierlich mitteilen · prahlen: angeben · stolzieren: stolz und steif gehen.
       - type: table
         caption: Wortfeld gehen
         header:
