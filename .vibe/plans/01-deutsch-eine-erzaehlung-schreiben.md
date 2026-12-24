@@ -34,6 +34,7 @@ Kinder bauen eine Erzählung als Kurve auf, erzählen spannend, nach Vorgaben, n
 ## Notes
 
 Prüfung der Musterseite (Kind, Fach): Steigerungen in zwingender Reihenfolge, Bezüge und Orte korrigiert; Kurvenbild im Erklärteil; Einstiegsoptionen gleich gebaut; generische Stimmt-Frage ersetzt; Bedienhinweis beim Legen. Offen: am Handy liegen die Sätze unter den vier Feldern (so beschreibt es K-07).
+Prüfungen über die ganze App: Prüfer aus Kindersicht und Fachprüfer, danach Fable-Prüfer mit vier Prüffragen, danach beide Prüfer über die geänderten Seiten. Behoben und offen stehen im Vorschau-PR. Leitfragen der Kurve geändert (Orchestrator: „Ja, weich ab.“).
 
 Fach `deutsch`, Stufe laut Karte (intern 5-6).
 
