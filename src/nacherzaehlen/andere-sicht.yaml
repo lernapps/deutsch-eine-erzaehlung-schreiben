@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          „Der süße Brei“ ist nun aus der Sicht der **Mutter** erzählt. Sie sagt „ich“.
+          So steht es im Märchen über die **Mutter**. Danach erzählt sie selbst und sagt „ich“.
       - type: quote
         text:
           "Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst
@@ -86,7 +86,7 @@ blocks:
         id: wer-spricht
         text: Wer erzählt diesen Satz?
         pairs:
-          - left: Ich sah unsere Haustür kaum noch, so hoch stand der Brei.
+          - left: Als ich heimkam, sah ich unsere Haustür kaum noch.
             right: das Mädchen
           - left: Ich sah dem Kind den Kummer an und holte mein Töpfchen.
             right: die alte Frau

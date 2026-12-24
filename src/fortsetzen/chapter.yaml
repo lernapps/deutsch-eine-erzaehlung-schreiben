@@ -5,3 +5,10 @@ pages:
   - das-brauchst-du
   - leerstellen
   - weiterschreiben
+selfAssessment:
+  pages:
+    - exercises:
+        - /fortsetzen/leerstellen/#sicher
+        - /fortsetzen/leerstellen/#gedanken-augenblick
+        - /fortsetzen/weiterschreiben/#beleg
+        - /fortsetzen/weiterschreiben/#fortsetzung

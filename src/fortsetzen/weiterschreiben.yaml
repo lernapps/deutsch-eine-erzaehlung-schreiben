@@ -70,6 +70,15 @@ blocks:
       - type: single-choice
         id: fortsetzung
         text: Welche Fortsetzung passt zu Pia und zum bisherigen Geschehen?
+        material:
+          - type: quote
+            text: |
+              **Die Klappe.** Hinter dem Schuppen fanden Pia und ihr Bruder Tom eine hölzerne Klappe im Boden. Tom packte sofort den eisernen Ring. „Warte“, sagte Pia. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Sie zählte die Schritte bis zum Haus, damit sie die Stelle wiederfand. Als sie mit der Lampe zurückkam, stand die Klappe offen, und Tom war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
+            origin:
+              author: Für diese App geschrieben
+              year: 2026
+            source: Eigener Text, für diese App geschrieben
+            licence: CC-BY-4.0
         options:
           - text: Pia stieg mit der Lampe sofort allein hinunter, um ihren Bruder zu holen.
             correct: false
@@ -158,7 +167,7 @@ blocks:
           1. Hat meine Geschichte Einleitung, Hauptteil mit Höhepunkt und Schluss?
           2. Steigt die Spannung bis zum Höhepunkt, mit wörtlicher Rede und treffenden Verben?
           3. Kommen alle Vorgaben vor, und tragen sie meine Geschichte?
-          4. Halte ich die Vorlage ein, und weiß meine Erzählfigur nur, was sie wissen kann?
+          4. Halte ich die Reihenfolge der Vorlage ein, erzähle ich mit eigenen Worten, und weiß meine Erzählfigur nur, was sie wissen kann?
           5. Passt meine Fortsetzung zu den Figuren und zum Geschehen?
       - type: open-task
         id: eigene-geschichte
@@ -166,13 +175,13 @@ blocks:
           Zum Abschluss: Hol deinen Plan von der Seite „Die Kurve prüfen“ (oder plane neu) und schreib daraus deine ganze Geschichte. Überarbeite sie danach mit den Fragen 1 bis 3.
         points:
           - text: Die Geschichte hat Einleitung, Hauptteil mit Höhepunkt und Schluss.
-            source: /fortsetzen/weiterschreiben/#regel
+            source: /aufbau/erzaehlkurve/#regel
           - text: Die Spannung steigt bis zum Höhepunkt.
-            source: /fortsetzen/weiterschreiben/#regel
+            source: /spannend/hoehepunkt-dehnen/#regel
           - text: Treffende Verben und wörtliche Rede kommen vor.
-            source: /fortsetzen/weiterschreiben/#regel
-          - text: Alles aus deinem Plan trägt die Geschichte.
-            source: /fortsetzen/weiterschreiben/#regel
+            source: /spannend/treffende-verben/#regel
+          - text: Alles aus deinem Plan kommt vor und ist für die Handlung wichtig.
+            source: /aufbau/kurve-pruefen/#regel
           - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
             kind: form
         solution: |

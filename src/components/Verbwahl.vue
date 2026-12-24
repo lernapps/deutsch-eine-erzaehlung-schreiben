@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Verbwahl (E11): Satz mit Lücke und Stimmung, darunter vier Verben als Knöpfe. Jedes passende zählt (Verbwahl.ts).
+// Verbwahl (E11): Satz mit Lücke, darunter vier Verben als Knöpfe. Jedes passende zählt (Verbwahl.ts).
 import { computed, ref, watch } from "vue";
 import { generate, type Answer } from "./Verbwahl.ts";
 

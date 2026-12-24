@@ -98,7 +98,7 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
 }
 
 export const about = {
-  task: "Ein Satz mit einer Lücke und dazu, wie die Stelle klingen soll. Das Kind wählt eines von vier Verben und drückt „Prüfen“.",
+  task: "Ein Satz mit einer Lücke. Das Kind wählt eines von vier Verben und drückt „Prüfen“.",
   answer: "Ein Verb.",
   correct: "Jedes Verb, das zur Stelle passt.",
   mistakes: ["Ein starkes Verb wählen, das nicht zur Stimmung der Stelle passt (rannte, wo es leise sein soll)."],

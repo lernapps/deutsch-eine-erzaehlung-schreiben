@@ -47,7 +47,7 @@ blocks:
           - Sie passt zu dem, wie die Figur **handelt**.
           - Du weißt, was im Text steht und was du nur **vermutest**.
 
-          **Passt:** Ben hat sich den Fuß verstaucht. **So nicht:** Ben saß um drei am Brunnen. Dann hätte Aylin ihn gesehen.
+          **Passt:** Ben musste mit seiner Oma zum Arzt. **So nicht:** Ben saß um drei am Brunnen. Dann hätte Aylin ihn gesehen.
       - type: definition
         term: Leerstelle
         explanation: Etwas, das eine Geschichte nicht erzählt und das du selbst ergänzen kannst.
@@ -58,6 +58,15 @@ blocks:
       - type: multiple-choice
         id: sicher
         text: Was steht sicher im Text? Es können mehrere Antworten stimmen.
+        material:
+          - type: quote
+            text: |
+              **Die Schachtel.** Ben und Aylin wollten sich um drei am Brunnen treffen, um zusammen für den Vorlesewettbewerb zu üben. Aylin war pünktlich da und wartete bis fünf. Am nächsten Morgen legte Ben wortlos eine kleine Schachtel auf ihren Tisch und ging schnell an seinen Platz. Bis zur großen Pause sah er nicht ein einziges Mal zu ihr hinüber.
+            origin:
+              author: Für diese App geschrieben
+              year: 2026
+            source: Eigener Text, für diese App geschrieben
+            licence: CC-BY-4.0
         options:
           - text: Aylin hat zwei Stunden lang gewartet.
             correct: true
@@ -87,7 +96,7 @@ blocks:
             info: Dann würde er ihr kaum etwas mitbringen.
           - text: „Die Schachtel ist für jemand anderen, ich lege sie nur kurz bei ihr ab.“
             correct: false
-            info: Sie waren verabredet, und er sieht den ganzen Vormittag nicht hin. Das passt nicht zu einem Versehen.
+            info: Dann hätte er keinen Grund, bis zur Pause wegzusehen.
         explanation: Was eine Figur denkt, muss zu dem passen, was sie tut.
       - type: single-choice
         id: warum-nicht

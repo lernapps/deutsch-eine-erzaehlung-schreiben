@@ -130,37 +130,37 @@ blocks:
           (1) Am Abend sollte ich nur schnell den Müll hinausbringen. (2) Später wünschte ich, ich hätte bis morgen gewartet. (3) In der Tonne rumpelte es. (4) Ich fasste den Deckel, ließ wieder los, sah mich um und fasste noch einmal zu. (5) Deckel auf. Zwei Augen. Ein Fauchen. (6) Es war der dicke Waschbär aus Nachbars Garten.
       - type: single-choice
         id: satz-vier
-        text: Welches Spannungsmittel steckt in Satz 4?
+        text: Welches Spannungsmittel steckt an Stelle 4?
         options:
           - text: Andeutung
             correct: false
-            info: "Die Andeutung steht in Satz 2: Er verrät halb, was noch kommt."
+            info: "Die Andeutung steht an Stelle 2: Er verrät halb, was noch kommt."
           - text: Verzögerung
             correct: true
             info: "Greifen, loslassen, umsehen: Das Öffnen wird hinausgeschoben."
           - text: Geräusche
             correct: false
-            info: In Satz 4 hörst du nichts. Das Rumpeln steht in Satz 3.
+            info: An Stelle 4 hörst du nichts. Das Rumpeln steht an Stelle 3.
           - text: kurze Sätze
             correct: false
-            info: Satz 4 ist ein langer Satz. Die kurzen stehen in Satz 5.
+            info: An Stelle 4 steht ein langer Satz. Die kurzen stehen an Stelle 5.
         explanation: Die Verzögerung steht kurz vor der Auflösung.
       - type: single-choice
         id: wo-kurz
-        text: In Satz 5 werden die Sätze plötzlich ganz kurz. An welcher Stelle der Kurve sind wir?
+        text: An Stelle 5 werden die Sätze plötzlich ganz kurz. An welcher Stelle der Kurve sind wir?
         options:
           - text: in der Einleitung
             correct: false
-            info: "Die Einleitung ist Satz 1: ruhig und ohne Problem."
+            info: "Die Einleitung ist Stelle 1: ruhig und ohne Problem."
           - text: am Anfang des Spannungsaufbaus
             correct: false
-            info: Er beginnt beim Rumpeln in Satz 3.
+            info: Er beginnt beim Rumpeln an Stelle 3.
           - text: am Höhepunkt
             correct: true
             info: Der Deckel geht auf, jetzt entscheidet sich, was in der Tonne ist.
           - text: im Schluss
             correct: false
-            info: "Der Schluss ist Satz 6: Die Spannung löst sich."
+            info: "Der Schluss ist Stelle 6: Die Spannung löst sich."
         explanation: Kurze Sätze setzt du dort ein, wo es am spannendsten ist.
   - type: section
     id: dein-text

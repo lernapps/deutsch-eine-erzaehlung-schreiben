@@ -215,9 +215,9 @@ blocks:
           "In der Vorlage steht: „nun waren sie ihrer Armut und ihres Hungers ledig“. Welcher Satz sagt das mit eigenen
           Worten?"
         options:
-          - text: Nun waren sie ihre Armut und ihren Hunger los und ledig.
+          - text: Nun waren sie ledig ihrer Armut und ihres Hungers.
             correct: false
-            info: "Fast abgeschrieben: nur die Endungen sind anders."
+            info: Nur umgestellt, also abgeschrieben.
           - text: Nun waren sie noch ärmer und hungriger als vorher.
             correct: false
             info: Das sagt das Gegenteil.

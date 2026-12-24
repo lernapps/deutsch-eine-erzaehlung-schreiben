@@ -61,9 +61,23 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: |
+          Das Kind auf den Bildern heißt **Jana**.
       - type: single-choice
         id: dazwischen
         text: Was kann zwischen Bild D (Drachen im Baum) und Bild A (Kind auf der Leiter) passiert sein?
+        material:
+          - type: figure
+            image: images/drachen-bilder.svg
+            alt:
+              "Vier Zeichnungen. Bild A: Ein Kind steigt auf einer Leiter zu einem Drachen im Baum. Bild B: Ein Kind lässt einen
+              Drachen fliegen. Bild C: Ein Kind hält einen Drachen mit Flicken, die Sonne geht unter. Bild D: Der
+              Drachen hängt im Baum, das Kind hält die Schnur."
+            caption: Die Bildfolge, noch ungeordnet.
+            source: eigene Zeichnung
+            author: lernapps
+            licence: CC-BY-4.0
         options:
           - text: Der Drachen hing hoch oben im Baum, und die Schnur hing herunter.
             correct: false
@@ -87,7 +101,7 @@ blocks:
             info: In Bild D hängt er noch oben.
           - text: „Was für ein schöner Abend, gleich geht die Sonne unter.“
             correct: false
-            info: Die Sonne sieht man erst in Bild C, und ihr Problem fehlt.
+            info: Die Sonne sieht man erst in Bild C, und Janas Problem fehlt.
           - text: „Wie bekomme ich ihn da bloß wieder herunter?“
             correct: true
             info: Der Gedanke zeigt ihr Problem und führt zur Leiter.

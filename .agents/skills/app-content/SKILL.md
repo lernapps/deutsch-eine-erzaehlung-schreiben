@@ -64,7 +64,8 @@ heutiger Schreibung); Amtliches Regelwerk zur wörtlichen Rede. Alle übrigen Te
 
 Ordner unter `src/` mit `chapter.yaml` und Seiten, Eintrag in `src/app.yaml`; neue Geschichten als Daten
 (Baukasten: alle Namen eines Themas mit gleichem Genus, Steigerungen in zwingender Folge, keine Bezüge, die nach
-einer Auslassung in der Luft hängen); Seiten mit `competencies` aus der Karte; `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
+einer Auslassung in der Luft hängen); Seiten mit `competencies` aus der Karte; 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill
+`lernapps-explainer-self-assessment` sagt (nur Aufgaben, die ohne ihre Seite verständlich sind, sonst `material`); `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 

@@ -6,3 +6,13 @@ pages:
   - treffende-verben
   - spannungsmittel
   - hoehepunkt-dehnen
+selfAssessment:
+  pages:
+    - exercises:
+        - /spannend/treffende-verben/#gehen
+        - /spannend/treffende-verben/#sagen
+        - /spannend/spannungsmittel/#mittel-zuordnen
+    - exercises:
+        - /spannend/spannungsmittel/#verzoegern
+        - /spannend/hoehepunkt-dehnen/#vier-hilfen
+        - /spannend/hoehepunkt-dehnen/#lebendiger

@@ -4,3 +4,10 @@ summary: Eine Geschichte mit eigenen Worten erzählen, auch aus der Sicht einer 
 pages:
   - vorlage
   - andere-sicht
+selfAssessment:
+  pages:
+    - exercises:
+        - /nacherzaehlen/vorlage/#brei-legen
+        - /nacherzaehlen/vorlage/#vergangenheit
+        - /nacherzaehlen/andere-sicht/#wissen
+        - /nacherzaehlen/andere-sicht/#wer-spricht

@@ -66,7 +66,7 @@
           grund: Wer schleicht, will nicht bemerkt werden.
         - wort: humpelte
           grund: Wer humpelt, hat Schmerzen.
-    - satz: Im dunklen Keller ___ Paul mit klopfendem Herzen zum Lichtschalter.
+    - satz: Paul hörte im dunklen Keller ein Geräusch und ___ ganz vorsichtig, Schritt für Schritt, zum Lichtschalter.
       stimmung: Paul fürchtet, dass dort unten jemand ist
       passt:
         - schlich
@@ -95,16 +95,14 @@
         - wort: tänzelte
           grund: Wer tänzelt, ist gut gelaunt.
         - wort: stapfte
-          grund: Wer stapft, ist schwer und laut, nicht blitzschnell.
+          grund: Wer stapft, tritt schwer und laut auf, nicht blitzschnell.
     - satz: Mit beiden Gummistiefeln ___ Nils wütend durch den Matsch, dass es spritzte.
       stimmung: Nils ist wütend
       passt:
         - stapfte
       falsch:
         - wort: schlich
-          grund: Wer schleicht, macht nichts schmutzig und bleibt leise.
-        - wort: hüpfte
-          grund: „hüpfte“ klingt fröhlich.
+          grund: Wer schleicht, ist leise. Da spritzt nichts.
         - wort: schlenderte
           grund: Wer schlendert, ist entspannt.
         - wort: tappte
@@ -188,8 +186,6 @@
           grund: „verkündete“ klingt sicher und feierlich.
         - wort: scherzte
           grund: Wer scherzt, hat keine Angst.
-        - wort: flüsterte
-          grund: Ein Flüstern ist leise, aber nicht stockend. Hier bleibt die Stimme hängen.
     - satz: „Schon wieder Hausaufgaben“, ___ Emil und verdrehte die Augen.
       stimmung: Emil hat gar keine Lust
       passt:
@@ -205,7 +201,7 @@
           grund: Wer fleht, bittet dringend um etwas.
         - wort: prahlte
           grund: Mit Hausaufgaben gibt Emil nicht an.
-    - satz: „Bitte, bitte, darf er bleiben?“, ___ Sofia und hielt das Kätzchen fest.
+    - satz: „Bitte, bitte, darf es bleiben?“, ___ Sofia und hielt das Kätzchen fest.
       stimmung: Sofia bittet dringend
       passt:
         - flehte
