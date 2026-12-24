@@ -36,17 +36,23 @@ Leerstelle, Begleitsatz, wörtliche Rede. Anrede „du“. Keine Klassenstufe in
 
 ## Exercise patterns
 
-- Kurve legen (`vue-component Erzaehlkurve`, modus legen): Geschichten aus `src/data/baukasten.yaml`.
-- Fehlende Zone (`Erzaehlkurve` pruefen), Fassungen vergleichen (`vergleichen`, versatz weit/knapp).
-- Kurve planen (`planen`): Reizwörter aus `src/data/reizwoerter.yaml`, frei (keine feste Reihenfolge).
-- Verbwahl (`vue-component Verbwahl`): `src/data/verben.yaml`, jedes passende Verb zählt.
-- Auswahl, Zuordnen, Ordnen der Runtime; offene Aufgabe (`open-task`) am Ende jeder Seite.
-- Richtige Option wechselt die Stelle; je Aufgabenart gleich viele Optionen; Ablenker aus demselben Text.
+- Kurve (`vue-component Erzaehlkurve`, Kopie mit Erweiterungen, K-07): `legen` (Geschichten aus
+  `src/data/baukasten.yaml`, feste aus `brei.yaml` und `bildgeschichte.yaml`), `pruefen` (ein Teil fehlt),
+  `vergleichen` (`versatz` weit oder knapp: Höhepunkt zu früh), `planen` (Stichworte aus `plaene-aufbau.yaml` oder
+  je eines aus den Listen in `reizwoerter.yaml`, ohne feste Reihenfolge).
+- Verbwahl (`vue-component Verbwahl`, eigene Komponente): `src/data/wortfelder.yaml` (Format wie `einsetzen` im
+  Wortnetz, dazu `stimmung`), vier Angebote, jedes passende Verb zählt.
+- Schreibfahrplan (K-01, unveränderte Kopie): `schreibformen.yaml`; Anzeige auf der Wiederholungsseite.
+- Auswahl (immer vier Angebote), Zuordnen, Ordnen der Runtime; offene Aufgabe (`open-task`) am Ende jeder Seite.
+- `test/aufgaben.test.ts` prüft alle Aufgaben: vier Angebote, verteilte Lösungsstelle (sie folgt aus der `id` der
+  Frage: bei Fehlschlag eine `id` ändern), Generatoren nehmen ihre Lösung an und begründen falsche Antworten.
+- Eine Komponente braucht im Block `examples` (angenommene und abgelehnte Antwort je Startwert).
 
 ## Figures
 
-Erzählkurve (Komponente), Schreibfahrplan (Komponente), selbst gezeichnete Bildfolge (SVG, CC BY 4.0). Farben nur aus
-den `--page-*`-Variablen; nie nur Farbe.
+Erzählkurve (`images/erzaehlkurve.svg` und in der Komponente), Schreibfahrplan (Komponente), Bildfolge
+(`images/drachen-bilder.svg`); Zeichnungen selbst gemacht (CC BY 4.0). In Komponenten Farben nur aus den `--page-*`-
+Variablen; nie nur Farbe.
 
 ## Sources
 
@@ -56,9 +62,12 @@ heutiger Schreibung); Amtliches Regelwerk zur wörtlichen Rede. Alle übrigen Te
 
 ## Adding a chapter or round
 
-Ordner unter `src/` mit `chapter.yaml` und Seiten, Eintrag in `src/app.yaml`; neue Geschichten als Daten; Seiten mit
-`competencies` aus der Karte; `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
+Ordner unter `src/` mit `chapter.yaml` und Seiten, Eintrag in `src/app.yaml`; neue Geschichten als Daten
+(Baukasten: alle Namen eines Themas mit gleichem Genus, Steigerungen in zwingender Folge, keine Bezüge, die nach
+einer Auslassung in der Luft hängen); Seiten mit `competencies` aus der Karte; `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
-None yet.
+- Sätze, die gemischt oder ausgewählt werden, brauchen eine zwingende Reihenfolge und dürfen sich auf nichts
+  beziehen, was fehlen kann.
+- Antwortmöglichkeiten gleich anfangen lassen und ähnlich lang halten, sonst errät man die Lösung.
