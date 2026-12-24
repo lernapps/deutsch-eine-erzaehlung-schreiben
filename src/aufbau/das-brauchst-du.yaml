@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: der Schreibplan und der Schreibfahrplan."
+recap: deutsch/schreibplan
+scope: |
+  Wiederholung: Ein Schreibplan sammelt Ideen (zum Beispiel in einer Mindmap) und ordnet sie, bevor man schreibt.
+  Der Schreibfahrplan hat vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann Ideen mit Cluster oder Mindmap sammeln und daraus einen **Schreibplan** machen.
+      Bei einer Geschichte ist der Schreibplan die Erzählkurve: Du verteilst deine Ideen auf die vier Teile.
+  - type: vue-component
+    component: SchreibfahrplanAnzeige
+    props:
+      auftrag:
+        anlass: Die Klasse sammelt Geschichten für ein Lesebuch.
+        adressat: deine Mitschülerinnen und Mitschüler
+        schreibform: Erzählung, die unterhält
+      station: 2
+      planHinweis: "Dein Plan: die Erzählkurve auf der nächsten Seite"
+      texte:
+        anlass: Anlass
+        adressat: Für wen
+        schreibform: Textart
+        duBistHier: Du bist hier
+        stationen:
+          - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+          - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+          - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+          - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+    nojs: |
+      Der Schreibfahrplan hat vier Stationen: 1 Ziel und Adressat, 2 Plan (hier bist du), 3 Schreiben, 4 Überarbeiten.
+      Anlass: Die Klasse sammelt Geschichten für ein Lesebuch.

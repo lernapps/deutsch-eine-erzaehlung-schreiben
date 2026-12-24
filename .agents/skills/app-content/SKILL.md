@@ -5,59 +5,60 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Fach Deutsch, Gymnasium-Stufe laut Lernlandkarte (intern Klasse 5-6; kein Klassentext in der App). Auftrag:
+lernapps/apps#1486, gemeinsame Regeln im Epic #488 (Nachträge 4 und 5). Kein Lehrplan nötig: die Karte ordnet.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+| Kapitel (Ordner) | Baustein (Karte) | Ich kann … | Seiten |
+|---|---|---|---|
+| aufbau | erzaehlung-aufbauen | eine Erzählung mit Einleitung, Hauptteil mit Höhepunkt und Schluss aufbauen | erzaehlkurve, kurve-pruefen |
+| spannend | spannend-erzaehlen | mit Spannungsbogen, wörtlicher Rede und treffenden Wörtern lebendig erzählen | treffende-verben, spannungsmittel, hoehepunkt-dehnen |
+| vorgaben | erzaehlen-nach-vorgaben | zu Bildern, Reizwörtern oder einem Erzählkern eine Geschichte erfinden | reizwoerter, bilder-und-kern |
+| nacherzaehlen | nacherzaehlen | nacherzählen, auch aus der Sicht einer anderen Figur | vorlage, andere-sicht |
+| fortsetzen | fortsetzen-und-umschreiben | eine Geschichte fortsetzen, Leerstellen füllen, aus anderer Sicht neu schreiben | leerstellen, weiterschreiben |
+
+Wiederholungsseiten: aufbau (schreibplan), spannend (woertliche-rede-zeichensetzen), fortsetzen (figuren-untersuchen).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jede Übungsseite: `einstieg` (Aufgabe vor der Erklärung), `regel` (Erklärung, Beispiel, Gegenbeispiel, typischer
+Fehler), `uebung` (mindestens vier Übungen verschiedener Art, leicht nach schwer), `dein-text` (offene Aufgabe mit
+Punkten und Musterlösung). Keine Rahmengeschichte. Jede Seite höchstens 350 Wörter Lesetext.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Einleitung, Spannungsaufbau, Höhepunkt, Schluss, Hauptteil (= Spannungsaufbau bis Höhepunkt), Erzählkurve,
+Schreibfahrplan, Spannungsmittel (Andeutung, Verzögerung, Gedanken und Gefühle, Geräusche, kurze Sätze),
+Leerstelle, Begleitsatz, wörtliche Rede. Anrede „du“. Keine Klassenstufe in Texten.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Kurve legen (`vue-component Erzaehlkurve`, modus legen): Geschichten aus `src/data/baukasten.yaml`.
+- Fehlende Zone (`Erzaehlkurve` pruefen), Fassungen vergleichen (`vergleichen`, versatz weit/knapp).
+- Kurve planen (`planen`): Reizwörter aus `src/data/reizwoerter.yaml`, frei (keine feste Reihenfolge).
+- Verbwahl (`vue-component Verbwahl`): `src/data/verben.yaml`, jedes passende Verb zählt.
+- Auswahl, Zuordnen, Ordnen der Runtime; offene Aufgabe (`open-task`) am Ende jeder Seite.
+- Richtige Option wechselt die Stelle; je Aufgabenart gleich viele Optionen; Ablenker aus demselben Text.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Erzählkurve (Komponente), Schreibfahrplan (Komponente), selbst gezeichnete Bildfolge (SVG, CC BY 4.0). Farben nur aus
+den `--page-*`-Variablen; nie nur Farbe.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lernlandkarte Deutsch (lernapps.net); Brüder Grimm, „Der süße Brei“, KHM 103, 1857 (Wikisource, gemeinfrei, in
+heutiger Schreibung); Amtliches Regelwerk zur wörtlichen Rede. Alle übrigen Texte und Bilder selbst geschrieben
+(CC BY 4.0).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+Ordner unter `src/` mit `chapter.yaml` und Seiten, Eintrag in `src/app.yaml`; neue Geschichten als Daten; Seiten mit
+`competencies` aus der Karte; `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.

@@ -1,10 +1,26 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+subject: deutsch
+title: Eine Erzählung schreiben
+intro: |
+  Wie wird aus einer Idee eine Geschichte, die man gern bis zum Ende liest? Hier lernst du die Erzählkurve kennen:
+  Sie zeigt, wie die Spannung steigt, wo der Höhepunkt liegt und wie die Geschichte ausklingt. Mit ihr planst du
+  eigene Geschichten, erzählst spannend, erzählst nach und schreibst weiter. Am Ende jeder Seite schreibst du selbst
+  etwas und prüfst es mit einer Checkliste.
 languages: [de]
-chapters: [thema]
+chapters: [aufbau]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+scope:
+  text: |
+    Die App übt das Erzählen: den Aufbau einer Erzählung mit Einleitung, Spannungsaufbau, Höhepunkt und Schluss
+    (Hauptteil heißt Spannungsaufbau bis Höhepunkt), spannendes Erzählen mit treffenden Verben, wörtlicher Rede und
+    Spannungsmitteln, Erzählen nach Reizwörtern, Bildern und Erzählkernen, Nacherzählen, auch aus der Sicht einer
+    anderen Figur, und das Fortsetzen und Umschreiben von Geschichten.
+  out:
+    - die Zeichensetzung bei wörtlicher Rede als eigener Lernstoff (nur wiederholt)
+    - Figuren analysieren und deuten
+    - Schildern und innerer Monolog
+    - Märchen, Fabeln und Sagen nach ihrem Muster schreiben
+    - Gedichte, Sachtexte und Berichte
