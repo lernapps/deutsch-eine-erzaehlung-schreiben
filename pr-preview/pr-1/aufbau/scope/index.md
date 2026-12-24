@@ -12,6 +12,10 @@ Spannungsaufbau taucht ein Problem auf und wird größer. Am Höhepunkt entschei
 löst die Spannung. Spannungsaufbau und Höhepunkt bilden den Hauptteil. Die Erzählkurve zeigt die Spannung als
 Linie: flach, steigend, oben, fallend.
 
+## Die Kurve prüfen
+
+Eine Erzählung prüfen: Sind Einleitung, Spannungsaufbau, Höhepunkt und Schluss da? Erfährt man erst am Höhepunkt, wie es ausgeht? Dazu der Schreibfahrplan mit seinen vier Stationen und ein Plan in Stichworten.
+
 ## Gehört nicht dazu
 
 - die Zeichensetzung bei wörtlicher Rede als eigener Lernstoff (nur wiederholt)
