@@ -128,8 +128,8 @@ Deine ganze **Erzähl-Checkliste**:
 - Aufgabe: Tom erzählt, was unten geschah. Bring seine Sätze in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Ich stieg die Leiter hinunter., 2. Unten rutschte ich aus., 3. Im Dunkeln stieß ich gegen Blech., 4. Da rief oben Pia mit der Lampe.
-- Erklärung: Hinunter, ausrutschen, im Dunkeln suchen, gefunden werden: So wächst die Spannung und löst sich.
-- Tipp der App: Frag bei jedem Satz: Wo ist Tom gerade, und was muss vorher geschehen sein?
+- Erklärung: So wächst die Spannung und löst sich.
+- Tipp der App: Frag: Was muss vorher geschehen sein?
 - Link: [../?via=tutor#fortsetzung-ordnen](../?via=tutor#fortsetzung-ordnen)
 
 ### Aufgabe widerspruch
