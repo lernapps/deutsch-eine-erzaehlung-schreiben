@@ -85,9 +85,9 @@ Mit **Spannungsmitteln** hältst du die Frage „Wie geht es weiter?“ offen.
 - Aufgabe: Ein Kind kommt abends in den Schuppen. Welcher Anfang macht dich neugierig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Im Schuppen lag unser alter Gartenschlauch. – Alles ist gesagt. Es gibt nichts zu erwarten.
+  - ✗ Im Schuppen lag wie immer unser alter, grüner Gartenschlauch. – Alles ist gesagt. Es gibt nichts zu erwarten.
   - ✓ Die Schuppentür stand offen. Dabei schloss Opa sie immer ab. – Du fragst dich sofort: Wer war da? Etwas ist anders als sonst.
-  - ✗ Der Schuppen ist aus Holz und grün gestrichen. – Das beschreibt nur, wie er aussieht.
+  - ✗ Der Schuppen ist aus Holz, hat ein Fenster und ist grün gestrichen. – Das beschreibt nur, wie er aussieht.
   - ✗ Im Schuppen war eine Katze, die sich dort ausruhte. – Die Auflösung steht schon da. Es bleibt keine Frage offen.
 - Lösung: Die Schuppentür stand offen. Dabei schloss Opa sie immer ab.
 - Erklärung: Spannung entsteht, wenn eine Frage offenbleibt.
@@ -97,8 +97,9 @@ Mit **Spannungsmitteln** hältst du die Frage „Wie geht es weiter?“ offen.
 
 - Aufgabe: Welches Spannungsmittel steckt in der Stelle?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen. – Andeutung; Ich hob den Deckel. Erst nur einen Spalt. Dann hielt ich inne und lauschte. – Verzögerung; Mein Bauch zog sich zusammen. Sollte ich weglaufen? – Gedanken und Gefühle; Plock. Plock. Hinter mir raschelte Papier. – Geräusche; Licht aus. Tür zu. Niemand da. – kurze Sätze
-- Erklärung: Die Andeutung verrät nur halb, die Verzögerung schiebt auf, Gedanken und Gefühle zeigen das Innere, Geräusche lassen mithören, kurze Sätze machen Tempo.
+- Lösung: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen. – Andeutung; Ich hob den Deckel erst nur einen winzigen Spalt weit an und hielt dann lange inne, bevor ich weitermachte. – Verzögerung; Mein Bauch zog sich zusammen, und ich fragte mich, ob ich nicht lieber weglaufen sollte. – Gedanken und Gefühle; Hinter mir hörte ich erst ein leises Plock und dann das Rascheln von Papier. – Geräusche; Licht aus. Tür zu. Niemand da. – kurze Sätze
+- Erklärung: Die Andeutung verrät nur halb, die Verzögerung schiebt auf, Gedanken und Gefühle zeigen das Innere, Geräusche lassen mithören, kurze Sätze heben jeden Augenblick einzeln hervor.
+- Tipp der App: Frag bei jeder Stelle: Wird etwas nur halb verraten, hinausgezögert, gefühlt, gehört oder ganz knapp gesagt?
 - Link: [../?via=tutor#mittel-zuordnen](../?via=tutor#mittel-zuordnen)
 
 ### Aufgabe wirkung
@@ -111,7 +112,7 @@ Mit **Spannungsmitteln** hältst du die Frage „Wie geht es weiter?“ offen.
   - ✓ Sie lassen dich jeden Augenblick einzeln miterleben. – Nach jedem Punkt hältst du kurz an und wartest.
   - ✗ Sie zeigen, dass die Geschichte jetzt zu Ende ist. – Die Frage, was in der Kiste ist, ist noch offen.
 - Lösung: Sie lassen dich jeden Augenblick einzeln miterleben.
-- Erklärung: Kurze Sätze bremsen beim Lesen und machen die Stelle gespannt.
+- Erklärung: Kurze Sätze heben jeden Augenblick einzeln hervor und machen die Stelle atemlos.
 - Link: [../?via=tutor#wirkung](../?via=tutor#wirkung)
 
 ### Aufgabe verzoegern
@@ -119,8 +120,8 @@ Mit **Spannungsmitteln** hältst du die Frage „Wie geht es weiter?“ offen.
 - Aufgabe: Der Brief mit dem Ergebnis ist da. Welche Fassung zögert die Auflösung hinaus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich riss den Brief auf. Ich hatte gewonnen! Dann erzählte ich es allen. – Das Ergebnis steht schon im zweiten Satz.
-  - ✗ Ich hatte gewonnen, das stand in dem Brief, den ich langsam öffnete. – Der Gewinn steht am Anfang. Langsam öffnen nützt dann nichts mehr.
+  - ✗ Ich riss den Brief sofort auf. Ich hatte gewonnen! Dann rief ich laut und erzählte es allen. – Das Ergebnis steht schon im zweiten Satz.
+  - ✗ Ich hatte gewonnen, das stand in dem Brief, den ich am Küchentisch ganz langsam und vorsichtig öffnete. – Der Gewinn steht am Anfang. Langsam öffnen nützt dann nichts mehr.
   - ✗ Der Brief kam am Montag mit der Post, zusammen mit einer Zeitung und viel Werbung. – Das ist ausführlich, aber es führt nicht zur Auflösung hin.
   - ✓ Ich drehte den Umschlag um. Meine Finger zitterten. Erst beim dritten Versuch riss das Papier. – Jeder Satz bringt dich näher heran, aber das Ergebnis fehlt noch.
 - Lösung: Ich drehte den Umschlag um. Meine Finger zitterten. Erst beim dritten Versuch riss das Papier.

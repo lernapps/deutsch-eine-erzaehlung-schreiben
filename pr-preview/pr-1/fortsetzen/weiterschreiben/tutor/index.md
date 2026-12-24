@@ -45,7 +45,7 @@ Eine offene Geschichte so fortsetzen oder aus anderer Sicht erzählen, dass sie 
 
 ### Ein offenes Ende
 
-> **Die Klappe.** Hinter dem Schuppen fanden Pia und ihr Bruder Tom eine hölzerne Klappe im Boden. Tom packte sofort den eisernen Ring. „Warte“, sagte Pia. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Sie zählte die Schritte bis zum Haus, damit sie die Stelle wiederfand. Als sie zurückkam, stand die Klappe offen, und Tom war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
+> **Die Klappe.** Hinter dem Schuppen fanden Pia und ihr Bruder Tom eine hölzerne Klappe im Boden. Tom packte sofort den eisernen Ring. „Warte“, sagte Pia. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Sie zählte die Schritte bis zum Haus, damit sie die Stelle wiederfand. Als sie mit der Lampe zurückkam, stand die Klappe offen, und Tom war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
 >
 > – Für diese App geschrieben, 2026
 
@@ -127,9 +127,9 @@ Deine **Erzähl-Checkliste**, Frage 5: Passt meine Fortsetzung zu den Figuren un
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Tom darf keinen Kessel finden. – Was er findet, darfst du erfinden.
-  - ✓ Pia hatte doch eine Lampe geholt und ist vorsichtig. – Sie ging extra die Lampe holen. Ohne Lampe widerspricht dem Text und ihrem Wesen.
+  - ✓ Pia hatte doch eine Lampe geholt und ist vorsichtig. – Sie ging extra die Lampe holen. Dass sie ohne Lampe hinuntersteigt, widerspricht dem Text und ihrem Wesen.
   - ✗ Die Leiter ist zu kurz beschrieben. – Wie lang sie ist, ist nicht wichtig.
-  - ✗ Tom ist in einer Geschichte zu oft zu sehen. – Tom ist eine Hauptfigur und darf vorkommen.
+  - ✗ Tom darf unten nicht sitzen, er muss verschwunden bleiben. – Wo Tom wieder auftaucht, darfst du selbst entscheiden.
 - Lösung: Pia hatte doch eine Lampe geholt und ist vorsichtig.
 - Erklärung: Lies die Vorlage noch einmal, bevor du deine Fortsetzung schreibst.
 - Link: [../?via=tutor#widerspruch](../?via=tutor#widerspruch)

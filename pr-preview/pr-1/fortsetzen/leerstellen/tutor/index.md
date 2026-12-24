@@ -45,7 +45,7 @@ Finden, was eine Geschichte nicht erzählt, und es passend ergänzen.
 
 ### Was fehlt hier?
 
-> **Die Schachtel.** Ben und Aylin wollten sich um drei am Brunnen treffen, um zusammen für den Vorlesewettbewerb zu üben. Aylin wartete bis fünf. Am nächsten Morgen legte Ben wortlos eine kleine Schachtel auf ihren Tisch und ging schnell an seinen Platz. Bis zur großen Pause sah er nicht ein einziges Mal zu ihr hinüber.
+> **Die Schachtel.** Ben und Aylin wollten sich um drei am Brunnen treffen, um zusammen für den Vorlesewettbewerb zu üben. Aylin war pünktlich da und wartete bis fünf. Am nächsten Morgen legte Ben wortlos eine kleine Schachtel auf ihren Tisch und ging schnell an seinen Platz. Bis zur großen Pause sah er nicht ein einziges Mal zu ihr hinüber.
 >
 > – Für diese App geschrieben, 2026
 
@@ -106,7 +106,7 @@ Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, ab
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Wie toll, dass Aylin gestern gar nicht gemerkt hat, dass ich fehlte.“ – Sie hat bis fünf gewartet, und er bringt ihr etwas. Er weiß, dass es aufgefallen ist.
   - ✓ „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“ – Er sagt nichts, geht schnell und sieht weg: Er ist unsicher.
-  - ✗ „Jetzt erzähle ich allen laut, was in der Schachtel ist.“ – Er legt sie wortlos hin. Er will keine Aufmerksamkeit.
+  - ✗ „Mir ist völlig egal, ob Aylin mir das jemals verzeiht.“ – Dann würde er ihr kaum etwas mitbringen.
   - ✗ „Ich habe noch nie etwas von Aylin gehört. Wer ist das überhaupt?“ – Die beiden waren verabredet. Er kennt sie.
 - Lösung: „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“
 - Erklärung: Was eine Figur denkt, muss zu dem passen, was sie tut.
@@ -129,6 +129,6 @@ Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, ab
   - P2 (Inhalt) Sie passt zu Bens Verhalten am Morgen. Quelle: [/fortsetzen/leerstellen/#regel](../../../fortsetzen/leerstellen/#regel)
   - P3 (Inhalt) Man erfährt, warum er nicht am Brunnen war. Quelle: [/fortsetzen/leerstellen/#regel](../../../fortsetzen/leerstellen/#regel)
   - P4 (Form) Du erzählst in der Vergangenheit und in ganzen Sätzen.
-- Musterantwort: *Eine Möglichkeit:* Ben hatte am Nachmittag seine Oma ins Krankenhaus begleitet und das Treffen völlig vergessen. Abends fiel es ihm ein. Weil er sich schämte, bastelte er aus Pappe ein kleines Lesezeichen und schrieb darauf: „Morgen um drei? Diesmal komme ich.“
+- Musterantwort: *Eine Möglichkeit:* Ben hatte am Nachmittag seine Oma ins Krankenhaus begleitet und das Treffen völlig vergessen. Abends fiel es ihm ein. Weil er sich schämte, bastelte er aus Pappe ein kleines Lesezeichen und schrieb darauf: „Heute um drei? Diesmal komme ich.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#luecke-schreiben](../?via=tutor#luecke-schreiben)

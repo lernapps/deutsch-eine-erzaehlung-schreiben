@@ -80,7 +80,7 @@ Deine **Erzähl-Checkliste**, Frage 2: Steigt die Spannung bis zum Höhepunkt, m
 
 ### Aufgabe gedehnt
 
-- Aufgabe: Welche Stelle erzählt den Schuss gedehnt?
+- Aufgabe: Welche Stelle erzählt den Elfmeter gedehnt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Am Nachmittag spielten wir, es gab einen Elfmeter, ich traf, und danach gingen wir heim. – Ein ganzer Nachmittag passt in einen Satz. Das ist gerafft.
@@ -97,6 +97,7 @@ Deine **Erzähl-Checkliste**, Frage 2: Steigt die Spannung bis zum Höhepunkt, m
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Ich stellte die Leiter an den Stamm und prüfte, ob sie wackelte., 2. Sprosse für Sprosse stieg ich nach oben, bis ich den Ast erreichte., 3. Oben streckte ich die Hand aus, und die Katze schnupperte an meinen Fingern., 4. Mit ihr im Arm kletterte ich vorsichtig wieder hinunter.
 - Erklärung: Beim Dehnen folgt ein kleiner Schritt logisch auf den anderen: Leiter, hinauf, zugreifen, hinunter.
+- Tipp der App: Überleg bei jedem Schritt, was vorher passiert sein muss. Ohne was kommst du gar nicht zum Ast?
 - Link: [../?via=tutor#schritte](../?via=tutor#schritte)
 
 ### Aufgabe rede
@@ -104,7 +105,7 @@ Deine **Erzähl-Checkliste**, Frage 2: Steigt die Spannung bis zum Höhepunkt, m
 - Aufgabe: Am Höhepunkt ruft jemand etwas. Welcher Satz mit eingeschobenem Begleitsatz ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Halt, rief Sara, die Brücke ist morsch!“ – Der Begleitsatz steht in der Rede. Er braucht eigene Anführungszeichen ringsum.
+  - ✗ „Halt, rief Sara, die Brücke ist morsch!“ – Hier steht der Begleitsatz mit in den Anführungszeichen. Schließ die Rede vor ihm und öffne sie danach wieder.
   - ✓ „Halt“, rief Sara, „die Brücke ist morsch!“ – Die Rede ist zweimal eingeschlossen, der Begleitsatz steht zwischen zwei Kommas.
   - ✗ „Halt“ rief Sara „die Brücke ist morsch!“ – Vor und nach dem Begleitsatz fehlen die Kommas.
   - ✗ „Halt,“ rief Sara, „die Brücke ist morsch!“ – Das erste Komma steht hinter dem schließenden Anführungszeichen, nicht davor.
