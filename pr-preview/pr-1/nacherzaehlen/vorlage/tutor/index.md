@@ -202,7 +202,7 @@ Beim **Nacherzählen** gibst du eine Geschichte weiter, die es schon gibt.
 - Aufgabe: In der Vorlage steht: „nun waren sie ihrer Armut und ihres Hungers ledig“. Welcher Satz sagt das mit eigenen Worten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nun waren sie ihre Armut und ihren Hunger los und ledig. – Fast abgeschrieben: nur die Endungen sind anders.
+  - ✗ Nun waren sie ledig ihrer Armut und ihres Hungers. – Nur umgestellt, also abgeschrieben.
   - ✗ Nun waren sie noch ärmer und hungriger als vorher. – Das sagt das Gegenteil.
   - ✓ Von da an mussten Mutter und Tochter nie mehr hungern. – Derselbe Sinn in eigenen Wörtern.
   - ✗ Von da an verkauften sie Brei und wurden steinreich. – Das steht nicht in der Vorlage.

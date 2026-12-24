@@ -148,26 +148,26 @@ Eine ganze Geschichte:
 
 ### Aufgabe satz-vier
 
-- Aufgabe: Welches Spannungsmittel steckt in Satz 4?
+- Aufgabe: Welches Spannungsmittel steckt an Stelle 4?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Andeutung – Die Andeutung steht in Satz 2: Er verrät halb, was noch kommt.
+  - ✗ Andeutung – Die Andeutung steht an Stelle 2: Er verrät halb, was noch kommt.
   - ✓ Verzögerung – Greifen, loslassen, umsehen: Das Öffnen wird hinausgeschoben.
-  - ✗ Geräusche – In Satz 4 hörst du nichts. Das Rumpeln steht in Satz 3.
-  - ✗ kurze Sätze – Satz 4 ist ein langer Satz. Die kurzen stehen in Satz 5.
+  - ✗ Geräusche – An Stelle 4 hörst du nichts. Das Rumpeln steht an Stelle 3.
+  - ✗ kurze Sätze – An Stelle 4 steht ein langer Satz. Die kurzen stehen an Stelle 5.
 - Lösung: Verzögerung
 - Erklärung: Die Verzögerung steht kurz vor der Auflösung.
 - Link: [../?via=tutor#satz-vier](../?via=tutor#satz-vier)
 
 ### Aufgabe wo-kurz
 
-- Aufgabe: In Satz 5 werden die Sätze plötzlich ganz kurz. An welcher Stelle der Kurve sind wir?
+- Aufgabe: An Stelle 5 werden die Sätze plötzlich ganz kurz. An welcher Stelle der Kurve sind wir?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ in der Einleitung – Die Einleitung ist Satz 1: ruhig und ohne Problem.
-  - ✗ am Anfang des Spannungsaufbaus – Er beginnt beim Rumpeln in Satz 3.
+  - ✗ in der Einleitung – Die Einleitung ist Stelle 1: ruhig und ohne Problem.
+  - ✗ am Anfang des Spannungsaufbaus – Er beginnt beim Rumpeln an Stelle 3.
   - ✓ am Höhepunkt – Der Deckel geht auf, jetzt entscheidet sich, was in der Tonne ist.
-  - ✗ im Schluss – Der Schluss ist Satz 6: Die Spannung löst sich.
+  - ✗ im Schluss – Der Schluss ist Stelle 6: Die Spannung löst sich.
 - Lösung: am Höhepunkt
 - Erklärung: Kurze Sätze setzt du dort ein, wo es am spannendsten ist.
 - Link: [../?via=tutor#wo-kurz](../?via=tutor#wo-kurz)

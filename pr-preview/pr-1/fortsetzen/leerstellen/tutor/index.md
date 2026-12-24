@@ -59,7 +59,7 @@ Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, ab
 - Sie passt zu dem, wie die Figur **handelt**.
 - Du weißt, was im Text steht und was du nur **vermutest**.
 
-**Passt:** Ben hat sich den Fuß verstaucht. **So nicht:** Ben saß um drei am Brunnen. Dann hätte Aylin ihn gesehen.
+**Passt:** Ben musste mit seiner Oma zum Arzt. **So nicht:** Ben saß um drei am Brunnen. Dann hätte Aylin ihn gesehen.
 
 - **Leerstelle**: Etwas, das eine Geschichte nicht erzählt und das du selbst ergänzen kannst.
 
@@ -111,7 +111,7 @@ Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, ab
   - ✗ „Gleich erzähle ich ihr alles ganz laut vor der ganzen Klasse.“ – Er legt die Schachtel wortlos hin und sieht weg. Er will gerade nicht reden.
   - ✓ „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“ – Er sagt nichts, geht schnell und sieht weg: Er ist unsicher.
   - ✗ „Mir ist völlig egal, ob Aylin mir das jemals verzeiht.“ – Dann würde er ihr kaum etwas mitbringen.
-  - ✗ „Die Schachtel ist für jemand anderen, ich lege sie nur kurz bei ihr ab.“ – Sie waren verabredet, und er sieht den ganzen Vormittag nicht hin. Das passt nicht zu einem Versehen.
+  - ✗ „Die Schachtel ist für jemand anderen, ich lege sie nur kurz bei ihr ab.“ – Dann hätte er keinen Grund, bis zur Pause wegzusehen.
 - Lösung: „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“
 - Erklärung: Was eine Figur denkt, muss zu dem passen, was sie tut.
 - Link: [../?via=tutor#gedanken](../?via=tutor#gedanken)

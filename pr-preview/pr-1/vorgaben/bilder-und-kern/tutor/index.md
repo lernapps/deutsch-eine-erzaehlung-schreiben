@@ -68,6 +68,8 @@ Kern: „Eine Katze fährt mit dem Linienbus.“
 
 ### Übung
 
+Das Kind auf den Bildern heißt **Jana**.
+
 - Aufgabe `dazwischen` (unten)
 
 - Aufgabe `denkt` (unten)
@@ -111,7 +113,7 @@ Deine **Erzähl-Checkliste**, Frage 3: Kommen alle Vorgaben vor, und tragen sie 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Zum Glück ist er wieder heil bei mir unten angekommen.“ – In Bild D hängt er noch oben.
-  - ✗ „Was für ein schöner Abend, gleich geht die Sonne unter.“ – Die Sonne sieht man erst in Bild C, und ihr Problem fehlt.
+  - ✗ „Was für ein schöner Abend, gleich geht die Sonne unter.“ – Die Sonne sieht man erst in Bild C, und Janas Problem fehlt.
   - ✓ „Wie bekomme ich ihn da bloß wieder herunter?“ – Der Gedanke zeigt ihr Problem und führt zur Leiter.
   - ✗ „Heute lasse ich meinen Drachen zum ersten Mal steigen.“ – Das gehört zu Bild B.
 - Lösung: „Wie bekomme ich ihn da bloß wieder herunter?“

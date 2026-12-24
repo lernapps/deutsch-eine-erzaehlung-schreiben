@@ -45,7 +45,7 @@ Eine Geschichte aus der Sicht einer Figur erzählen, die nur weiß, was sie wiss
 
 ### Die Mutter erzählt
 
-„Der süße Brei“ ist nun aus der Sicht der **Mutter** erzählt. Sie sagt „ich“.
+So steht es im Märchen über die **Mutter**. Danach erzählt sie selbst und sagt „ich“.
 
 > Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht.
 >
@@ -111,7 +111,7 @@ Deine **Erzähl-Checkliste**, Frage 4: Halte ich die Reihenfolge der Vorlage ein
 
 - Aufgabe: Wer erzählt diesen Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ich sah unsere Haustür kaum noch, so hoch stand der Brei. – das Mädchen; Ich sah dem Kind den Kummer an und holte mein Töpfchen. – die alte Frau; Ich hörte die Tür und sah mein Kind im Brei stehen. – die Mutter; Auf einmal quoll Brei unter meiner Haustür durch. – eine Nachbarin
+- Lösung: Als ich heimkam, sah ich unsere Haustür kaum noch. – das Mädchen; Ich sah dem Kind den Kummer an und holte mein Töpfchen. – die alte Frau; Ich hörte die Tür und sah mein Kind im Brei stehen. – die Mutter; Auf einmal quoll Brei unter meiner Haustür durch. – eine Nachbarin
 - Erklärung: Jede Figur erzählt nur das, was sie selbst erlebt.
 - Link: [../?via=tutor#wer-spricht](../?via=tutor#wer-spricht)
 

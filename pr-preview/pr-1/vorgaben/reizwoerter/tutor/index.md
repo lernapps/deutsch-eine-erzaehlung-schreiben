@@ -168,11 +168,11 @@ Streich in Gedanken ein Wort. Geht die Geschichte ohne Änderung weiter? Dann tr
 
 ### Aufgabe traegt-nicht
 
-- Aufgabe: Reizwörter: **Fahrrad**, **Regen**, **Eule**. „Auf dem Heimweg platzte mein Fahrradreifen. Im Regen schob ich das Rad durch den Wald. Eine Eule saß auf einem Ast. Endlich sah ich Papas Auto.“ Welches Wort trägt die Geschichte noch nicht?
+- Aufgabe: Die Reizwörter sind Fahrrad, Regen und Eule. „Auf dem Heimweg platzte mein Fahrradreifen. Im Regen sah ich kaum etwas und schob das Rad falsch in den Wald hinein. Eine Eule saß auf einem Ast. Endlich sah ich Papas Auto.“ Welches Wort trägt die Geschichte noch nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Fahrrad – Streich es: Ohne die Panne gäbe es kein Problem.
-  - ✗ Regen – Der Regen macht den Weg schwerer. Er passt zum Spannungsaufbau, auch wenn er noch mehr tun könnte.
+  - ✗ Regen – Ohne den Regen hättest du den richtigen Weg gesehen.
   - ✓ Eule – Streich den Eulen-Satz: Alles läuft genauso weiter.
   - ✗ keines, alle drei tragen – Mach die Streichprobe bei jedem Wort. Bei einem ändert sich nichts.
 - Lösung: Eule

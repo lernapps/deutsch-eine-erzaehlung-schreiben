@@ -101,7 +101,7 @@ Nicht jedes „sagte“ muss weg. Tausch es dort aus, wo man hören soll, **wie*
 
 ### Aufgabe gehen
 
-- Was zu tun ist: Ein Satz mit einer Lücke und dazu, wie die Stelle klingen soll. Das Kind wählt eines von vier Verben und drückt „Prüfen“.
+- Was zu tun ist: Ein Satz mit einer Lücke. Das Kind wählt eines von vier Verben und drückt „Prüfen“.
 - Antwortformat: Ein Verb.
 - Was als richtig zählt: Jedes Verb, das zur Stelle passt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
@@ -112,64 +112,64 @@ Nicht jedes „sagte“ muss weg. Tausch es dort aus, wo man hören soll, **wie*
   - Nr. 2: Welches Verb aus dem Wortfeld gehen passt? Als die Glocke läutete, … Mia zur Tür, weil sie als Erste draußen sein wollte. - schlenderte - flitzte - marschierte - rannte → Lösung: flitzte, rannte
   - Nr. 3: Welches Verb aus dem Wortfeld gehen passt? Nach der Niederlage … Ben mit hängendem Kopf nach Hause. - marschierte - trottete - tänzelte - schlurfte → Lösung: trottete, schlurfte
   - Nr. 4: Welches Verb aus dem Wortfeld gehen passt? Lea hatte gewonnen und … strahlend über den Schulhof. - schlich - tänzelte - hüpfte - trottete → Lösung: tänzelte, hüpfte
-  - Nr. 5: Welches Verb aus dem Wortfeld gehen passt? Im dunklen Keller … Paul mit klopfendem Herzen zum Lichtschalter. - schlich - stürmte - schlenderte - trottete → Lösung: schlich
+  - Nr. 5: Welches Verb aus dem Wortfeld gehen passt? Paul hörte im dunklen Keller ein Geräusch und … ganz vorsichtig, Schritt für Schritt, zum Lichtschalter. - schlich - stürmte - schlenderte - trottete → Lösung: schlich
   - Nr. 6: Welches Verb aus dem Wortfeld gehen passt? Die Katze hatte den Hund bemerkt und … blitzschnell unter das Sofa. - stapfte - flitzte - trottete - huschte → Lösung: flitzte, huschte
-  - Nr. 7: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - schlenderte - stapfte - tappte - hüpfte → Lösung: stapfte
+  - Nr. 7: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - schlich - stapfte - tappte - schlenderte → Lösung: stapfte
   - Nr. 8: Welches Verb aus dem Wortfeld gehen passt? Am Sonntag hatte Opa Zeit und … gemütlich an den Schaufenstern vorbei. - stürmte - bummelte - humpelte - hetzte → Lösung: bummelte
   - Nr. 9: Welches Verb aus dem Wortfeld gehen passt? Der Drache … zur Kühlschranktür, damit niemand ihn hörte. - marschierte - tappte - rannte - trottete → Lösung: tappte
   - Nr. 10: Welches Verb aus dem Wortfeld gehen passt? Als die Glocke läutete, … Mia zur Tür, weil sie als Erste draußen sein wollte. - schlenderte - trottete - humpelte - rannte → Lösung: rannte
   - Nr. 11: Welches Verb aus dem Wortfeld gehen passt? Nach der Niederlage … Ben mit hängendem Kopf nach Hause. - flitzte - hüpfte - trottete - tänzelte → Lösung: trottete
   - Nr. 12: Welches Verb aus dem Wortfeld gehen passt? Lea hatte gewonnen und … strahlend über den Schulhof. - schlurfte - hüpfte - trottete - tänzelte → Lösung: hüpfte, tänzelte
-  - Nr. 13: Welches Verb aus dem Wortfeld gehen passt? Im dunklen Keller … Paul mit klopfendem Herzen zum Lichtschalter. - schlenderte - marschierte - hüpfte - schlich → Lösung: schlich
+  - Nr. 13: Welches Verb aus dem Wortfeld gehen passt? Paul hörte im dunklen Keller ein Geräusch und … ganz vorsichtig, Schritt für Schritt, zum Lichtschalter. - schlenderte - marschierte - hüpfte - schlich → Lösung: schlich
   - Nr. 14: Welches Verb aus dem Wortfeld gehen passt? Die Katze hatte den Hund bemerkt und … blitzschnell unter das Sofa. - trottete - flitzte - schlenderte - stapfte → Lösung: flitzte
-  - Nr. 15: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - tappte - schlich - schlenderte - stapfte → Lösung: stapfte
+  - Nr. 15: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - schlich - schlenderte - stapfte - tappte → Lösung: stapfte
   - Nr. 16: Welches Verb aus dem Wortfeld gehen passt? Am Sonntag hatte Opa Zeit und … gemütlich an den Schaufenstern vorbei. - hetzte - bummelte - stürmte - schlenderte → Lösung: bummelte, schlenderte
   - Nr. 17: Welches Verb aus dem Wortfeld gehen passt? Der Drache … zur Kühlschranktür, damit niemand ihn hörte. - trottete - schlich - rannte - tappte → Lösung: schlich, tappte
   - Nr. 18: Welches Verb aus dem Wortfeld gehen passt? Als die Glocke läutete, … Mia zur Tür, weil sie als Erste draußen sein wollte. - trottete - marschierte - schlich - rannte → Lösung: rannte
   - Nr. 19: Welches Verb aus dem Wortfeld gehen passt? Nach der Niederlage … Ben mit hängendem Kopf nach Hause. - schlurfte - hüpfte - tänzelte - trottete → Lösung: schlurfte, trottete
   - Nr. 20: Welches Verb aus dem Wortfeld gehen passt? Lea hatte gewonnen und … strahlend über den Schulhof. - schlurfte - trottete - humpelte - hüpfte → Lösung: hüpfte
-  - Nr. 21: Welches Verb aus dem Wortfeld gehen passt? Im dunklen Keller … Paul mit klopfendem Herzen zum Lichtschalter. - marschierte - tappte - stürmte - schlenderte → Lösung: tappte
+  - Nr. 21: Welches Verb aus dem Wortfeld gehen passt? Paul hörte im dunklen Keller ein Geräusch und … ganz vorsichtig, Schritt für Schritt, zum Lichtschalter. - marschierte - tappte - stürmte - schlenderte → Lösung: tappte
   - Nr. 22: Welches Verb aus dem Wortfeld gehen passt? Die Katze hatte den Hund bemerkt und … blitzschnell unter das Sofa. - huschte - trottete - flitzte - tänzelte → Lösung: huschte, flitzte
-  - Nr. 23: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - tappte - hüpfte - stapfte - schlenderte → Lösung: stapfte
-  - Nr. 24: Welches Verb aus dem Wortfeld gehen passt? Am Sonntag hatte Opa Zeit und … gemütlich an den Schaufenstern vorbei. - stürmte - humpelte - hetzte - bummelte → Lösung: bummelte
-  - Nr. 25: Welches Verb aus dem Wortfeld gehen passt? Der Drache … zur Kühlschranktür, damit niemand ihn hörte. - polterte - schlich - stapfte - rannte → Lösung: schlich
-  - Nr. 26: Welches Verb aus dem Wortfeld gehen passt? Als die Glocke läutete, … Mia zur Tür, weil sie als Erste draußen sein wollte. - rannte - marschierte - schlich - trottete → Lösung: rannte
-  - Nr. 27: Welches Verb aus dem Wortfeld gehen passt? Nach der Niederlage … Ben mit hängendem Kopf nach Hause. - trottete - marschierte - flitzte - schlurfte → Lösung: trottete, schlurfte
-  - Nr. 28: Welches Verb aus dem Wortfeld gehen passt? Lea hatte gewonnen und … strahlend über den Schulhof. - schlurfte - tänzelte - humpelte - trottete → Lösung: tänzelte
-  - Nr. 29: Welches Verb aus dem Wortfeld gehen passt? Im dunklen Keller … Paul mit klopfendem Herzen zum Lichtschalter. - schlenderte - marschierte - tappte - schlich → Lösung: tappte, schlich
-  - Nr. 30: Welches Verb aus dem Wortfeld gehen passt? Die Katze hatte den Hund bemerkt und … blitzschnell unter das Sofa. - schlenderte - huschte - tänzelte - stapfte → Lösung: huschte
-  - Nr. 31: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - schlich - stapfte - schlenderte - hüpfte → Lösung: stapfte
-  - Nr. 32: Welches Verb aus dem Wortfeld gehen passt? Am Sonntag hatte Opa Zeit und … gemütlich an den Schaufenstern vorbei. - humpelte - stürmte - bummelte - hetzte → Lösung: bummelte
-  - Nr. 33: Welches Verb aus dem Wortfeld gehen passt? Der Drache … zur Kühlschranktür, damit niemand ihn hörte. - schlich - marschierte - rannte - trottete → Lösung: schlich
-  - Nr. 34: Welches Verb aus dem Wortfeld gehen passt? Als die Glocke läutete, … Mia zur Tür, weil sie als Erste draußen sein wollte. - stürmte - marschierte - rannte - humpelte → Lösung: stürmte, rannte
-  - Nr. 35: Welches Verb aus dem Wortfeld gehen passt? Nach der Niederlage … Ben mit hängendem Kopf nach Hause. - schlurfte - hüpfte - tänzelte - flitzte → Lösung: schlurfte
-  - Nr. 36: Welches Verb aus dem Wortfeld gehen passt? Lea hatte gewonnen und … strahlend über den Schulhof. - hüpfte - humpelte - schlich - schlurfte → Lösung: hüpfte
-  - Nr. 37: Welches Verb aus dem Wortfeld gehen passt? Im dunklen Keller … Paul mit klopfendem Herzen zum Lichtschalter. - trottete - schlenderte - hüpfte - schlich → Lösung: schlich
-  - Nr. 38: Welches Verb aus dem Wortfeld gehen passt? Die Katze hatte den Hund bemerkt und … blitzschnell unter das Sofa. - trottete - huschte - tänzelte - stapfte → Lösung: huschte
+  - Nr. 23: Welches Verb aus dem Wortfeld gehen passt? Am Sonntag hatte Opa Zeit und … gemütlich an den Schaufenstern vorbei. - stürmte - humpelte - hetzte - bummelte → Lösung: bummelte
+  - Nr. 24: Welches Verb aus dem Wortfeld gehen passt? Der Drache … zur Kühlschranktür, damit niemand ihn hörte. - polterte - schlich - stapfte - rannte → Lösung: schlich
+  - Nr. 25: Welches Verb aus dem Wortfeld gehen passt? Als die Glocke läutete, … Mia zur Tür, weil sie als Erste draußen sein wollte. - rannte - marschierte - schlich - trottete → Lösung: rannte
+  - Nr. 26: Welches Verb aus dem Wortfeld gehen passt? Nach der Niederlage … Ben mit hängendem Kopf nach Hause. - trottete - marschierte - flitzte - schlurfte → Lösung: trottete, schlurfte
+  - Nr. 27: Welches Verb aus dem Wortfeld gehen passt? Lea hatte gewonnen und … strahlend über den Schulhof. - schlurfte - tänzelte - humpelte - trottete → Lösung: tänzelte
+  - Nr. 28: Welches Verb aus dem Wortfeld gehen passt? Paul hörte im dunklen Keller ein Geräusch und … ganz vorsichtig, Schritt für Schritt, zum Lichtschalter. - schlenderte - marschierte - tappte - schlich → Lösung: tappte, schlich
+  - Nr. 29: Welches Verb aus dem Wortfeld gehen passt? Die Katze hatte den Hund bemerkt und … blitzschnell unter das Sofa. - schlenderte - huschte - tänzelte - stapfte → Lösung: huschte
+  - Nr. 30: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - schlenderte - tappte - schlich - stapfte → Lösung: stapfte
+  - Nr. 31: Welches Verb aus dem Wortfeld gehen passt? Am Sonntag hatte Opa Zeit und … gemütlich an den Schaufenstern vorbei. - humpelte - stürmte - bummelte - hetzte → Lösung: bummelte
+  - Nr. 32: Welches Verb aus dem Wortfeld gehen passt? Der Drache … zur Kühlschranktür, damit niemand ihn hörte. - schlich - marschierte - rannte - trottete → Lösung: schlich
+  - Nr. 33: Welches Verb aus dem Wortfeld gehen passt? Als die Glocke läutete, … Mia zur Tür, weil sie als Erste draußen sein wollte. - stürmte - marschierte - rannte - humpelte → Lösung: stürmte, rannte
+  - Nr. 34: Welches Verb aus dem Wortfeld gehen passt? Nach der Niederlage … Ben mit hängendem Kopf nach Hause. - schlurfte - hüpfte - tänzelte - flitzte → Lösung: schlurfte
+  - Nr. 35: Welches Verb aus dem Wortfeld gehen passt? Lea hatte gewonnen und … strahlend über den Schulhof. - hüpfte - humpelte - schlich - schlurfte → Lösung: hüpfte
+  - Nr. 36: Welches Verb aus dem Wortfeld gehen passt? Paul hörte im dunklen Keller ein Geräusch und … ganz vorsichtig, Schritt für Schritt, zum Lichtschalter. - trottete - schlenderte - hüpfte - schlich → Lösung: schlich
+  - Nr. 37: Welches Verb aus dem Wortfeld gehen passt? Die Katze hatte den Hund bemerkt und … blitzschnell unter das Sofa. - trottete - huschte - tänzelte - stapfte → Lösung: huschte
+  - Nr. 38: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - tappte - schlich - schlenderte - stapfte → Lösung: stapfte
   - Nr. 39: Welches Verb aus dem Wortfeld gehen passt? Am Sonntag hatte Opa Zeit und … gemütlich an den Schaufenstern vorbei. - humpelte - schlenderte - schlich - stürmte → Lösung: schlenderte
   - Nr. 40: Welches Verb aus dem Wortfeld gehen passt? Der Drache … zur Kühlschranktür, damit niemand ihn hörte. - stapfte - schlich - rannte - trottete → Lösung: schlich
   - Nr. 41: Welches Verb aus dem Wortfeld gehen passt? Als die Glocke läutete, … Mia zur Tür, weil sie als Erste draußen sein wollte. - trottete - stürmte - schlich - marschierte → Lösung: stürmte
   - Nr. 42: Welches Verb aus dem Wortfeld gehen passt? Nach der Niederlage … Ben mit hängendem Kopf nach Hause. - schlurfte - tänzelte - trottete - flitzte → Lösung: schlurfte, trottete
   - Nr. 43: Welches Verb aus dem Wortfeld gehen passt? Lea hatte gewonnen und … strahlend über den Schulhof. - humpelte - hüpfte - trottete - tänzelte → Lösung: hüpfte, tänzelte
-  - Nr. 44: Welches Verb aus dem Wortfeld gehen passt? Im dunklen Keller … Paul mit klopfendem Herzen zum Lichtschalter. - trottete - marschierte - stürmte - tappte → Lösung: tappte
+  - Nr. 44: Welches Verb aus dem Wortfeld gehen passt? Paul hörte im dunklen Keller ein Geräusch und … ganz vorsichtig, Schritt für Schritt, zum Lichtschalter. - trottete - marschierte - stürmte - tappte → Lösung: tappte
   - Nr. 45: Welches Verb aus dem Wortfeld gehen passt? Die Katze hatte den Hund bemerkt und … blitzschnell unter das Sofa. - schlenderte - flitzte - tänzelte - stapfte → Lösung: flitzte
-  - Nr. 46: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - stapfte - hüpfte - tappte - schlenderte → Lösung: stapfte
+  - Nr. 46: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - stapfte - schlich - schlenderte - tappte → Lösung: stapfte
   - Nr. 47: Welches Verb aus dem Wortfeld gehen passt? Am Sonntag hatte Opa Zeit und … gemütlich an den Schaufenstern vorbei. - humpelte - stürmte - schlenderte - hetzte → Lösung: schlenderte
   - Nr. 48: Welches Verb aus dem Wortfeld gehen passt? Der Drache … zur Kühlschranktür, damit niemand ihn hörte. - rannte - tappte - trottete - marschierte → Lösung: tappte
   - Nr. 49: Welches Verb aus dem Wortfeld gehen passt? Als die Glocke läutete, … Mia zur Tür, weil sie als Erste draußen sein wollte. - humpelte - stürmte - schlich - rannte → Lösung: stürmte, rannte
   - Nr. 50: Welches Verb aus dem Wortfeld gehen passt? Nach der Niederlage … Ben mit hängendem Kopf nach Hause. - tänzelte - schlurfte - marschierte - trottete → Lösung: schlurfte, trottete
   - Nr. 51: Welches Verb aus dem Wortfeld gehen passt? Lea hatte gewonnen und … strahlend über den Schulhof. - hüpfte - humpelte - tänzelte - schlurfte → Lösung: hüpfte, tänzelte
-  - Nr. 52: Welches Verb aus dem Wortfeld gehen passt? Im dunklen Keller … Paul mit klopfendem Herzen zum Lichtschalter. - trottete - marschierte - hüpfte - tappte → Lösung: tappte
+  - Nr. 52: Welches Verb aus dem Wortfeld gehen passt? Paul hörte im dunklen Keller ein Geräusch und … ganz vorsichtig, Schritt für Schritt, zum Lichtschalter. - trottete - marschierte - hüpfte - tappte → Lösung: tappte
   - Nr. 53: Welches Verb aus dem Wortfeld gehen passt? Die Katze hatte den Hund bemerkt und … blitzschnell unter das Sofa. - flitzte - stapfte - tänzelte - schlenderte → Lösung: flitzte
-  - Nr. 54: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - hüpfte - schlich - schlenderte - stapfte → Lösung: stapfte
+  - Nr. 54: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - schlich - tappte - stapfte - schlenderte → Lösung: stapfte
   - Nr. 55: Welches Verb aus dem Wortfeld gehen passt? Am Sonntag hatte Opa Zeit und … gemütlich an den Schaufenstern vorbei. - schlich - bummelte - hetzte - humpelte → Lösung: bummelte
   - Nr. 56: Welches Verb aus dem Wortfeld gehen passt? Der Drache … zur Kühlschranktür, damit niemand ihn hörte. - trottete - polterte - tappte - schlich → Lösung: tappte, schlich
   - Nr. 57: Welches Verb aus dem Wortfeld gehen passt? Als die Glocke läutete, … Mia zur Tür, weil sie als Erste draußen sein wollte. - trottete - rannte - marschierte - schlich → Lösung: rannte
   - Nr. 58: Welches Verb aus dem Wortfeld gehen passt? Nach der Niederlage … Ben mit hängendem Kopf nach Hause. - tänzelte - hüpfte - schlurfte - marschierte → Lösung: schlurfte
   - Nr. 59: Welches Verb aus dem Wortfeld gehen passt? Lea hatte gewonnen und … strahlend über den Schulhof. - tänzelte - hüpfte - humpelte - schlich → Lösung: tänzelte, hüpfte
-  - Nr. 60: Welches Verb aus dem Wortfeld gehen passt? Im dunklen Keller … Paul mit klopfendem Herzen zum Lichtschalter. - stürmte - schlich - hüpfte - schlenderte → Lösung: schlich
+  - Nr. 60: Welches Verb aus dem Wortfeld gehen passt? Paul hörte im dunklen Keller ein Geräusch und … ganz vorsichtig, Schritt für Schritt, zum Lichtschalter. - stürmte - schlich - hüpfte - schlenderte → Lösung: schlich
   - Nr. 61: Welches Verb aus dem Wortfeld gehen passt? Die Katze hatte den Hund bemerkt und … blitzschnell unter das Sofa. - huschte - stapfte - tänzelte - flitzte → Lösung: huschte, flitzte
-  - Nr. 62: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - tappte - stapfte - schlenderte - hüpfte → Lösung: stapfte
+  - Nr. 62: Welches Verb aus dem Wortfeld gehen passt? Mit beiden Gummistiefeln … Nils wütend durch den Matsch, dass es spritzte. - schlich - tappte - schlenderte - stapfte → Lösung: stapfte
   - Nr. 63: Welches Verb aus dem Wortfeld gehen passt? Am Sonntag hatte Opa Zeit und … gemütlich an den Schaufenstern vorbei. - humpelte - schlenderte - schlich - hetzte → Lösung: schlenderte
   - Nr. 64: Welches Verb aus dem Wortfeld gehen passt? Der Drache … zur Kühlschranktür, damit niemand ihn hörte. - tappte - trottete - stapfte - rannte → Lösung: tappte
   - Nr. 65: Welches Verb aus dem Wortfeld gehen passt? Als die Glocke läutete, … Mia zur Tür, weil sie als Erste draußen sein wollte. - schlich - schlenderte - stürmte - flitzte → Lösung: stürmte, flitzte
@@ -178,7 +178,7 @@ Nicht jedes „sagte“ muss weg. Tausch es dort aus, wo man hören soll, **wie*
 
 ### Aufgabe sagen
 
-- Was zu tun ist: Ein Satz mit einer Lücke und dazu, wie die Stelle klingen soll. Das Kind wählt eines von vier Verben und drückt „Prüfen“.
+- Was zu tun ist: Ein Satz mit einer Lücke. Das Kind wählt eines von vier Verben und drückt „Prüfen“.
 - Antwortformat: Ein Verb.
 - Was als richtig zählt: Jedes Verb, das zur Stelle passt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
@@ -188,70 +188,70 @@ Nicht jedes „sagte“ muss weg. Tausch es dort aus, wo man hören soll, **wie*
   - Nr. 1: Welches Verb aus dem Wortfeld sagen passt? „Pst, die Lehrerin kommt“, … Ida ihrer Nachbarin ins Ohr. - jubelte - raunte - verkündete - brüllte → Lösung: raunte
   - Nr. 2: Welches Verb aus dem Wortfeld sagen passt? „Achtung, der Ball!“, … Tom über den ganzen Platz. - flüsterte - brüllte - sagte - rief → Lösung: brüllte, rief
   - Nr. 3: Welches Verb aus dem Wortfeld sagen passt? „Wir haben gewonnen!“, … die Mädchen und fielen sich um den Hals. - seufzten - jubelten - flüsterten - riefen → Lösung: jubelten, riefen
-  - Nr. 4: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - flüsterte - stotterte - verkündete - stammelte → Lösung: stotterte, stammelte
+  - Nr. 4: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - verkündete - stotterte - stammelte - prahlte → Lösung: stotterte, stammelte
   - Nr. 5: Welches Verb aus dem Wortfeld sagen passt? „Schon wieder Hausaufgaben“, … Emil und verdrehte die Augen. - murrte - hauchte - maulte - prahlte → Lösung: murrte, maulte
-  - Nr. 6: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf er bleiben?“, … Sofia und hielt das Kätzchen fest. - scherzte - bettelte - prahlte - flehte → Lösung: bettelte, flehte
+  - Nr. 6: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf es bleiben?“, … Sofia und hielt das Kätzchen fest. - scherzte - bettelte - prahlte - flehte → Lösung: bettelte, flehte
   - Nr. 7: Welches Verb aus dem Wortfeld sagen passt? „Ich bin der Schnellste der ganzen Welt“, … Finn und streckte die Brust heraus. - seufzte - prahlte - fragte - stammelte → Lösung: prahlte
   - Nr. 8: Welches Verb aus dem Wortfeld sagen passt? „Hm, vielleicht lag der Schlüssel doch woanders“, … Oma leise vor sich hin. - murmelte - brüllte - verkündete - jubelte → Lösung: murmelte
   - Nr. 9: Welches Verb aus dem Wortfeld sagen passt? „Pst, die Lehrerin kommt“, … Ida ihrer Nachbarin ins Ohr. - jubelte - raunte - brüllte - wisperte → Lösung: raunte, wisperte
   - Nr. 10: Welches Verb aus dem Wortfeld sagen passt? „Achtung, der Ball!“, … Tom über den ganzen Platz. - flüsterte - hauchte - fragte - rief → Lösung: rief
   - Nr. 11: Welches Verb aus dem Wortfeld sagen passt? „Wir haben gewonnen!“, … die Mädchen und fielen sich um den Hals. - jammerten - murmelten - jubelten - flüsterten → Lösung: jubelten
-  - Nr. 12: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - stotterte - flüsterte - stammelte - prahlte → Lösung: stotterte, stammelte
+  - Nr. 12: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - jubelte - stammelte - prahlte - stotterte → Lösung: stammelte, stotterte
   - Nr. 13: Welches Verb aus dem Wortfeld sagen passt? „Schon wieder Hausaufgaben“, … Emil und verdrehte die Augen. - flehte - hauchte - murrte - stöhnte → Lösung: murrte, stöhnte
-  - Nr. 14: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf er bleiben?“, … Sofia und hielt das Kätzchen fest. - prahlte - bettelte - befahl - scherzte → Lösung: bettelte
+  - Nr. 14: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf es bleiben?“, … Sofia und hielt das Kätzchen fest. - prahlte - bettelte - befahl - scherzte → Lösung: bettelte
   - Nr. 15: Welches Verb aus dem Wortfeld sagen passt? „Ich bin der Schnellste der ganzen Welt“, … Finn und streckte die Brust heraus. - fragte - flehte - seufzte - prahlte → Lösung: prahlte
   - Nr. 16: Welches Verb aus dem Wortfeld sagen passt? „Hm, vielleicht lag der Schlüssel doch woanders“, … Oma leise vor sich hin. - verkündete - befahl - murmelte - jubelte → Lösung: murmelte
   - Nr. 17: Welches Verb aus dem Wortfeld sagen passt? „Pst, die Lehrerin kommt“, … Ida ihrer Nachbarin ins Ohr. - jubelte - wisperte - rief - verkündete → Lösung: wisperte
   - Nr. 18: Welches Verb aus dem Wortfeld sagen passt? „Achtung, der Ball!“, … Tom über den ganzen Platz. - hauchte - sagte - murmelte - rief → Lösung: rief
   - Nr. 19: Welches Verb aus dem Wortfeld sagen passt? „Wir haben gewonnen!“, … die Mädchen und fielen sich um den Hals. - riefen - murmelten - flüsterten - jubelten → Lösung: riefen, jubelten
-  - Nr. 20: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - flüsterte - stammelte - scherzte - jubelte → Lösung: stammelte
+  - Nr. 20: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - jubelte - prahlte - scherzte - stammelte → Lösung: stammelte
   - Nr. 21: Welches Verb aus dem Wortfeld sagen passt? „Schon wieder Hausaufgaben“, … Emil und verdrehte die Augen. - jubelte - stöhnte - murrte - flehte → Lösung: stöhnte, murrte
-  - Nr. 22: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf er bleiben?“, … Sofia und hielt das Kätzchen fest. - flehte - prahlte - bettelte - murrte → Lösung: flehte, bettelte
+  - Nr. 22: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf es bleiben?“, … Sofia und hielt das Kätzchen fest. - flehte - prahlte - bettelte - murrte → Lösung: flehte, bettelte
   - Nr. 23: Welches Verb aus dem Wortfeld sagen passt? „Ich bin der Schnellste der ganzen Welt“, … Finn und streckte die Brust heraus. - fragte - stammelte - prahlte - seufzte → Lösung: prahlte
   - Nr. 24: Welches Verb aus dem Wortfeld sagen passt? „Hm, vielleicht lag der Schlüssel doch woanders“, … Oma leise vor sich hin. - jubelte - brüllte - murmelte - befahl → Lösung: murmelte
   - Nr. 25: Welches Verb aus dem Wortfeld sagen passt? „Pst, die Lehrerin kommt“, … Ida ihrer Nachbarin ins Ohr. - rief - flüsterte - brüllte - jubelte → Lösung: flüsterte
   - Nr. 26: Welches Verb aus dem Wortfeld sagen passt? „Achtung, der Ball!“, … Tom über den ganzen Platz. - rief - sagte - murmelte - hauchte → Lösung: rief
   - Nr. 27: Welches Verb aus dem Wortfeld sagen passt? „Wir haben gewonnen!“, … die Mädchen und fielen sich um den Hals. - jubelten - seufzten - jammerten - riefen → Lösung: jubelten, riefen
-  - Nr. 28: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - flüsterte - jubelte - stotterte - prahlte → Lösung: stotterte
+  - Nr. 28: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - jubelte - stotterte - scherzte - prahlte → Lösung: stotterte
   - Nr. 29: Welches Verb aus dem Wortfeld sagen passt? „Schon wieder Hausaufgaben“, … Emil und verdrehte die Augen. - prahlte - flehte - maulte - stöhnte → Lösung: maulte, stöhnte
-  - Nr. 30: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf er bleiben?“, … Sofia und hielt das Kätzchen fest. - befahl - flehte - murrte - scherzte → Lösung: flehte
+  - Nr. 30: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf es bleiben?“, … Sofia und hielt das Kätzchen fest. - befahl - flehte - murrte - scherzte → Lösung: flehte
   - Nr. 31: Welches Verb aus dem Wortfeld sagen passt? „Ich bin der Schnellste der ganzen Welt“, … Finn und streckte die Brust heraus. - flehte - prahlte - seufzte - stammelte → Lösung: prahlte
   - Nr. 32: Welches Verb aus dem Wortfeld sagen passt? „Hm, vielleicht lag der Schlüssel doch woanders“, … Oma leise vor sich hin. - brüllte - murmelte - befahl - jubelte → Lösung: murmelte
   - Nr. 33: Welches Verb aus dem Wortfeld sagen passt? „Pst, die Lehrerin kommt“, … Ida ihrer Nachbarin ins Ohr. - flüsterte - verkündete - jubelte - rief → Lösung: flüsterte
   - Nr. 34: Welches Verb aus dem Wortfeld sagen passt? „Achtung, der Ball!“, … Tom über den ganzen Platz. - schrie - sagte - rief - fragte → Lösung: schrie, rief
   - Nr. 35: Welches Verb aus dem Wortfeld sagen passt? „Wir haben gewonnen!“, … die Mädchen und fielen sich um den Hals. - riefen - murmelten - flüsterten - jammerten → Lösung: riefen
-  - Nr. 36: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - stammelte - scherzte - verkündete - flüsterte → Lösung: stammelte
+  - Nr. 36: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - stammelte - scherzte - verkündete - jubelte → Lösung: stammelte
   - Nr. 37: Welches Verb aus dem Wortfeld sagen passt? „Schon wieder Hausaufgaben“, … Emil und verdrehte die Augen. - hauchte - stöhnte - prahlte - murrte → Lösung: stöhnte, murrte
-  - Nr. 38: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf er bleiben?“, … Sofia und hielt das Kätzchen fest. - prahlte - flehte - murrte - scherzte → Lösung: flehte
+  - Nr. 38: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf es bleiben?“, … Sofia und hielt das Kätzchen fest. - prahlte - flehte - murrte - scherzte → Lösung: flehte
   - Nr. 39: Welches Verb aus dem Wortfeld sagen passt? „Hm, vielleicht lag der Schlüssel doch woanders“, … Oma leise vor sich hin. - murmelte - brüllte - jubelte - befahl → Lösung: murmelte
   - Nr. 40: Welches Verb aus dem Wortfeld sagen passt? „Pst, die Lehrerin kommt“, … Ida ihrer Nachbarin ins Ohr. - brüllte - flüsterte - jubelte - rief → Lösung: flüsterte
   - Nr. 41: Welches Verb aus dem Wortfeld sagen passt? „Achtung, der Ball!“, … Tom über den ganzen Platz. - hauchte - schrie - murmelte - sagte → Lösung: schrie
   - Nr. 42: Welches Verb aus dem Wortfeld sagen passt? „Wir haben gewonnen!“, … die Mädchen und fielen sich um den Hals. - riefen - flüsterten - jubelten - jammerten → Lösung: riefen, jubelten
-  - Nr. 43: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - stammelte - flüsterte - stotterte - verkündete → Lösung: stammelte, stotterte
+  - Nr. 43: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - scherzte - stammelte - prahlte - stotterte → Lösung: stammelte, stotterte
   - Nr. 44: Welches Verb aus dem Wortfeld sagen passt? „Schon wieder Hausaufgaben“, … Emil und verdrehte die Augen. - prahlte - flehte - jubelte - stöhnte → Lösung: stöhnte
-  - Nr. 45: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf er bleiben?“, … Sofia und hielt das Kätzchen fest. - befahl - bettelte - murrte - scherzte → Lösung: bettelte
+  - Nr. 45: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf es bleiben?“, … Sofia und hielt das Kätzchen fest. - befahl - bettelte - murrte - scherzte → Lösung: bettelte
   - Nr. 46: Welches Verb aus dem Wortfeld sagen passt? „Ich bin der Schnellste der ganzen Welt“, … Finn und streckte die Brust heraus. - prahlte - stammelte - fragte - seufzte → Lösung: prahlte
   - Nr. 47: Welches Verb aus dem Wortfeld sagen passt? „Hm, vielleicht lag der Schlüssel doch woanders“, … Oma leise vor sich hin. - brüllte - murmelte - verkündete - jubelte → Lösung: murmelte
   - Nr. 48: Welches Verb aus dem Wortfeld sagen passt? „Pst, die Lehrerin kommt“, … Ida ihrer Nachbarin ins Ohr. - jubelte - flüsterte - rief - verkündete → Lösung: flüsterte
   - Nr. 49: Welches Verb aus dem Wortfeld sagen passt? „Achtung, der Ball!“, … Tom über den ganzen Platz. - fragte - schrie - murmelte - rief → Lösung: schrie, rief
   - Nr. 50: Welches Verb aus dem Wortfeld sagen passt? „Wir haben gewonnen!“, … die Mädchen und fielen sich um den Hals. - flüsterten - riefen - seufzten - jubelten → Lösung: riefen, jubelten
-  - Nr. 51: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - jubelte - stammelte - flüsterte - stotterte → Lösung: stammelte, stotterte
+  - Nr. 51: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - stammelte - scherzte - stotterte - jubelte → Lösung: stammelte, stotterte
   - Nr. 52: Welches Verb aus dem Wortfeld sagen passt? „Schon wieder Hausaufgaben“, … Emil und verdrehte die Augen. - hauchte - maulte - flehte - stöhnte → Lösung: maulte, stöhnte
-  - Nr. 53: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf er bleiben?“, … Sofia und hielt das Kätzchen fest. - bettelte - scherzte - murrte - befahl → Lösung: bettelte
+  - Nr. 53: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf es bleiben?“, … Sofia und hielt das Kätzchen fest. - bettelte - scherzte - murrte - befahl → Lösung: bettelte
   - Nr. 54: Welches Verb aus dem Wortfeld sagen passt? „Ich bin der Schnellste der ganzen Welt“, … Finn und streckte die Brust heraus. - stammelte - flehte - seufzte - prahlte → Lösung: prahlte
   - Nr. 55: Welches Verb aus dem Wortfeld sagen passt? „Hm, vielleicht lag der Schlüssel doch woanders“, … Oma leise vor sich hin. - murmelte - brüllte - befahl - verkündete → Lösung: murmelte
   - Nr. 56: Welches Verb aus dem Wortfeld sagen passt? „Pst, die Lehrerin kommt“, … Ida ihrer Nachbarin ins Ohr. - brüllte - rief - flüsterte - wisperte → Lösung: flüsterte, wisperte
   - Nr. 57: Welches Verb aus dem Wortfeld sagen passt? „Achtung, der Ball!“, … Tom über den ganzen Platz. - hauchte - rief - sagte - murmelte → Lösung: rief
   - Nr. 58: Welches Verb aus dem Wortfeld sagen passt? „Wir haben gewonnen!“, … die Mädchen und fielen sich um den Hals. - flüsterten - murmelten - riefen - seufzten → Lösung: riefen
-  - Nr. 59: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - stotterte - stammelte - jubelte - scherzte → Lösung: stotterte, stammelte
+  - Nr. 59: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - stotterte - stammelte - scherzte - verkündete → Lösung: stotterte, stammelte
   - Nr. 60: Welches Verb aus dem Wortfeld sagen passt? „Schon wieder Hausaufgaben“, … Emil und verdrehte die Augen. - jubelte - murrte - hauchte - prahlte → Lösung: murrte
-  - Nr. 61: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf er bleiben?“, … Sofia und hielt das Kätzchen fest. - flehte - scherzte - murrte - bettelte → Lösung: flehte, bettelte
+  - Nr. 61: Welches Verb aus dem Wortfeld sagen passt? „Bitte, bitte, darf es bleiben?“, … Sofia und hielt das Kätzchen fest. - flehte - scherzte - murrte - bettelte → Lösung: flehte, bettelte
   - Nr. 62: Welches Verb aus dem Wortfeld sagen passt? „Ich bin der Schnellste der ganzen Welt“, … Finn und streckte die Brust heraus. - fragte - prahlte - seufzte - stammelte → Lösung: prahlte
   - Nr. 63: Welches Verb aus dem Wortfeld sagen passt? „Hm, vielleicht lag der Schlüssel doch woanders“, … Oma leise vor sich hin. - murmelte - befahl - brüllte - verkündete → Lösung: murmelte
   - Nr. 64: Welches Verb aus dem Wortfeld sagen passt? „Pst, die Lehrerin kommt“, … Ida ihrer Nachbarin ins Ohr. - wisperte - rief - brüllte - jubelte → Lösung: wisperte
   - Nr. 65: Welches Verb aus dem Wortfeld sagen passt? „Achtung, der Ball!“, … Tom über den ganzen Platz. - murmelte - flüsterte - schrie - brüllte → Lösung: schrie, brüllte
   - Nr. 66: Welches Verb aus dem Wortfeld sagen passt? „Wir haben gewonnen!“, … die Mädchen und fielen sich um den Hals. - murmelten - jubelten - flüsterten - jammerten → Lösung: jubelten
-  - Nr. 67: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - stotterte - prahlte - verkündete - stammelte → Lösung: stotterte, stammelte
+  - Nr. 67: Welches Verb aus dem Wortfeld sagen passt? „Da … da bewegt sich etwas hinter dem Vorhang“, … Jonas. - stotterte - scherzte - stammelte - prahlte → Lösung: stotterte, stammelte
 
 ### Aufgabe verbessern
 

@@ -84,7 +84,7 @@ Deine ganze **Erzähl-Checkliste**:
 1. Hat meine Geschichte Einleitung, Hauptteil mit Höhepunkt und Schluss?
 2. Steigt die Spannung bis zum Höhepunkt, mit wörtlicher Rede und treffenden Verben?
 3. Kommen alle Vorgaben vor, und tragen sie meine Geschichte?
-4. Halte ich die Vorlage ein, und weiß meine Erzählfigur nur, was sie wissen kann?
+4. Halte ich die Reihenfolge der Vorlage ein, erzähle ich mit eigenen Worten, und weiß meine Erzählfigur nur, was sie wissen kann?
 5. Passt meine Fortsetzung zu den Figuren und zum Geschehen?
 
 - Aufgabe `eigene-geschichte` (unten)
@@ -176,10 +176,10 @@ Deine ganze **Erzähl-Checkliste**:
 - Aufgabe: Zum Abschluss: Hol deinen Plan von der Seite „Die Kurve prüfen“ (oder plane neu) und schreib daraus deine ganze Geschichte. Überarbeite sie danach mit den Fragen 1 bis 3.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Geschichte hat Einleitung, Hauptteil mit Höhepunkt und Schluss. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
-  - P2 (Inhalt) Die Spannung steigt bis zum Höhepunkt. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
-  - P3 (Inhalt) Treffende Verben und wörtliche Rede kommen vor. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
-  - P4 (Inhalt) Alles aus deinem Plan trägt die Geschichte. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
+  - P1 (Inhalt) Die Geschichte hat Einleitung, Hauptteil mit Höhepunkt und Schluss. Quelle: [/aufbau/erzaehlkurve/#regel](../../../aufbau/erzaehlkurve/#regel)
+  - P2 (Inhalt) Die Spannung steigt bis zum Höhepunkt. Quelle: [/spannend/hoehepunkt-dehnen/#regel](../../../spannend/hoehepunkt-dehnen/#regel)
+  - P3 (Inhalt) Treffende Verben und wörtliche Rede kommen vor. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
+  - P4 (Inhalt) Alles aus deinem Plan kommt vor und ist für die Handlung wichtig. Quelle: [/aufbau/kurve-pruefen/#regel](../../../aufbau/kurve-pruefen/#regel)
   - P5 (Form) Du erzählst in der Vergangenheit und in ganzen Sätzen.
 - Musterantwort: *Ein Anfang, wie er klingen kann:* Beim Sportfest stand ich als Letzte in der Staffel. Mein Schnürsenkel hing lose, aber ich sah nur auf den Stab, der gleich kommen musste.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
