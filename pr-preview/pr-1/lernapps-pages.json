@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "aufbau/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/schreibplan"
+    },
+    {
+      "path": "aufbau/erzaehlkurve/",
+      "title": "Die Erzählkurve",
+      "competencies": [
+        "erzaehlung-aufbauen"
+      ]
+    }
+  ]
+}
