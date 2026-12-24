@@ -1,0 +1,108 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Den Höhepunkt dehnen
+description: Den wichtigsten Augenblick in kleinen Schritten erzählen.
+competencies:
+  - spannend-erzaehlen
+scope: |
+  Gerafft erzählen heißt, viel Zeit in wenigen Worten zusammenzufassen. Gedehnt erzählen heißt, einen kurzen Augenblick in kleinen Schritten zu erzählen, mit Handlungen, Sinneseindrücken, Gedanken und wörtlicher Rede. Am Höhepunkt wird gedehnt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Augenblick
+    blocks:
+      - type: text
+        text: |
+          Ein Elfmeter dauert nur wenige Sekunden. Trotzdem kann man lange davon erzählen.
+      - type: single-choice
+        id: gedehnt
+        text: Welche Stelle erzählt den Schuss gedehnt?
+        options:
+          - text: Am Nachmittag spielten wir, es gab einen Elfmeter, ich traf, und danach gingen wir heim.
+            correct: false
+            info: Ein ganzer Nachmittag passt in einen Satz. Das ist gerafft.
+          - text: Ich legte den Ball hin. Ich hörte mein Herz. Drei Schritte zurück. „Jetzt“, flüsterte ich.
+            correct: true
+            info: Jeder kleine Schritt bekommt einen eigenen Satz.
+          - text: Der Sportplatz hat zwei Tore, eine Bank und einen Zaun, den wir im Frühling gestrichen haben.
+            correct: false
+            info: Lang ist das, aber es erzählt nichts vom Schuss.
+          - text: Ich schoss den Elfmeter, er ging hinein, und wir hatten das Spiel gewonnen.
+            correct: false
+            info: "Schuss und Ergebnis in einem Satz: Das ist gerafft."
+        explanation: "Gedehnt ist nicht einfach lang. Gedehnt heißt: den wichtigen Augenblick Schritt für Schritt erzählen."
+  - type: section
+    id: regel
+    title: Raffen und dehnen
+    blocks:
+      - type: text
+        text: |
+          **Gerafft** erzählst du, was nicht so wichtig ist: viel Zeit, wenige Worte. **Gedehnt** erzählst du den Höhepunkt: wenig Zeit, viele Einzelheiten.
+
+          Zum Dehnen helfen vier Dinge:
+
+          - kleine **Handlungen** nacheinander
+          - was du **siehst, hörst, spürst**
+          - **Gedanken** und Gefühle
+          - **wörtliche Rede**
+      - type: example
+        title: Derselbe Augenblick
+        blocks:
+          - type: text
+            text: |
+              **Gerafft:** Ich sprang vom Dreimeterbrett.
+
+              **Gedehnt:** Meine Zehen krallten sich an die Kante. Unten glitzerte das Wasser, winzig weit weg. „Trau dich!“, rief Ali. Ich holte Luft und machte den Schritt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: schritte
+        text: Die Katze sitzt auf dem Ast, du holst sie herunter. Bring den Augenblick in die richtige Reihenfolge.
+        items:
+          - Ich stellte die Leiter an den Stamm und prüfte, ob sie wackelte.
+          - Sprosse für Sprosse stieg ich nach oben, bis ich den Ast erreichte.
+          - Oben streckte ich die Hand aus, und die Katze schnupperte an meinen Fingern.
+          - Mit ihr im Arm kletterte ich vorsichtig wieder hinunter.
+        explanation: "Beim Dehnen folgt ein kleiner Schritt logisch auf den anderen: Leiter, hinauf, zugreifen, hinunter."
+      - type: single-choice
+        id: rede
+        text: Am Höhepunkt ruft jemand etwas. Welcher Satz mit eingeschobenem Begleitsatz ist richtig?
+        options:
+          - text: „Halt, rief Sara, die Brücke ist morsch!“
+            correct: false
+            info: Der Begleitsatz steht in der Rede. Er braucht eigene Anführungszeichen ringsum.
+          - text: „Halt“, rief Sara, „die Brücke ist morsch!“
+            correct: true
+            info: Die Rede ist zweimal eingeschlossen, der Begleitsatz steht zwischen zwei Kommas.
+          - text: „Halt“ rief Sara „die Brücke ist morsch!“
+            correct: false
+            info: Vor und nach dem Begleitsatz fehlen die Kommas.
+          - text: „Halt,“ rief Sara, „die Brücke ist morsch!“
+            correct: false
+            info: Das erste Komma steht hinter dem schließenden Anführungszeichen, nicht davor.
+        explanation: "Beim eingeschobenen Begleitsatz steht: Rede, Komma, Begleitsatz, Komma, Rede."
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: dehnen-schreiben
+        task: |
+          „Ich fing den Ball.“ Es ist der entscheidende Fang im letzten Augenblick. Dehne ihn auf vier bis sechs Sätze.
+        points:
+          - text: Der Augenblick ist in mehrere kleine Schritte zerlegt.
+            source: /spannend/hoehepunkt-dehnen/#regel
+          - text: Man erfährt, was du siehst, hörst oder spürst.
+            source: /spannend/hoehepunkt-dehnen/#regel
+          - text: Ein Gedanke oder wörtliche Rede kommt vor.
+            source: /spannend/hoehepunkt-dehnen/#regel
+          - text: Ob du den Ball fängst, erfährt man erst im letzten Satz.
+            source: /spannend/hoehepunkt-dehnen/#regel
+          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
+            kind: form
+        solution: |
+          *Eine Möglichkeit:* Der Ball flog hoch über das Netz. Die Sonne blendete mich. „Meiner!“, schrie ich und lief rückwärts. Was, wenn ich stolperte? Ich streckte die Arme, so weit ich konnte, und spürte das Leder in meinen Händen.
+      - type: text
+        text: |
+          Deine **Erzähl-Checkliste**, Frage 2: Steigt die Spannung bis zum Höhepunkt, mit wörtlicher Rede und treffenden Verben?

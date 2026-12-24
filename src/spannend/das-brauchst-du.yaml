@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: die Zeichen bei der wörtlichen Rede."
+recap: deutsch/woertliche-rede-zeichensetzen
+scope: |
+  Wiederholung: Zeichensetzung bei wörtlicher Rede mit vorangestelltem, nachgestelltem und eingeschobenem Begleitsatz.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich setze bei der **wörtlichen Rede** die Zeichen richtig. Der **Begleitsatz** sagt, wer spricht.
+
+      - **Vorn:** Mia rief: „Komm schnell!“
+      - **Hinten:** „Komm schnell!“, rief Mia.
+      - **Dazwischen:** „Komm“, rief Mia, „sonst sind wir zu spät!“
+  - type: single-choice
+    id: zeichen
+    text: Welcher Satz hat alle Zeichen richtig?
+    options:
+      - text: „Warte auf mich!“ rief Ben.
+        correct: false
+        info: Vor dem nachgestellten Begleitsatz fehlt das Komma.
+      - text: „Warte auf mich!“, rief Ben.
+        correct: true
+        info: Das Ausrufezeichen bleibt in den Anführungszeichen, dann folgt das Komma.
+      - text: „Warte auf mich, rief Ben!“
+        correct: false
+        info: Der Begleitsatz gehört nicht in die Anführungszeichen.
+      - text: „Warte auf mich“! rief Ben.
+        correct: false
+        info: Das Ausrufezeichen gehört zur Rede, also vor das schließende Anführungszeichen. Dann kommt das Komma.
+    explanation: Die Anführungszeichen umschließen nur, was gesprochen wird. Vor einem nachgestellten Begleitsatz
+      steht ein Komma.

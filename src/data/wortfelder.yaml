@@ -1,0 +1,156 @@
+# Wortfelder für die Verbwahl. Für diese App geschrieben (CC BY 4.0). Format wie `einsetzen` im Wortnetz (K-14,
+# lernapps/deutsch-woerter-und-sprachebenen): id, kern, saetze; dazu stimmung. passt: jedes dieser Verben ist richtig.
+- id: gehen
+  kern:
+    wort: gehen
+    art: Verb
+  saetze:
+    - satz: Der Drache ___ zur Kühlschranktür, damit niemand ihn hörte.
+      stimmung: leise und vorsichtig
+      passt:
+        - schlich
+        - tappte
+      falsch:
+        - wort: stapfte
+          grund: „stapfte“ ist ein schwerer, lauter Schritt.
+        - wort: rannte
+          grund: „rannte“ ist schnell, und schnelle Schritte hört man.
+        - wort: marschierte
+          grund: „marschierte“ klingt laut und im Takt.
+        - wort: polterte
+          grund: „polterte“ ist sehr laut.
+    - satz: Als die Glocke läutete, ___ Mia zur Tür, weil sie als Erste draußen sein wollte.
+      stimmung: eilig
+      passt:
+        - rannte
+        - flitzte
+        - stürmte
+      falsch:
+        - wort: schlenderte
+          grund: Wer schlendert, lässt sich Zeit.
+        - wort: schlich
+          grund: „schlich“ ist leise und langsam.
+        - wort: trottete
+          grund: „trottete“ klingt müde und lustlos.
+        - wort: humpelte
+          grund: Wer humpelt, kommt nur mit Mühe voran.
+    - satz: Nach der Niederlage ___ Ben mit hängendem Kopf nach Hause.
+      stimmung: traurig und ohne Schwung
+      passt:
+        - trottete
+        - schlurfte
+      falsch:
+        - wort: hüpfte
+          grund: Wer hüpft, ist fröhlich.
+        - wort: flitzte
+          grund: „flitzte“ ist schnell und voller Schwung.
+        - wort: marschierte
+          grund: „marschierte“ klingt kräftig und entschlossen.
+        - wort: tänzelte
+          grund: „tänzelte“ klingt leicht und gut gelaunt.
+    - satz: Lea hatte gewonnen und ___ strahlend über den Schulhof.
+      stimmung: fröhlich
+      passt:
+        - hüpfte
+        - tänzelte
+      falsch:
+        - wort: schlurfte
+          grund: „schlurfte“ klingt müde.
+        - wort: trottete
+          grund: „trottete“ klingt lustlos.
+        - wort: schlich
+          grund: Wer schleicht, will nicht bemerkt werden.
+        - wort: humpelte
+          grund: Wer humpelt, hat Schmerzen.
+    - satz: Im dunklen Keller ___ Paul mit klopfendem Herzen zum Lichtschalter.
+      stimmung: ängstlich und vorsichtig
+      passt:
+        - schlich
+        - tappte
+      falsch:
+        - wort: stürmte
+          grund: „stürmte“ ist schnell und ohne Zögern.
+        - wort: hüpfte
+          grund: „hüpfte“ klingt unbeschwert.
+        - wort: marschierte
+          grund: „marschierte“ klingt sicher und mutig.
+        - wort: schlenderte
+          grund: Wer schlendert, hat keine Sorge.
+- id: sagen
+  kern:
+    wort: sagen
+    art: Verb
+  saetze:
+    - satz: „Pst, die Lehrerin kommt“, ___ Ida ihrer Nachbarin ins Ohr.
+      stimmung: leise und geheim
+      passt:
+        - flüsterte
+        - wisperte
+        - raunte
+      falsch:
+        - wort: brüllte
+          grund: Wer brüllt, verrät jedes Geheimnis.
+        - wort: jubelte
+          grund: „jubelte“ ist laut und voller Freude.
+        - wort: verkündete
+          grund: Wer verkündet, will, dass alle es hören.
+        - wort: rief
+          grund: Wer ruft, spricht laut.
+    - satz: „Achtung, der Ball!“, ___ Tom über den ganzen Platz.
+      stimmung: laut und warnend
+      passt:
+        - rief
+        - brüllte
+        - schrie
+      falsch:
+        - wort: flüsterte
+          grund: Ein Flüstern hört man nicht über den ganzen Platz.
+        - wort: murmelte
+          grund: Wer murmelt, spricht kaum hörbar.
+        - wort: hauchte
+          grund: „hauchte“ ist fast ohne Ton.
+        - wort: fragte
+          grund: Eine Warnung ist keine Frage.
+    - satz: „Wir haben gewonnen!“, ___ die Mädchen und fielen sich um den Hals.
+      stimmung: voller Freude
+      passt:
+        - jubelten
+        - riefen
+      falsch:
+        - wort: murmelten
+          grund: Wer murmelt, freut sich nicht laut.
+        - wort: jammerten
+          grund: Wer jammert, ist unzufrieden.
+        - wort: seufzten
+          grund: Ein Seufzer klingt müde oder traurig.
+        - wort: flüsterten
+          grund: Eine so große Freude bleibt nicht leise.
+    - satz: „Da … da bewegt sich etwas hinter dem Vorhang“, ___ Jonas.
+      stimmung: ängstlich, die Stimme zittert
+      passt:
+        - stammelte
+        - stotterte
+      falsch:
+        - wort: jubelte
+          grund: „jubelte“ ist voller Freude.
+        - wort: prahlte
+          grund: Wer prahlt, fühlt sich stark.
+        - wort: verkündete
+          grund: „verkündete“ klingt sicher und feierlich.
+        - wort: scherzte
+          grund: Wer scherzt, hat keine Angst.
+    - satz: „Schon wieder Hausaufgaben“, ___ Emil und verdrehte die Augen.
+      stimmung: genervt
+      passt:
+        - murrte
+        - maulte
+        - stöhnte
+      falsch:
+        - wort: jubelte
+          grund: Emil freut sich nicht.
+        - wort: hauchte
+          grund: „hauchte“ klingt zart und geheimnisvoll.
+        - wort: flehte
+          grund: Wer fleht, bittet dringend um etwas.
+        - wort: prahlte
+          grund: Mit Hausaufgaben gibt Emil nicht an.

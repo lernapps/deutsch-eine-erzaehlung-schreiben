@@ -1,0 +1,126 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Spannungsmittel
+description: Andeutung, Verzögerung, Gedanken und Gefühle, Geräusche und kurze Sätze einsetzen.
+competencies:
+  - spannend-erzaehlen
+scope: |
+  Fünf Spannungsmittel: Andeutung (etwas wird nur halb verraten), Verzögerung (die Auflösung wird hinausgeschoben), Gedanken und Gefühle, Geräusche, kurze Sätze.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wann klopft dein Herz?
+    blocks:
+      - type: single-choice
+        id: start
+        text: Ein Kind kommt abends in den Schuppen. Welcher Anfang macht dich neugierig?
+        options:
+          - text: Im Schuppen lag unser alter Gartenschlauch.
+            correct: false
+            info: Alles ist gesagt. Es gibt nichts zu erwarten.
+          - text: Die Schuppentür stand offen. Dabei schloss Opa sie immer ab.
+            correct: true
+            info: "Du fragst dich sofort: Wer war da? Etwas ist anders als sonst."
+          - text: Der Schuppen ist aus Holz und grün gestrichen.
+            correct: false
+            info: Das beschreibt nur, wie er aussieht.
+          - text: Im Schuppen war eine Katze, die sich dort ausruhte.
+            correct: false
+            info: Die Auflösung steht schon da. Es bleibt keine Frage offen.
+        explanation: Spannung entsteht, wenn eine Frage offenbleibt.
+  - type: section
+    id: regel
+    title: Fünf Mittel
+    blocks:
+      - type: text
+        text: |
+          Mit **Spannungsmitteln** hältst du die Frage „Wie geht es weiter?“ offen.
+      - type: example
+        title: So klingt es, und so nicht
+        blocks:
+          - type: text
+            text: |
+              **Andeutung:** Dabei sollte das erst der Anfang sein.
+              *Nicht:* Dann kam ein Hund, und alles wurde gut.
+
+              **Verzögerung:** Ich griff nach der Klinke. Irgendwo tropfte Wasser. Ich zögerte.
+              *Nicht:* Ich machte die Tür auf und sah den Hund.
+
+              **Gedanken und Gefühle:** Mir wurde ganz kalt. Was, wenn er noch da war?
+              *Nicht:* Ich stand im Flur.
+
+              **Geräusche:** Knarr. Dann ein Kratzen an der Wand.
+              *Nicht:* Es war etwas zu hören.
+
+              **Kurze Sätze:** Stille. Ein Schatten. Ich rannte.
+              *Nicht:* Nachdem es still geworden war, sah ich einen Schatten und beschloss, ein wenig zu laufen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: mittel-zuordnen
+        text: Welches Spannungsmittel steckt in der Stelle?
+        pairs:
+          - left: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen.
+            right: Andeutung
+          - left: Ich hob den Deckel. Erst nur einen Spalt. Dann hielt ich inne und lauschte.
+            right: Verzögerung
+          - left: Mein Bauch zog sich zusammen. Sollte ich weglaufen?
+            right: Gedanken und Gefühle
+          - left: Plock. Plock. Hinter mir raschelte Papier.
+            right: Geräusche
+          - left: Licht aus. Tür zu. Niemand da.
+            right: kurze Sätze
+        explanation: Die Andeutung verrät nur halb, die Verzögerung schiebt auf, Gedanken und Gefühle zeigen das Innere,
+          Geräusche lassen mithören, kurze Sätze machen Tempo.
+      - type: single-choice
+        id: wirkung
+        text: „Die Kiste wackelte. Ein Mal. Zwei Mal. Dann nichts.“ Was bewirken die kurzen Sätze?
+        options:
+          - text: Sie erklären genau, warum die Kiste wackelt.
+            correct: false
+            info: Erklärt wird nichts. Gerade das macht neugierig.
+          - text: Sie machen die Stelle ruhig und gemütlich.
+            correct: false
+            info: Gemütlich wäre ein langer, fließender Satz.
+          - text: Sie lassen dich jeden Augenblick einzeln miterleben.
+            correct: true
+            info: Nach jedem Punkt hältst du kurz an und wartest.
+          - text: Sie zeigen, dass die Geschichte jetzt zu Ende ist.
+            correct: false
+            info: Die Frage, was in der Kiste ist, ist noch offen.
+        explanation: Kurze Sätze bremsen beim Lesen und machen die Stelle gespannt.
+      - type: single-choice
+        id: verzoegern
+        text: Der Brief mit dem Ergebnis ist da. Welche Fassung zögert die Auflösung hinaus?
+        options:
+          - text: Ich riss den Brief auf. Ich hatte gewonnen! Dann erzählte ich es allen.
+            correct: false
+            info: Das Ergebnis steht schon im zweiten Satz.
+          - text: Ich hatte gewonnen, das stand in dem Brief, den ich langsam öffnete.
+            correct: false
+            info: Der Gewinn steht am Anfang. Langsam öffnen nützt dann nichts mehr.
+          - text: Der Brief kam am Montag mit der Post, zusammen mit einer Zeitung und viel Werbung.
+            correct: false
+            info: Das ist ausführlich, aber es führt nicht zur Auflösung hin.
+          - text: Ich drehte den Umschlag um. Meine Finger zitterten. Erst beim dritten Versuch riss das Papier.
+            correct: true
+            info: Jeder Satz bringt dich näher heran, aber das Ergebnis fehlt noch.
+        explanation: "Verzögern heißt: kurz vor der Auflösung kleine Schritte erzählen, ohne sie zu verraten."
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: mittel-schreiben
+        task: |
+          In deiner Brotdose bewegt sich etwas. Schreib drei bis fünf Sätze, bevor du den Deckel öffnest. Nutze zwei Spannungsmittel.
+        points:
+          - text: Du hast zwei verschiedene Spannungsmittel verwendet.
+            source: /spannend/spannungsmittel/#regel
+          - text: Es wird noch nicht verraten, was in der Dose ist.
+            source: /spannend/spannungsmittel/#regel
+          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
+            kind: form
+        solution: |
+          *Eine Möglichkeit (Geräusche, Gedanken):* Schab, schab. Ich starrte auf meine Brotdose. Hatte ich heute Morgen wirklich nur Brot eingepackt? Vorsichtig legte ich die Hand auf den Deckel.
