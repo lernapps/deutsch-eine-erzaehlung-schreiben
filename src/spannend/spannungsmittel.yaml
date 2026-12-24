@@ -1,0 +1,181 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Spannungsmittel
+description: Andeutung, Verzögerung, Gedanken und Gefühle, Geräusche und kurze Sätze einsetzen.
+competencies:
+  - spannend-erzaehlen
+scope: |
+  Fünf Spannungsmittel: Andeutung (etwas wird nur halb verraten), Verzögerung (die Auflösung wird hinausgeschoben), Gedanken und Gefühle, Geräusche, kurze Sätze.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wann klopft dein Herz?
+    blocks:
+      - type: single-choice
+        id: start
+        text: Ein Kind kommt abends in den Schuppen. Welcher Anfang macht dich neugierig?
+        options:
+          - text: Im Schuppen lag wie immer unser alter, grüner Gartenschlauch.
+            correct: false
+            info: Alles ist gesagt. Es gibt nichts zu erwarten.
+          - text: Die Schuppentür stand offen. Dabei schloss Opa sie immer ab.
+            correct: true
+            info: "Du fragst dich sofort: Wer war da? Etwas ist anders als sonst."
+          - text: Der Schuppen ist aus Holz, hat ein Fenster und ist grün gestrichen.
+            correct: false
+            info: Das beschreibt nur, wie er aussieht.
+          - text: Im Schuppen war eine Katze, die sich dort ausruhte.
+            correct: false
+            info: Die Auflösung steht schon da. Es bleibt keine Frage offen.
+        explanation: Spannung entsteht, wenn eine Frage offenbleibt.
+  - type: section
+    id: regel
+    title: Fünf Mittel
+    blocks:
+      - type: text
+        text: |
+          Mit **Spannungsmitteln** hältst du die Frage „Wie geht es weiter?“ offen.
+
+          - **Andeutung:** halb verraten, was kommt. Meist früh.
+          - **Verzögerung:** die Auflösung hinausschieben. Kurz vor dem Höhepunkt.
+          - **Gedanken und Gefühle:** zeigen, was in dir vorgeht.
+          - **Geräusche:** die Leser mithören lassen.
+          - **Kurze Sätze:** vor allem am Höhepunkt.
+
+          **Häufiger Fehler:** gleich auflösen („Es knackte. Es war nur die Katze.“).
+      - type: figure
+        image: images/erzaehlkurve.svg
+        alt: "Die Erzählkurve: flach in der Einleitung, steigend im Spannungsaufbau, oben beim Höhepunkt, fallend im Schluss."
+        caption: "Wo welches Mittel wirkt: Andeutung früh, Verzögerung kurz vor dem höchsten Punkt, kurze Sätze ganz oben."
+        source: eigene Zeichnung
+        author: lernapps
+        licence: CC-BY-4.0
+      - type: example
+        title: So klingt es, und so nicht
+        blocks:
+          - type: text
+            text: |
+              **Andeutung:** Dabei sollte das erst der Anfang sein.
+              *Nicht:* Dann kam ein Hund, und alles wurde gut.
+
+              **Verzögerung:** Ich griff nach der Klinke. Irgendwo tropfte Wasser. Ich zögerte.
+              *Nicht:* Ich machte die Tür auf und sah den Hund.
+
+              **Gedanken und Gefühle:** Mir wurde ganz kalt. Was, wenn er noch da war?
+              *Nicht:* Ich stand im Flur.
+
+              **Geräusche:** Knarr. Dann ein Kratzen an der Wand.
+              *Nicht:* Es war etwas zu hören.
+
+              **Kurze Sätze:** Stille. Ein Schatten. Ich rannte.
+              *Nicht:* Nachdem es still geworden war, sah ich einen Schatten und beschloss, ein wenig zu laufen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: mittel-zuordnen
+        text: Welches Spannungsmittel steckt in der Stelle?
+        pairs:
+          - left: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen.
+            right: Andeutung
+          - left: Ich hob den Deckel erst nur einen winzigen Spalt weit an, rückte meine Brille zurecht und sah noch einmal zur Tür.
+            right: Verzögerung
+          - left: Warum nur hatte ich den Zettel nicht gelesen, und was würde Mama jetzt von mir denken?
+            right: Gedanken und Gefühle
+          - left: Unter meinem Bett schabte etwas, und gleich darauf quietschte leise eine Sprungfeder.
+            right: Geräusche
+          - left: Licht aus. Tür zu. Niemand da.
+            right: kurze Sätze
+        hint: "Frag: Wird etwas angedeutet, verzögert, gedacht, gehört oder knapp gesagt?"
+        explanation: Jedes Mittel hält die Spannung auf seine Weise.
+      - type: single-choice
+        id: wirkung
+        text: „Die Kiste wackelte. Ein Mal. Zwei Mal. Dann nichts.“ Was bewirken die kurzen Sätze?
+        options:
+          - text: Sie erklären genau, warum die Kiste wackelt.
+            correct: false
+            info: Erklärt wird nichts. Gerade das macht neugierig.
+          - text: Sie machen die Stelle ruhig und gemütlich.
+            correct: false
+            info: Gemütlich wäre ein langer, fließender Satz.
+          - text: Sie lassen dich jeden Augenblick einzeln miterleben.
+            correct: true
+            info: Nach jedem Punkt hältst du kurz an und wartest.
+          - text: Sie zeigen, dass die Geschichte jetzt zu Ende ist.
+            correct: false
+            info: Die Frage, was in der Kiste ist, ist noch offen.
+        explanation: Kurze Sätze heben jeden Augenblick einzeln hervor und machen die Stelle atemlos.
+      - type: single-choice
+        id: verzoegern
+        text: Der Brief mit dem Ergebnis ist da. Welche Fassung zögert die Auflösung hinaus?
+        options:
+          - text: Ich riss den Brief sofort auf. Ich hatte gewonnen! Dann rief ich laut und erzählte es allen.
+            correct: false
+            info: Das Ergebnis steht schon im zweiten Satz.
+          - text: Ich hatte gewonnen, das stand in dem Brief, den ich am Küchentisch ganz langsam und vorsichtig öffnete.
+            correct: false
+            info: Der Gewinn steht am Anfang. Langsam öffnen nützt dann nichts mehr.
+          - text: Der Brief kam am Montag mit der Post, zusammen mit einer Zeitung und viel Werbung.
+            correct: false
+            info: Das ist ausführlich, aber es führt nicht zur Auflösung hin.
+          - text: Ich drehte den Umschlag um. Meine Finger zitterten. Erst beim dritten Versuch riss das Papier.
+            correct: true
+            info: Jeder Satz bringt dich näher heran, aber das Ergebnis fehlt noch.
+        explanation: "Verzögern heißt: kurz vor der Auflösung kleine Schritte erzählen, ohne sie zu verraten."
+      # reading-text
+      - type: text
+        text: |
+          Eine ganze Geschichte:
+
+          (1) Am Abend sollte ich nur schnell den Müll hinausbringen. (2) Später wünschte ich, ich hätte bis morgen gewartet. (3) In der Tonne rumpelte es. (4) Ich fasste den Deckel, ließ wieder los, sah mich um und fasste noch einmal zu. (5) Deckel auf. Zwei Augen. Ein Fauchen. (6) Es war der dicke Waschbär aus Nachbars Garten.
+      - type: single-choice
+        id: satz-vier
+        text: Welches Spannungsmittel steckt an Stelle 4?
+        options:
+          - text: Andeutung
+            correct: false
+            info: "Die Andeutung steht an Stelle 2: Er verrät halb, was noch kommt."
+          - text: Verzögerung
+            correct: true
+            info: "Greifen, loslassen, umsehen: Das Öffnen wird hinausgeschoben."
+          - text: Geräusche
+            correct: false
+            info: An Stelle 4 hörst du nichts. Das Rumpeln steht an Stelle 3.
+          - text: kurze Sätze
+            correct: false
+            info: An Stelle 4 steht ein langer Satz. Die kurzen stehen an Stelle 5.
+        explanation: Die Verzögerung steht kurz vor der Auflösung.
+      - type: single-choice
+        id: wo-kurz
+        text: An Stelle 5 werden die Sätze plötzlich ganz kurz. In welchem Teil der Kurve sind wir?
+        options:
+          - text: in der Einleitung
+            correct: false
+            info: "Die Einleitung ist Stelle 1: ruhig und ohne Problem."
+          - text: am Anfang des Spannungsaufbaus
+            correct: false
+            info: Er beginnt beim Rumpeln an Stelle 3.
+          - text: am Höhepunkt
+            correct: true
+            info: Der Deckel geht auf, jetzt entscheidet sich, was in der Tonne ist.
+          - text: im Schluss
+            correct: false
+            info: "Der Schluss ist Stelle 6: Die Spannung löst sich."
+        explanation: Kurze Sätze setzt du dort ein, wo es am spannendsten ist.
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: mittel-schreiben
+        task: |
+          In deiner Brotdose bewegt sich etwas. Schreib drei bis fünf Sätze, bevor du den Deckel öffnest. Nutze zwei Spannungsmittel.
+        points:
+          - text: Du hast zwei verschiedene Spannungsmittel verwendet.
+            source: /spannend/spannungsmittel/#regel
+          - text: Es wird noch nicht verraten, was in der Dose ist.
+            source: /spannend/spannungsmittel/#regel
+          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
+            kind: form
+        solution: |
+          *Eine Möglichkeit (Geräusche, Gedanken):* Schab, schab. Ich starrte auf meine Brotdose. Hatte ich heute Morgen wirklich nur Brot eingepackt? Vorsichtig legte ich die Hand auf den Deckel.

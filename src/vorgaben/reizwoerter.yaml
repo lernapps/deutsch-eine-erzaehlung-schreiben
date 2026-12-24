@@ -1,0 +1,194 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Reizwörter
+description: Aus vorgegebenen Wörtern eine Geschichte planen, in der jedes wichtig ist.
+competencies:
+  - erzaehlen-nach-vorgaben
+scope: |
+  Bei einer Reizwortgeschichte müssen alle vorgegebenen Wörter vorkommen und die Handlung tragen. Ein Wort trägt die Geschichte, wenn ohne es etwas Wichtiges anders liefe. Die Geschichte hat genau einen Höhepunkt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Drei Wörter
+    blocks:
+      - type: text
+        text: |
+          Die Aufgabe lautet: Erzähle eine Geschichte mit den Wörtern **Schlüssel**, **Keller** und **Hund**.
+      - type: single-choice
+        id: tragend
+        text: Bei welcher Idee braucht die Geschichte alle drei Wörter?
+        options:
+          - text: Ich gehe mit meinem Hund lange in den Park. Auf dem Weg denke ich an Schlüssel und an den Keller.
+            correct: false
+            info: Schlüssel und Keller werden nur erwähnt. Ohne sie passiert genau dasselbe.
+          - text: Die Kellertür ist zugefallen. Mein Hund scharrt an einer Kiste und findet dort den alten Schlüssel.
+            correct: true
+            info: Der Keller ist die Falle, der Hund findet die Rettung, der Schlüssel öffnet die Tür.
+          - text: Ich suche meinen Schlüssel, finde ihn in der Jacke und gehe dann mit dem Hund spazieren.
+            correct: false
+            info: Der Keller fehlt, und der Hund hat mit dem Schlüssel nichts zu tun.
+          - text: Im Keller steht ein Regal. Ein Hund bellt draußen. Mein Schlüssel ist silbern.
+            correct: false
+            info: Das sind drei Sätze nebeneinander. Es entsteht keine Handlung.
+        explanation: Ein Reizwort trägt die Geschichte, wenn ohne es etwas Wichtiges anders liefe.
+  - type: section
+    id: regel
+    title: Jedes Wort arbeitet mit
+    blocks:
+      - type: text
+        text: |
+          Bei einer **Reizwortgeschichte** bekommst du Wörter, die alle vorkommen müssen. So planst du:
+
+          1. Überlege, welches Wort am spannendsten ist. Es passt oft zum Problem oder zum Höhepunkt.
+          2. Verbinde die Wörter durch eine Handlung: Eines führt zum nächsten.
+          3. Entscheide dich für **einen** Höhepunkt.
+      - type: note
+        title: Die Probe
+        blocks:
+          - type: text
+            text: |
+              Streich in Gedanken ein Wort. Geht die Geschichte ohne Änderung weiter? Dann trägt das Wort noch nicht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: reiz-legen
+        component: Erzaehlkurve
+        props:
+          modus: planen
+          reizlisten:
+            data: reizwoerter
+          texte:
+            aufgabe:
+              Diese drei Reizwörter sollen in deine Geschichte. Leg jedes dorthin, wo du es brauchen willst. Genau eines der
+              Wörter kommt an den Höhepunkt.
+            zonen:
+              - id: einleitung
+                name: Einleitung
+                frage: Wer, wann, wo?
+              - id: spannungsaufbau
+                name: Spannungsaufbau
+                frage: Wird das Problem größer?
+              - id: hoehepunkt
+                name: Höhepunkt
+                frage: Entscheidet sich hier, wie es ausgeht?
+              - id: schluss
+                name: Schluss
+                frage: Wie endet die Geschichte?
+            vorrat: Stichworte
+            zone: "{n} {zone}, Stichworte: {anzahl}"
+            platz: Platz {platz} von {von} im Spannungsaufbau
+            hoch: früher
+            runter: später
+            leer: noch leer
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Stichworten: {karte}"
+            falschZone: "Dieser Satz passt nicht zu „{gewaehlt}“: „{abschnitt}“ {grund}"
+            falschFolge: Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Was muss vor diesem Satz passiert sein? „{abschnitt}“
+            leereZone: "{zone} ist noch leer. {frage}"
+            einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
+            unbeantwortet: Leg jedes Stichwort in eines der vier Felder. Dann kannst du prüfen.
+            gruende:
+              einleitung: Hier erfährst du, wer, wann und wo. Noch gibt es kein Problem.
+              problem: Hier geht zum ersten Mal etwas schief.
+              steigerung: Das Problem wird hier noch größer. Entschieden ist noch nichts.
+              hoehepunkt: Hier handelt die Figur, und es entscheidet sich, wie es ausgeht.
+              schluss: Die Aufregung ist vorbei, und die Geschichte klingt aus.
+            deineKurve: "So sieht deine Kurve aus:"
+            deineKurveText: "So viele Stichworte liegen je Teil: Einleitung {e}, Spannungsaufbau {s}, Höhepunkt {h}, Schluss {z}."
+            passtHoehepunkt: "Frag dich: Passt dein Höhepunkt zum spannendsten Stichwort?"
+            falschAnker: "„{wort}“ passt nicht zu „{gewaehlt}“. Frag dich: {frage}"
+            muster: "Eine mögliche Lösung (andere sind auch richtig):"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                zonen:
+                  Turnhalle: einleitung
+                  Schlüssel: spannungsaufbau
+                  Entdeckung: hoehepunkt
+                folge:
+                  - Schlüssel
+          rejected:
+            - seed: 1
+              answer:
+                zonen:
+                  Turnhalle: hoehepunkt
+                  Schlüssel: hoehepunkt
+                  Entdeckung: hoehepunkt
+                folge: []
+      - type: single-choice
+        id: traegt-nicht
+        text:
+          Die Reizwörter sind Fahrrad, Regen und Eule. „Auf dem Heimweg platzte mein Fahrradreifen. Im Regen sah ich kaum
+          etwas und schob das Rad falsch in den Wald hinein. Eine Eule saß auf einem Ast. Endlich sah ich Papas Auto.“
+          Welches Wort trägt die Geschichte noch nicht?
+        options:
+          - text: Fahrrad
+            correct: false
+            info: "Streich es: Ohne die Panne gäbe es kein Problem."
+          - text: Regen
+            correct: false
+            info: Ohne den Regen hättest du den richtigen Weg gesehen.
+          - text: Eule
+            correct: true
+            info: "Streich den Eulen-Satz: Alles läuft genauso weiter."
+          - text: keines, alle drei tragen
+            correct: false
+            info: Mach die Streichprobe bei jedem Wort. Bei einem ändert sich nichts.
+        explanation: Die Streichprobe zeigt, welches Wort nur erwähnt ist.
+      - type: single-choice
+        id: mitarbeiten
+        text: Wie lässt du die Eule in der Geschichte mitarbeiten?
+        options:
+          - text: Die Eule saß auf einem sehr hohen Ast und hatte große gelbe Augen.
+            correct: false
+            info: Schön beschrieben, aber streichen könntest du sie immer noch.
+          - text: Die Eule flog auf, und im Scheinwerferlicht hinter ihr entdeckte ich die Straße.
+            correct: true
+            info: Jetzt hängt die Rettung an der Eule.
+          - text: Zu Hause malte ich am Abend ein Bild von der Eule in mein Heft.
+            correct: false
+            info: Das kommt nach dem Ende und ändert nichts an der Handlung.
+          - text: Ich dachte kurz daran, dass Eulen nachts besonders gut sehen können.
+            correct: false
+            info: Ein Gedanke ohne Folgen. Die Handlung bleibt gleich.
+        explanation: Ein Reizwort arbeitet mit, wenn durch es etwas geschieht.
+      - type: single-choice
+        id: zwei-hoehepunkte
+        text:
+          "Kim plant: „Ich finde im Wald eine Höhle. Ich rette ein Reh aus einem Zaun. Am nächsten Tag gewinne ich den
+          Staffellauf.“ Was ist schwierig?"
+        options:
+          - text: Die Geschichte hat zu wenige Figuren, die miteinander sprechen.
+            correct: false
+            info: Eine Geschichte kann auch mit einer Figur spannend sein.
+          - text: Die Geschichte spielt an zu vielen Orten, die alle draußen liegen.
+            correct: false
+            info: Wo es spielt, darfst du wählen.
+          - text: Die Geschichte hat zwei Höhepunkte, die nicht zusammengehören.
+            correct: true
+            info: Rettung und Staffellauf sind zwei Geschichten. Wähle eine.
+          - text: Die Rettung des Rehs ist zu kurz erzählt, sonst passt aber alles.
+            correct: false
+            info: Ausführlicher erzählen hilft. Die zwei Geschichten bleiben aber zwei.
+        explanation: Eine Erzählung läuft auf einen Höhepunkt zu. Alles andere bereitet ihn vor oder löst ihn auf.
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: reiz-schreiben
+        task: |
+          Schreib eine kurze Geschichte mit den Reizwörtern **Brücke**, **Trompete** und **Nebel**. Plane zuerst in Stichworten an der Erzählkurve.
+        points:
+          - text: Alle drei Reizwörter kommen vor.
+            source: /vorgaben/reizwoerter/#regel
+          - text: Fehlte eines der Wörter, müsste die Geschichte anders laufen.
+            source: /vorgaben/reizwoerter/#regel
+          - text: Es gibt genau einen Höhepunkt.
+            source: /vorgaben/reizwoerter/#regel
+          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
+            kind: form
+        solution: |
+          *Eine Möglichkeit:* Am Morgen übte ich auf der alten Brücke Trompete. Plötzlich zog so dichter Nebel auf, dass ich das Ufer nicht mehr sah. Irgendwo rief mein kleiner Bruder. Ich blies, so laut ich konnte, und er ging dem Klang nach, bis er vor mir stand. Seitdem darf ich sogar sonntags üben.

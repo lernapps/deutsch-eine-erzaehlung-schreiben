@@ -1,0 +1,243 @@
+# Wortfelder für die Verbwahl. Für diese App geschrieben (CC BY 4.0). Format wie `einsetzen` im Wortnetz (K-14,
+# lernapps/deutsch-woerter-und-sprachebenen): id, kern, saetze; dazu stimmung. passt: jedes dieser Verben ist richtig.
+- id: gehen
+  kern:
+    wort: gehen
+    art: Verb
+  saetze:
+    - satz: Der Drache ___ zur Kühlschranktür, damit niemand ihn hörte.
+      stimmung: niemand soll den Drachen hören
+      passt:
+        - schlich
+        - tappte
+      falsch:
+        - wort: stapfte
+          grund: Wer stapft, macht schwere, laute Schritte.
+        - wort: rannte
+          grund: „rannte“ ist schnell, und schnelle Schritte hört man.
+        - wort: marschierte
+          grund: „marschierte“ klingt laut und im Takt.
+        - wort: polterte
+          grund: „polterte“ ist sehr laut.
+        - wort: trottete
+          grund: Wer trottet, ist langsam, aber nicht leise.
+    - satz: Als die Glocke läutete, ___ Mia zur Tür, weil sie als Erste draußen sein wollte.
+      stimmung: Mia hat keine Sekunde zu verlieren
+      passt:
+        - rannte
+        - flitzte
+        - stürmte
+      falsch:
+        - wort: schlenderte
+          grund: Wer schlendert, lässt sich Zeit.
+        - wort: schlich
+          grund: „schlich“ ist leise und langsam.
+        - wort: trottete
+          grund: „trottete“ klingt müde und lustlos.
+        - wort: humpelte
+          grund: Wer humpelt, kommt nur mit Mühe voran.
+        - wort: marschierte
+          grund: Wer marschiert, geht zügig im Takt, aber nicht in größter Eile.
+    - satz: Nach der Niederlage ___ Ben mit hängendem Kopf nach Hause.
+      stimmung: Ben ist enttäuscht und ohne Schwung
+      passt:
+        - trottete
+        - schlurfte
+      falsch:
+        - wort: hüpfte
+          grund: Wer hüpft, ist fröhlich.
+        - wort: flitzte
+          grund: „flitzte“ ist schnell und voller Schwung.
+        - wort: marschierte
+          grund: „marschierte“ klingt kräftig und entschlossen.
+        - wort: tänzelte
+          grund: „tänzelte“ klingt leicht und gut gelaunt.
+    - satz: Lea hatte gewonnen und ___ strahlend über den Schulhof.
+      stimmung: Lea könnte vor Freude die ganze Welt umarmen
+      passt:
+        - hüpfte
+        - tänzelte
+      falsch:
+        - wort: schlurfte
+          grund: „schlurfte“ klingt müde.
+        - wort: trottete
+          grund: „trottete“ klingt lustlos.
+        - wort: schlich
+          grund: Wer schleicht, will nicht bemerkt werden.
+        - wort: humpelte
+          grund: Wer humpelt, hat Schmerzen.
+    - satz: Paul hörte im dunklen Keller ein Geräusch und ___ ganz vorsichtig, Schritt für Schritt, zum Lichtschalter.
+      stimmung: Paul fürchtet, dass dort unten jemand ist
+      passt:
+        - schlich
+        - tappte
+      falsch:
+        - wort: stürmte
+          grund: „stürmte“ ist schnell und ohne Zögern.
+        - wort: hüpfte
+          grund: „hüpfte“ klingt unbeschwert.
+        - wort: marschierte
+          grund: „marschierte“ klingt sicher und mutig.
+        - wort: schlenderte
+          grund: Wer schlendert, hat keine Sorge.
+        - wort: trottete
+          grund: Wer trottet, ist müde, nicht ängstlich und vorsichtig.
+    - satz: Die Katze hatte den Hund bemerkt und ___ blitzschnell unter das Sofa.
+      stimmung: die Katze flieht
+      passt:
+        - huschte
+        - flitzte
+      falsch:
+        - wort: schlenderte
+          grund: Wer schlendert, hat keine Eile.
+        - wort: trottete
+          grund: „trottete“ ist viel zu langsam für eine Flucht.
+        - wort: tänzelte
+          grund: Wer tänzelt, ist gut gelaunt.
+        - wort: stapfte
+          grund: Wer stapft, tritt schwer und laut auf, nicht blitzschnell.
+    - satz: Mit beiden Gummistiefeln ___ Nils wütend durch den Matsch, dass es spritzte.
+      stimmung: Nils ist wütend
+      passt:
+        - stapfte
+      falsch:
+        - wort: schlich
+          grund: Wer schleicht, ist leise. Da spritzt nichts.
+        - wort: schlenderte
+          grund: Wer schlendert, ist entspannt.
+        - wort: tappte
+          grund: Wer tappt, ist vorsichtig.
+    - satz: Am Sonntag hatte Opa Zeit und ___ gemütlich an den Schaufenstern vorbei.
+      stimmung: Opa hat es nicht eilig
+      passt:
+        - schlenderte
+        - bummelte
+      falsch:
+        - wort: hetzte
+          grund: Wer hetzt, hat es eilig.
+        - wort: schlich
+          grund: Opa versteckt sich nicht.
+        - wort: stürmte
+          grund: „stürmte“ ist wild und schnell.
+        - wort: humpelte
+          grund: Von Schmerzen ist keine Rede.
+- id: sagen
+  kern:
+    wort: sagen
+    art: Verb
+  saetze:
+    - satz: „Pst, die Lehrerin kommt“, ___ Ida ihrer Nachbarin ins Ohr.
+      stimmung: nur die Nachbarin darf es hören
+      passt:
+        - flüsterte
+        - wisperte
+        - raunte
+      falsch:
+        - wort: brüllte
+          grund: Wer brüllt, verrät jedes Geheimnis.
+        - wort: jubelte
+          grund: „jubelte“ ist laut und voller Freude.
+        - wort: verkündete
+          grund: Wer verkündet, will, dass alle es hören.
+        - wort: rief
+          grund: Wer ruft, spricht laut.
+    - satz: „Achtung, der Ball!“, ___ Tom über den ganzen Platz.
+      stimmung: alle auf dem Platz müssen die Warnung hören
+      passt:
+        - rief
+        - brüllte
+        - schrie
+      falsch:
+        - wort: flüsterte
+          grund: Ein Flüstern hört man nicht über den ganzen Platz.
+        - wort: murmelte
+          grund: Wer murmelt, spricht kaum hörbar.
+        - wort: hauchte
+          grund: „hauchte“ ist fast ohne Ton.
+        - wort: fragte
+          grund: Eine Warnung ist keine Frage.
+        - wort: sagte
+          grund: „sagte“ verrät nicht, dass Tom laut warnt.
+    - satz: „Wir haben gewonnen!“, ___ die Mädchen und fielen sich um den Hals.
+      stimmung: die Mädchen sind außer sich vor Freude
+      passt:
+        - jubelten
+        - riefen
+      falsch:
+        - wort: murmelten
+          grund: Wer murmelt, freut sich nicht laut.
+        - wort: jammerten
+          grund: Wer jammert, ist unzufrieden.
+        - wort: seufzten
+          grund: Ein Seufzer klingt müde oder traurig.
+        - wort: flüsterten
+          grund: Eine so große Freude bleibt nicht leise.
+    - satz: „Da … da bewegt sich etwas hinter dem Vorhang“, ___ Jonas.
+      stimmung: Jonas zittert vor Angst
+      passt:
+        - stammelte
+        - stotterte
+      falsch:
+        - wort: jubelte
+          grund: „jubelte“ ist voller Freude.
+        - wort: prahlte
+          grund: Wer prahlt, fühlt sich stark.
+        - wort: verkündete
+          grund: „verkündete“ klingt sicher und feierlich.
+        - wort: scherzte
+          grund: Wer scherzt, hat keine Angst.
+    - satz: „Schon wieder Hausaufgaben“, ___ Emil und verdrehte die Augen.
+      stimmung: Emil hat gar keine Lust
+      passt:
+        - murrte
+        - maulte
+        - stöhnte
+      falsch:
+        - wort: jubelte
+          grund: Emil freut sich nicht.
+        - wort: hauchte
+          grund: „hauchte“ klingt zart und geheimnisvoll.
+        - wort: flehte
+          grund: Wer fleht, bittet dringend um etwas.
+        - wort: prahlte
+          grund: Mit Hausaufgaben gibt Emil nicht an.
+    - satz: „Bitte, bitte, darf es bleiben?“, ___ Sofia und hielt das Kätzchen fest.
+      stimmung: Sofia bittet dringend
+      passt:
+        - flehte
+        - bettelte
+      falsch:
+        - wort: befahl
+          grund: Wer befiehlt, bittet nicht.
+        - wort: prahlte
+          grund: Wer prahlt, gibt an.
+        - wort: murrte
+          grund: Wer murrt, ist unzufrieden.
+        - wort: scherzte
+          grund: Es ist ihr ernst.
+    - satz: „Ich bin der Schnellste der ganzen Welt“, ___ Finn und streckte die Brust heraus.
+      stimmung: Finn gibt an
+      passt:
+        - prahlte
+      falsch:
+        - wort: flehte
+          grund: Wer fleht, bittet um etwas.
+        - wort: stammelte
+          grund: Wer stammelt, ist unsicher.
+        - wort: seufzte
+          grund: Ein Seufzer klingt müde.
+        - wort: fragte
+          grund: Finn stellt keine Frage.
+    - satz: „Hm, vielleicht lag der Schlüssel doch woanders“, ___ Oma leise vor sich hin.
+      stimmung: Oma spricht mit sich selbst
+      passt:
+        - murmelte
+      falsch:
+        - wort: brüllte
+          grund: Oma spricht leise.
+        - wort: jubelte
+          grund: Sie freut sich nicht.
+        - wort: befahl
+          grund: Sie spricht mit niemandem, dem sie etwas befehlen könnte.
+        - wort: verkündete
+          grund: Wer verkündet, will gehört werden.

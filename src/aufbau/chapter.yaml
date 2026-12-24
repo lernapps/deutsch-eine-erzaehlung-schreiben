@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Aufbau einer Erzählung
+summary: Einleitung, Spannungsaufbau, Höhepunkt und Schluss liegen auf der Erzählkurve.
+pages: [das-brauchst-du, erzaehlkurve, kurve-pruefen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /aufbau/erzaehlkurve/#zone-bestimmen
+        - /aufbau/erzaehlkurve/#kurve-legen
+        - /aufbau/kurve-pruefen/#teil-fehlt
+        - /aufbau/kurve-pruefen/#zu-frueh

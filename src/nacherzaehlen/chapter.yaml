@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nacherzählen
+summary: Eine Geschichte mit eigenen Worten erzählen, auch aus der Sicht einer anderen Figur.
+pages:
+  - vorlage
+  - andere-sicht
+selfAssessment:
+  pages:
+    - exercises:
+        - /nacherzaehlen/vorlage/#brei-legen
+        - /nacherzaehlen/vorlage/#vergangenheit
+        - /nacherzaehlen/andere-sicht/#wissen
+        - /nacherzaehlen/andere-sicht/#wer-spricht

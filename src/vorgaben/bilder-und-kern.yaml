@@ -1,0 +1,170 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Bilder und Erzählkern
+description: Aus einer Bildfolge oder einem Erzählkern eine ganze Geschichte machen.
+competencies:
+  - erzaehlen-nach-vorgaben
+scope: |
+  Bei einer Bildergeschichte bringt man die Bilder in die richtige Reihenfolge und erzählt auch, was zwischen ihnen passiert. Ein Erzählkern ist eine knappe Nachricht über ein Ereignis; daraus macht man Einleitung, Spannungsaufbau, Höhepunkt und Schluss und erfindet Einzelheiten dazu, ohne dem Kern zu widersprechen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Bilder ordnen
+    blocks:
+      - type: ordering
+        id: bilder-ordnen
+        text: Die vier Bilder sind durcheinander. In welcher Reihenfolge ist es passiert?
+        material:
+          - type: figure
+            image: images/drachen-bilder.svg
+            alt:
+              "Vier Zeichnungen. Bild A: Ein Kind steigt auf einer Leiter zu einem Drachen im Baum. Bild B: Ein Kind lässt einen
+              Drachen fliegen. Bild C: Ein Kind hält einen Drachen mit Flicken, die Sonne geht unter. Bild D: Der
+              Drachen hängt im Baum, das Kind hält die Schnur."
+            caption: Eine Bildfolge. Achte auf den Flicken und die Sonne.
+            source: eigene Zeichnung
+            author: lernapps
+            licence: CC-BY-4.0
+        items:
+          - Bild B
+          - Bild D
+          - Bild A
+          - Bild C
+        explanation:
+          Erst fliegt der Drachen (B), dann hängt er fest (D), dann holt das Kind ihn (A). Den Flicken hat er erst am
+          Abend (C).
+  - type: section
+    id: regel
+    title: Zwischen den Bildern
+    blocks:
+      - type: text
+        text: |
+          Eine **Bildfolge** zeigt nur Augenblicke. Du erzählst auch, was dazwischen passiert, was jemand denkt und sagt.
+
+          Ein **Erzählkern** ist eine knappe Nachricht, zum Beispiel: „Ein Junge findet im Bus eine Geige.“ Daraus machst du eine Geschichte mit allen vier Teilen. Du darfst Namen, Orte und Einzelheiten erfinden. Dem Kern darfst du nicht widersprechen.
+      - type: example
+        title: Vom Kern zum Plan
+        blocks:
+          - type: text
+            text: |
+              Kern: „Eine Katze fährt mit dem Linienbus.“
+
+              - **Einleitung:** Nachmittag, Haltestelle, Busfahrerin Aylin
+              - **Spannungsaufbau:** Katze springt hinein, niemand kann sie fangen
+              - **Höhepunkt:** An der Endstation läuft sie zu einer Haustür
+              - **Schluss:** Sie wohnt dort
+
+              **So nicht:** „Die Katze wollte mitfahren, blieb aber zu Hause.“ Das widerspricht dem Kern.
+      - type: definition
+        term: Erzählkern
+        explanation: Eine knappe Nachricht über ein Ereignis, aus der du eine ganze Geschichte machst.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: |
+          Das Kind auf den Bildern heißt **Jana**.
+      - type: single-choice
+        id: dazwischen
+        text: Was kann zwischen Bild D (Drachen im Baum) und Bild A (Kind auf der Leiter) passiert sein?
+        material:
+          - type: figure
+            image: images/drachen-bilder.svg
+            alt:
+              "Vier Zeichnungen. Bild A: Ein Kind steigt auf einer Leiter zu einem Drachen im Baum. Bild B: Ein Kind lässt einen
+              Drachen fliegen. Bild C: Ein Kind hält einen Drachen mit Flicken, die Sonne geht unter. Bild D: Der
+              Drachen hängt im Baum, das Kind hält die Schnur."
+            caption: Die Bildfolge, noch ungeordnet.
+            source: eigene Zeichnung
+            author: lernapps
+            licence: CC-BY-4.0
+        options:
+          - text: Der Drachen hing hoch oben im Baum, und die Schnur hing herunter.
+            correct: false
+            info: Das sagt nur, was Bild D schon zeigt.
+          - text: Jana zog vergeblich an der Schnur und holte dann die Leiter aus dem Schuppen.
+            correct: true
+            info: So kommt man von Bild D zu Bild A.
+          - text: Jana klebte einen Flicken auf den Riss und sah der Sonne beim Untergehen zu.
+            correct: false
+            info: Das nimmt Bild C vorweg.
+          - text: Jana ließ die Schnur los, ging nach Hause und dachte nicht mehr an den Drachen.
+            correct: false
+            info: Dann stünde sie in Bild A nicht auf der Leiter.
+        explanation: Zwischen zwei Bildern erzählst du, wie man vom einen zum anderen kommt.
+      - type: single-choice
+        id: denkt
+        text: In Bild D schaut Jana zum Drachen hinauf. Welcher Gedanke passt zu diesem Augenblick?
+        options:
+          - text: „Zum Glück ist er wieder heil bei mir unten angekommen.“
+            correct: false
+            info: In Bild D hängt er noch oben.
+          - text: „Was für ein schöner Abend, gleich geht die Sonne unter.“
+            correct: false
+            info: Die Sonne sieht man erst in Bild C, und Janas Problem fehlt.
+          - text: „Wie bekomme ich ihn da bloß wieder herunter?“
+            correct: true
+            info: Der Gedanke zeigt ihr Problem und führt zur Leiter.
+          - text: „Heute lasse ich meinen Drachen zum ersten Mal steigen.“
+            correct: false
+            info: Das gehört zu Bild B.
+        explanation: Gedanken zeigen, was die Figur in diesem Augenblick beschäftigt.
+      - type: text
+        text: |
+          Ein neuer Erzählkern: **„Ein Mädchen findet einen Schlüssel und öffnet damit eine Gartentür.“**
+      - type: single-choice
+        id: kern-einleitung
+        text: Welche Einleitung passt zum Erzählkern?
+        options:
+          - text: Nachdem Lea durch die Gartentür gegangen war, erinnerte sie sich an den Schlüssel.
+            correct: false
+            info: Hier ist schon alles vorbei. Die Einleitung kommt vor dem Ereignis.
+          - text: Auf dem Heimweg kam Lea jeden Tag an einer hohen Mauer mit einer verschlossenen Tür vorbei.
+            correct: true
+            info: Figur, Ort und die geschlossene Tür sind da. Neugier entsteht.
+          - text: Lea besaß seit Jahren den Schlüssel zum Garten ihrer Tante und kannte jede Blume.
+            correct: false
+            info: "Der Kern sagt: Sie findet den Schlüssel. Hier hat sie ihn schon lange."
+          - text: Lea fand einen Schlüssel, schloss die Tür auf und stand in einem Rosengarten.
+            correct: false
+            info: Im ersten Satz ist schon alles geschehen. Es bleibt keine Spannung.
+        explanation: Die Einleitung stellt Figur und Ort vor und legt die Spur zum Kern, ohne das Ergebnis zu verraten.
+      - type: single-choice
+        id: kern-schluss
+        text: Welcher Schluss passt zum Erzählkern?
+        options:
+          - text: Lea verlor den Schlüssel, noch bevor sie ihn ausprobieren konnte, und ging nach Hause.
+            correct: false
+            info: Dann wird die Tür nie geöffnet. Das widerspricht dem Kern.
+          - text: Die Tür blieb verschlossen, weil es in Wahrheit gar kein Schlüssel war.
+            correct: false
+            info: "Auch das widerspricht dem Kern: Sie öffnet die Tür."
+          - text: Seitdem goss Lea jeden Mittwoch die Rosen, und die alte Gärtnerin brühte dazu Tee.
+            correct: true
+            info: Die Tür ist offen, und die Geschichte klingt ruhig aus.
+          - text: Plötzlich begann es hinter Lea zu knurren, und etwas Großes kam näher und näher.
+            correct: false
+            info: Das ist ein neues Problem. Ein Schluss löst die Spannung.
+        explanation: Der Schluss zeigt, was nach der Entscheidung geschieht. Er widerspricht dem Kern nicht.
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: kern-schreiben
+        task: |
+          Erzählkern: „Ein Junge findet im Bus eine Geige.“ Schreib dazu eine ganze Geschichte mit Einleitung, Hauptteil und Schluss.
+        points:
+          - text: Die Geschichte passt zum Erzählkern und widerspricht ihm nicht.
+            source: /vorgaben/bilder-und-kern/#regel
+          - text: Sie hat Einleitung, Spannungsaufbau, Höhepunkt und Schluss.
+            source: /vorgaben/bilder-und-kern/#regel
+          - text: Du hast Einzelheiten erfunden, die man sich vorstellen kann.
+            source: /vorgaben/bilder-und-kern/#regel
+          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
+            kind: form
+        solution: |
+          *Eine Möglichkeit:* Nach der Schule saß Emil im Bus der Linie 7. Unter dem Sitz vor ihm stand ein schwarzer Kasten mit einer Geige. An der nächsten Haltestelle sah er eine Frau, die verzweifelt winkte, doch der Bus fuhr schon los. „Halten Sie an!“, rief Emil, drängte sich nach vorn und hob den Kasten hoch. Der Fahrer bremste. Zwei Wochen später saß Emil in der ersten Reihe und hörte der Frau beim Geigen zu.
+      - type: text
+        text: |
+          Deine **Erzähl-Checkliste**, Frage 3: Kommen alle Vorgaben vor, und tragen sie meine Geschichte?

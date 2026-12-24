@@ -1,0 +1,81 @@
+# Bauplan für den Erzählbaukasten. Für diese App geschrieben (CC BY 4.0). Je Thema: Einleitung, Problem, drei
+# Steigerungen in fester Folge, Höhepunkt, Schluss. {name} und {zeit} wechseln; alle Namen eines Themas haben
+# dasselbe grammatische Geschlecht. Höhepunkt und Schluss passen nach jeder Auswahl von Steigerungen.
+- id: fahrrad-im-bad
+  titel: "{name} im Schwimmbad"
+  namen: [Otto, Fritz, Kurt]
+  zeiten: [Dienstag, Freitag, Sonntag]
+  einleitung: "An einem verregneten {zeit} wollte das Nilpferd {name} im Schwimmbad Fahrrad fahren."
+  problem: "Seine Bremse war kaputt, aber er fuhr trotzdem los."
+  steigerungen:
+    - "Schon am Beckenrand wurde {name} immer schneller."
+    - "Bald raste er so schnell, dass die Bademeisterin nur noch mit offenem Mund zusehen konnte."
+    - "Jetzt raste er direkt auf das tiefe Becken zu."
+  hoehepunkt: "Kurz vor dem Wasser bekam {name} mit beiden Händen eine Stange zu fassen und hielt sich fest, während das Fahrrad allein ins Becken platschte."
+  schluss: "Später saß er stolz am Rand und bestellte sich eine große Portion Pommes."
+  dazu: "Im Schwimmbad war noch kaum jemand."
+- id: bello
+  titel: "Wo ist Bello?"
+  namen: [Mia, Emma, Nele]
+  zeiten: [Samstag, Mittwoch, Sonntag]
+  einleitung: "An einem sonnigen {zeit} ging {name} mit ihrem Hund Bello in den Park."
+  problem: "Plötzlich riss Bello sich los und rannte davon."
+  steigerungen:
+    - "Zuerst rief {name} nach ihm und schaute hinter jeden Busch, aber der Hund war nirgends zu sehen."
+    - "Nach einer Stunde Suchen fand sie am Teich nur noch sein Halsband."
+    - "Jetzt wurde es auch noch dunkel, und über dem Park grollte ein Gewitter."
+  hoehepunkt: "Da hörte {name} ein leises Winseln unter der Brücke, kletterte hinunter und zog Bello aus einem Loch."
+  schluss: "Zu Hause bekam er eine große Schale Futter und schlief sofort ein."
+  dazu: "Bello trug sein neues rotes Halsband."
+- id: zelt
+  titel: "Die Nacht im Zelt"
+  namen: [Jonas, Paul, Emil]
+  zeiten: [Freitag, Samstag, Montag]
+  einleitung: "Am {zeit} schlug {name} mit seiner Schwester im Garten ein Zelt auf."
+  problem: "Mitten in der Nacht hörte er draußen ein lautes Rascheln."
+  steigerungen:
+    - "Zuerst kam das Rascheln näher, bis es direkt vor dem Zelt war."
+    - "Dann glitt ein großer Schatten langsam an der Zeltwand entlang."
+    - "Jetzt stupste etwas von außen gegen den Reißverschluss."
+  hoehepunkt: "{name} nahm allen Mut zusammen, riss den Eingang auf und sah im Licht der Taschenlampe: Es war nur ein Igel."
+  schluss: "Die beiden lachten, bis ihnen der Bauch wehtat, und krochen zurück in ihre Schlafsäcke."
+  dazu: "Die Schlafsäcke lagen schon bereit."
+- id: kuchen
+  titel: "Der Kuchen für Opa"
+  namen: [Lea, Sofia, Ida]
+  zeiten: [Samstag, Sonntag, Donnerstag]
+  einleitung: "Am {zeit} wollte {name} in der Küche für ihren Opa einen Kuchen backen."
+  problem: "Doch das letzte Ei fiel ihr aus der Hand und zerplatzte auf dem Boden."
+  steigerungen:
+    - "Zuerst klingelte sie bei der Nachbarin, aber die war nicht zu Hause."
+    - "Dann rannte sie zum Laden an der Ecke, aber der hatte gerade zugemacht."
+    - "Jetzt hörte {name} auch noch den Schlüssel in der Tür: Opa kam eine ganze Stunde zu früh."
+  hoehepunkt: "{name} rührte blitzschnell Apfelmus statt Ei in den Teig, und tatsächlich kam ein wunderbar goldgelber Kuchen aus dem Ofen."
+  schluss: "Am Nachmittag saß {name} mit Opa am Küchentisch, und er nahm sich sogar zwei Stücke."
+  dazu: "Mehl und Zucker standen schon auf dem Tisch."
+- id: vulkan
+  titel: "{name} und der Vulkan"
+  namen: [Ali, Ben, Luca]
+  zeiten: [Montag, Dienstag, Freitag]
+  einleitung: "Am {zeit} sollte {name} in der Schule sein selbst gebasteltes Vulkanmodell zeigen."
+  problem: "Auf dem Schulweg merkte er, dass der Vulkan an einer Seite eingedrückt war."
+  steigerungen:
+    - "Zuerst versuchte er, die Stelle unterwegs mit Kaugummi zu flicken, doch der hielt nicht."
+    - "Dann fing es auch noch an zu regnen, und die rote Farbe lief ihm über die Jacke."
+    - "Kaum stand er im Klassenzimmer, rief ihn die Lehrerin als Ersten auf."
+  hoehepunkt: "Als er vor der Klasse stand, holte {name} tief Luft und erklärte, so sehe ein Vulkan nach einem Ausbruch aus, und alle klatschten."
+  schluss: "Zu Hause erzählte er stolz, dass sein kaputter Vulkan der beste in der ganzen Klasse gewesen war."
+  dazu: "Er hatte eine Woche lang daran gebaut."
+- id: pfannkuchen
+  titel: "Pfannkuchen im Sturm"
+  namen: [Paula, Frieda, Greta]
+  zeiten: [Mittwoch, Donnerstag, Sonntag]
+  einleitung: "An einem eiskalten {zeit} buk die Pinguindame {name} auf dem Leuchtturm Pfannkuchen."
+  problem: "Da riss ein Sturmwind das Fenster auf."
+  steigerungen:
+    - "Zuerst segelte nur ein Pfannkuchen hinaus über den Hafen."
+    - "Bald flog ein Pfannkuchen nach dem anderen hinaus, und die Möwen stürzten sich darauf."
+    - "Jetzt riss der Sturm sogar den Herd aus der Ecke und schob ihn zum Fenster."
+  hoehepunkt: "{name} packte die Pfanne, stellte sich breitbeinig ins Fenster und fing einen Pfannkuchen im Flug."
+  schluss: "Später schloss sie das Fenster, wischte den Boden und aß den geretteten Pfannkuchen mit Erdbeermarmelade."
+  dazu: "Auf dem Herd brutzelte schon die Butter."

@@ -1,0 +1,188 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Weiterschreiben und umschreiben
+description: Eine offene Geschichte so fortsetzen oder aus anderer Sicht erzählen, dass sie zu den Figuren passt.
+competencies:
+  - fortsetzen-und-umschreiben
+scope: |
+  Eine Geschichte fortsetzen: Die Fortsetzung passt zu den Eigenschaften und Wünschen der Figuren und zu dem, was vorher geschah. Sie widerspricht nichts. Umschreiben: Dieselbe Geschichte aus der Sicht einer anderen Figur erzählen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein offenes Ende
+    blocks:
+      - type: quote
+        text: |
+          **Die Klappe.** Hinter dem Schuppen fanden Pia und ihr Bruder Tom eine hölzerne Klappe im Boden. Tom packte sofort den eisernen Ring. „Warte“, sagte Pia. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Sie zählte die Schritte bis zum Haus, damit sie die Stelle wiederfand. Als sie mit der Lampe zurückkam, stand die Klappe offen, und Tom war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
+        origin:
+          author: Für diese App geschrieben
+          year: 2026
+        source: Eigener Text, für diese App geschrieben
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: wo-kurve
+        text: An welcher Stelle der Erzählkurve bricht die Geschichte ab?
+        options:
+          - text: In der Einleitung, bevor etwas passiert ist.
+            correct: false
+            info: "Die Klappe ist offen, Tom ist weg: Es ist längst etwas passiert."
+          - text: Im Spannungsaufbau, vor der Entscheidung.
+            correct: true
+            info: Das Problem ist groß, aber noch ist nichts entschieden.
+          - text: Beim Höhepunkt, an dem sich alles klärt.
+            correct: false
+            info: Noch weiß niemand, wo Tom ist.
+          - text: Im Schluss, wenn die Spannung sinkt.
+            correct: false
+            info: Die Spannung steigt gerade.
+        explanation: Deine Fortsetzung braucht also noch Höhepunkt und Schluss.
+  - type: section
+    id: regel
+    title: So passt es
+    blocks:
+      - type: text
+        text: |
+          Beim **Fortsetzen** schreibst du weiter. Deine Fortsetzung passt, wenn
+
+          - die Figuren so bleiben, wie sie waren (**Eigenschaften** und Wünsche),
+          - sie nichts vergisst oder **widerspricht**, was schon geschah,
+          - sie zu einem Höhepunkt und einem Schluss führt.
+
+          **Probe:** Würde Pia das tun? **So nicht:** „Pia sprang blind ins Dunkle.“ **Passt:** „Pia legte sich flach an den Rand und leuchtete.“
+
+          Beim **Umschreiben** erzählst du dieselben Ereignisse neu, etwa aus der Sicht einer anderen Figur. Frag wieder: Kann sie das wissen?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: beleg
+        text: Fortsetzen kannst du nur, was du kennst. Was zeigt welche Stelle?
+        pairs:
+          - left: „Wir holen erst eine Lampe und sagen Oma Bescheid.“
+            right: Pia ist vorsichtig.
+          - left: Sie zählte die Schritte bis zum Haus.
+            right: Pia ist gründlich.
+          - left: Tom packte sofort den eisernen Ring.
+            right: Tom ist ungeduldig.
+          - left: Aus dem Dunkeln kam ein leises Klappern.
+            right: Zu den Figuren sagt das nichts, es macht neugierig.
+        explanation: Eine Eigenschaft belegst du mit dem, was eine Figur sagt oder tut.
+      - type: single-choice
+        id: fortsetzung
+        text: Welche Fortsetzung passt zu Pia und zum bisherigen Geschehen?
+        material:
+          - type: quote
+            text: |
+              **Die Klappe.** Hinter dem Schuppen fanden Pia und ihr Bruder Tom eine hölzerne Klappe im Boden. Tom packte sofort den eisernen Ring. „Warte“, sagte Pia. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Sie zählte die Schritte bis zum Haus, damit sie die Stelle wiederfand. Als sie mit der Lampe zurückkam, stand die Klappe offen, und Tom war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
+            origin:
+              author: Für diese App geschrieben
+              year: 2026
+            source: Eigener Text, für diese App geschrieben
+            licence: CC-BY-4.0
+        options:
+          - text: Pia stieg mit der Lampe sofort allein hinunter, um ihren Bruder zu holen.
+            correct: false
+            info: Mutig und lieb, aber Pia will erst Oma Bescheid sagen.
+          - text: Pia leuchtete hinunter, rief nach Tom und wartete, bis Oma neben ihr stand.
+            correct: true
+            info: Sie bleibt vorsichtig, und das Klappern wird zum nächsten Schritt.
+          - text: Pia rief Oma, die beiden schlossen die Klappe und aßen drinnen Kuchen.
+            correct: false
+            info: Dann ist Tom vergessen, und die Spannung wird nie gelöst.
+          - text: Tom saß am Küchentisch und sagte, eine Klappe habe es nie gegeben.
+            correct: false
+            info: Er widerspricht dem, was beide gesehen haben.
+        explanation: Eine gute Fortsetzung wächst aus Figuren und Ereignissen.
+      - type: ordering
+        id: fortsetzung-ordnen
+        text: Tom erzählt, was unten geschah. Bring seine Sätze in die richtige Reihenfolge.
+        items:
+          - Ich stieg die Leiter hinunter.
+          - Unten rutschte ich aus.
+          - Im Dunkeln stieß ich gegen Blech.
+          - Da rief oben Pia mit der Lampe.
+        hint: "Frag: Was muss vorher geschehen sein?"
+        explanation: So wächst die Spannung und löst sich.
+      - type: single-choice
+        id: widerspruch
+        text:
+          "Diese Fortsetzung hat einen Fehler: „Ohne Lampe stieg Pia die Leiter hinunter. Unten saß Tom und hielt einen
+          alten Kessel.“ Welchen?"
+        options:
+          - text: Tom darf keinen Kessel finden.
+            correct: false
+            info: Was er findet, darfst du erfinden.
+          - text: Pia hatte doch eine Lampe geholt und ist vorsichtig.
+            correct: true
+            info: Sie ging extra die Lampe holen. Dass sie ohne Lampe hinuntersteigt, widerspricht dem Text und ihrem Wesen.
+          - text: Die Leiter ist zu kurz beschrieben.
+            correct: false
+            info: Wie lang sie ist, ist nicht wichtig.
+          - text: Tom darf unten nicht sitzen, er muss verschwunden bleiben.
+            correct: false
+            info: Wo Tom wieder auftaucht, darfst du selbst entscheiden.
+        explanation: Lies die Vorlage noch einmal, bevor du deine Fortsetzung schreibst.
+      - type: single-choice
+        id: umschreiben
+        text: "Umschreiben aus Toms Sicht: Welcher Satz passt?"
+        options:
+          - text: Ich wollte nur kurz hineinschauen, während Pia die Lampe holte.
+            correct: true
+            info: Er erzählt in der Ich-Form, was er selbst tut und will.
+          - text: Ich wusste, dass Pia genau dreißig Schritte zum Haus gezählt hatte.
+            correct: false
+            info: Was Pia zählt, kann er nicht wissen.
+          - text: Tom wollte nur kurz hineinschauen, während Pia die Lampe holte.
+            correct: false
+            info: Er erzählt nicht mit „ich“.
+          - text: Ich holte zuerst die Lampe und sagte Oma Bescheid.
+            correct: false
+            info: Das hat Pia getan. Die Handlung bleibt.
+        explanation: Beim Umschreiben ändert sich, wer erzählt, nicht was geschieht.
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: fortsetzung-schreiben
+        task: |
+          Wähle: Setze „Die Klappe“ bis zum Schluss fort, **oder** erzähle sie aus Toms Sicht in der Ich-Form neu. Was unten geschah, darfst du erfinden, solange es dem Text nicht widerspricht. Schreib mindestens sechs Sätze.
+        points:
+          - text: Die Figuren bleiben so, wie sie im Text sind.
+            source: /fortsetzen/weiterschreiben/#regel
+          - text: Nichts widerspricht dem, was vorher geschah.
+            source: /fortsetzen/weiterschreiben/#regel
+          - text: Die Fortsetzung führt zu Höhepunkt und Schluss, oder du erzählst nur, was Tom wissen kann.
+            source: /fortsetzen/weiterschreiben/#regel
+          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
+            kind: form
+        solution: |
+          *Eine Möglichkeit (Fortsetzung):* Pia hielt die Lampe über das Loch. „Tom?“, rief sie. Wieder klapperte es. Sie wartete, bis Oma neben ihr kniete, und dann stiegen beide vorsichtig hinab. Unten hockte Tom zwischen alten Milchkannen, die er beim Stolpern umgeworfen hatte. „Ich wollte nur kurz gucken“, murmelte er. Oma lachte, und Pia zählte erleichtert die Stufen nach oben.
+
+          *Eine Möglichkeit (Toms Sicht):* Pia wollte erst die Lampe holen, aber so lange konnte ich nicht warten. Ich zog die Klappe auf und stieg hinunter. Auf der dritten Sprosse rutschte ich ab. Ich saß im Stockdunkeln, und bei jeder Bewegung schepperte es. Endlich fiel Licht auf mein Gesicht. „Du hättest warten sollen“, sagte Pia.
+      - type: text
+        text: |
+          Deine ganze **Erzähl-Checkliste**:
+
+          1. Hat meine Geschichte Einleitung, Hauptteil mit Höhepunkt und Schluss?
+          2. Steigt die Spannung bis zum Höhepunkt, mit wörtlicher Rede und treffenden Verben?
+          3. Kommen alle Vorgaben vor, und tragen sie meine Geschichte?
+          4. Halte ich die Reihenfolge der Vorlage ein, erzähle ich mit eigenen Worten, und weiß meine Erzählfigur nur, was sie wissen kann?
+          5. Passt meine Fortsetzung zu den Figuren und zum Geschehen?
+      - type: open-task
+        id: eigene-geschichte
+        task: |
+          Zum Abschluss: Nimm den eigenen Plan, den du auf der Seite „Die Kurve prüfen“ unter „Jetzt du“ gemacht hast, oder mach einen neuen in Stichworten. Schreib daraus deine ganze Geschichte. Überarbeite sie danach mit den Fragen 1 bis 3.
+        points:
+          - text: Die Geschichte hat Einleitung, Hauptteil mit Höhepunkt und Schluss.
+            source: /aufbau/erzaehlkurve/#regel
+          - text: Die Spannung steigt bis zum Höhepunkt.
+            source: /spannend/hoehepunkt-dehnen/#regel
+          - text: Treffende Verben und wörtliche Rede kommen vor.
+            source: /spannend/treffende-verben/#regel
+          - text: Alles aus deinem Plan kommt vor und ist für die Handlung wichtig.
+            source: /aufbau/kurve-pruefen/#regel
+          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
+            kind: form
+        solution: |
+          *Ein Anfang, wie er klingen kann:* Beim Sportfest stand ich als Letzte in der Staffel. Mein Schnürsenkel hing lose, aber ich sah nur auf den Stab, der gleich kommen musste.

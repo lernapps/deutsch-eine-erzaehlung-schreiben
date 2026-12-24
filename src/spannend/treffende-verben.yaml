@@ -1,0 +1,165 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Treffende Verben
+description: Verben aus den Wortfeldern gehen und sagen passend zur Stimmung wählen.
+competencies:
+  - spannend-erzaehlen
+scope: |
+  Treffende Verben machen eine Erzählung anschaulich. Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, hier die Wortfelder gehen und sagen. Welches Verb passt, hängt von der Stimmung der Stelle ab.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was siehst du?
+    blocks:
+      - type: text
+        text: |
+          „Der Kater ging zum Vogelhaus.“ Was tut er da? Schlendert er? Rennt er? Bei **ging** sieht man wenig.
+      - type: single-choice
+        id: bild
+        text: In welchem Satz will der Kater nicht bemerkt werden?
+        options:
+          - text: Der Kater stolzierte zum Vogelhaus.
+            correct: false
+            info: Wer stolziert, will gesehen werden.
+          - text: Der Kater flitzte zum Vogelhaus.
+            correct: false
+            info: Flitzen ist schnell und auffällig.
+          - text: Der Kater schlich zum Vogelhaus.
+            correct: true
+            info: Wer schleicht, ist leise und vorsichtig.
+          - text: Der Kater trottete zum Vogelhaus.
+            correct: false
+            info: Trotten ist müde und ohne Lust.
+        explanation: Ein treffendes Verb sagt nicht nur, dass jemand geht, sondern auch wie.
+  - type: section
+    id: regel
+    title: Wortfelder
+    blocks:
+      - type: text
+        text: |
+          Ein **Wortfeld** sind Wörter mit ähnlicher Bedeutung. Frag dich zuerst: Wie fühlt sich die Figur, und wie soll die Stelle klingen? Wähle dann das Verb.
+
+          *Schwere Wörter:* wispern, raunen: ganz leise sprechen · verkünden: feierlich mitteilen · prahlen: angeben · stolzieren: stolz und steif gehen · tappen: unsicher und leise gehen · schlurfen: die Füße nachziehen · poltern: laut lärmen · bummeln: langsam spazieren · flehen: dringend bitten · hauchen: fast ohne Ton sprechen · murren, maulen: unzufrieden reden · stammeln: stockend sprechen.
+      - type: table
+        caption: Wortfeld gehen
+        header:
+          - So fühlt es sich an
+          - Verben
+        rows:
+          - - leise, vorsichtig
+            - schleichen, tappen, huschen
+          - - eilig
+            - rennen, flitzen, stürmen
+          - - müde, traurig
+            - trotten, schlurfen
+          - - wütend
+            - stapfen
+          - - gemütlich
+            - schlendern, bummeln
+          - - fröhlich
+            - hüpfen, tänzeln
+      - type: table
+        caption: Wortfeld sagen
+        header:
+          - So fühlt es sich an
+          - Verben
+        rows:
+          - - leise, geheim
+            - flüstern, wispern, raunen
+          - - laut
+            - rufen, brüllen, schreien
+          - - ängstlich
+            - stammeln, stottern
+          - - genervt
+            - murren, maulen, stöhnen
+          - - bittend
+            - flehen, betteln
+          - - für sich
+            - murmeln
+          - - fröhlich
+            - jubeln, lachen
+      - type: note
+        title: Nicht übertreiben
+        blocks:
+          - type: text
+            text: |
+              Nicht jedes „sagte“ muss weg. Tausch es dort aus, wo man hören soll, **wie** jemand spricht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: gehen
+        component: Verbwahl
+        props:
+          felder:
+            data: wortfelder
+          feld: gehen
+          texte:
+            aufgabe: Welches Verb aus dem Wortfeld gehen passt?
+            stimmung: "Die Lage: {stimmung}."
+            unbeantwortet: Tippe ein Verb an. Dann kannst du prüfen.
+            nachfrage: "Hier gilt: {stimmung}."
+        examples:
+          accepted:
+            - seed: 1
+              answer: tappte
+          rejected:
+            - seed: 1
+              answer: stapfte
+      - type: vue-component
+        id: sagen
+        component: Verbwahl
+        props:
+          felder:
+            data: wortfelder
+          feld: sagen
+          texte:
+            aufgabe: Welches Verb aus dem Wortfeld sagen passt?
+            stimmung: "Die Lage: {stimmung}."
+            unbeantwortet: Tippe ein Verb an. Dann kannst du prüfen.
+            nachfrage: "Hier gilt: {stimmung}."
+        examples:
+          accepted:
+            - seed: 1
+              answer: raunte
+          rejected:
+            - seed: 1
+              answer: jubelte
+      - type: single-choice
+        id: verbessern
+        text:
+          „Nachts ging ich durch den Flur, ohne Opa zu wecken, und ging wieder ins Bett, als eine Diele knarrte.“ Welche
+          Fassung passt?
+        options:
+          - text: Nachts stapfte ich durch den Flur und kroch wieder ins Bett, als eine Diele knarrte.
+            correct: false
+            info: Wer stapft, weckt Opa bestimmt auf.
+          - text: Nachts tappte ich durch den Flur und huschte wieder ins Bett, als eine Diele knarrte.
+            correct: true
+            info: Tappen ist leise und vorsichtig, huschen leise und schnell.
+          - text: Nachts tänzelte ich durch den Flur und schlenderte wieder ins Bett, als eine Diele knarrte.
+            correct: false
+            info: Das klingt gut gelaunt und gemütlich, nicht heimlich.
+          - text: Nachts marschierte ich durch den Flur und trottete wieder ins Bett, als eine Diele knarrte.
+            correct: false
+            info: Marschieren ist laut, trotten langsam und lustlos.
+        explanation: "Beide Verben müssen zur Lage passen: erst heimlich, dann schnell weg."
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: verben-schreiben
+        task: |
+          Schreib drei Sätze: Du hast etwas Zerbrochenes im Wohnzimmer entdeckt und willst nicht erwischt werden. Verwende je ein treffendes Verb für gehen und für sagen.
+        points:
+          - text: Ein Verb aus dem Wortfeld gehen passt zur Stimmung.
+            source: /spannend/treffende-verben/#regel
+          - text: Ein Verb aus dem Wortfeld sagen passt zur Stimmung.
+            source: /spannend/treffende-verben/#regel
+          - text: Du hast Wörter gewählt, die mehr zeigen als „ging“ und „sagte“.
+            source: /spannend/treffende-verben/#regel
+          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
+            kind: form
+        solution: |
+          *Eine Möglichkeit:* Ich schlich ins Wohnzimmer. Auf dem Boden lag Mamas Lieblingsvase in drei Teilen. „Oh nein“, hauchte ich.

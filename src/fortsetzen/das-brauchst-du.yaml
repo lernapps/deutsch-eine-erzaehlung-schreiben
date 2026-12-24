@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Eigenschaften und Gefühle von Figuren."
+recap: deutsch/figuren-untersuchen
+scope: |
+  Wiederholung: Eine Figur hat Eigenschaften (dauerhaft) und Gefühle (für den Augenblick); beide erkennt man an ihrem Verhalten und kann sie mit einer Textstelle belegen.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann beschreiben, wie eine Figur ist, was sie fühlt und warum sie so handelt.
+
+      - **Eigenschaft:** wie jemand meistens ist, zum Beispiel hilfsbereit.
+      - **Gefühl:** was jemand gerade empfindet, zum Beispiel Angst.
+      - **Beleg:** die Stelle im Text, an der man es sieht.
+  - type: single-choice
+    id: eigenschaft
+    text: „Obwohl Nuri selbst nur noch ein Brot hatte, teilte er es mit dem neuen Kind.“ Was zeigt der Satz über Nuri?
+    options:
+      - text: Er ist gerade hungrig.
+        correct: false
+        info: Ob er hungrig ist, steht nicht da.
+      - text: Er ist großzügig.
+        correct: true
+        info: Er teilt, obwohl er selbst wenig hat.
+      - text: Er ist ängstlich.
+        correct: false
+        info: Nichts zeigt, dass er Angst hat.
+      - text: Er ist vergesslich.
+        correct: false
+        info: Er vergisst nichts, er entscheidet sich zu teilen.
+    explanation: Eine Eigenschaft erkennst du daran, was eine Figur tut.

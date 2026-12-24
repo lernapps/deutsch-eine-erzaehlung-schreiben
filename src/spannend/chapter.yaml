@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Spannend erzählen
+summary: Treffende Verben, Spannungsmittel und ein gedehnter Höhepunkt.
+pages:
+  - das-brauchst-du
+  - treffende-verben
+  - spannungsmittel
+  - hoehepunkt-dehnen
+selfAssessment:
+  pages:
+    - exercises:
+        - /spannend/treffende-verben/#gehen
+        - /spannend/treffende-verben/#sagen
+        - /spannend/spannungsmittel/#mittel-zuordnen
+    - exercises:
+        - /spannend/spannungsmittel/#verzoegern
+        - /spannend/hoehepunkt-dehnen/#vier-hilfen
+        - /spannend/hoehepunkt-dehnen/#lebendiger

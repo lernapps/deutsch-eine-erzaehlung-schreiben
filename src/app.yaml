@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+subject: deutsch
+title: Eine Erzählung schreiben
+intro: |
+  Wie wird aus einer Idee eine Geschichte, die man gern bis zum Ende liest? Hier lernst du die Erzählkurve kennen:
+  Sie zeigt, wie die Spannung steigt, wo der Höhepunkt liegt und wie die Geschichte ausklingt. Mit ihr planst du
+  eigene Geschichten, erzählst spannend, erzählst nach und schreibst weiter. Am Ende jeder Übungsseite schreibst du selbst
+  etwas und prüfst es mit einer Checkliste.
+languages: [de]
+chapters: [aufbau, spannend, vorgaben, nacherzaehlen, fortsetzen]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+  - title: Brüder Grimm, Kinder- und Haus-Märchen, Band 2, 1857, Nr. 103 „Der süße Brei“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Der_s%C3%BC%C3%9Fe_Brei_(1857)
+  - title: Amtliches Regelwerk der deutschen Rechtschreibung (Rat für deutsche Rechtschreibung)
+    url: https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/
+scope:
+  text: |
+    Die App übt das Erzählen: den Aufbau einer Erzählung mit Einleitung, Spannungsaufbau, Höhepunkt und Schluss
+    (Hauptteil heißt Spannungsaufbau bis Höhepunkt), spannendes Erzählen mit treffenden Verben, wörtlicher Rede und
+    Spannungsmitteln, Erzählen nach Reizwörtern, Bildern und Erzählkernen, Nacherzählen, auch aus der Sicht einer
+    anderen Figur, und das Fortsetzen und Umschreiben von Geschichten.
+  out:
+    - die Zeichensetzung bei wörtlicher Rede als eigener Lernstoff (nur wiederholt)
+    - Figuren analysieren und deuten
+    - Schildern und innerer Monolog
+    - Märchen, Fabeln und Sagen nach ihrem Muster schreiben
+    - Gedichte, Sachtexte und Berichte

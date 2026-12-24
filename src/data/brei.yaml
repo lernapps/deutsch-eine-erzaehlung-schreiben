@@ -1,0 +1,33 @@
+- id: brei
+  titel: Der süße Brei
+  abschnitte:
+    - id: e
+      text: Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen, das auf ein Wort hin süßen Brei kochte.
+      zone: einleitung
+      rang: 1
+      grund: Hier lernst du die Figur und den Zaubertopf kennen. Die große Not beginnt erst.
+    - id: s1
+      text: Als das Mädchen einmal fort war, ließ die Mutter den Topf kochen, aber sie wusste nicht, wie man ihn anhält.
+      zone: spannungsaufbau
+      rang: 1
+      grund: Hier geht zum ersten Mal etwas schief.
+    - id: s2
+      text: Der Brei quoll über den Rand und füllte die Küche und das ganze Haus.
+      zone: spannungsaufbau
+      rang: 2
+      grund: Das Problem wird hier noch größer. Entschieden ist noch nichts.
+    - id: s3
+      text: Bald stand er auch im Nachbarhaus und auf der Straße, und niemand wusste Rat.
+      zone: spannungsaufbau
+      rang: 3
+      grund: Das Problem wird hier noch größer. Entschieden ist noch nichts.
+    - id: h
+      text: "Da kam das Mädchen heim und rief: „Töpfchen, steh!“, und endlich hörte der Topf auf."
+      zone: hoehepunkt
+      rang: 1
+      grund: Hier handelt die Figur, und es entscheidet sich, wie es ausgeht.
+    - id: z
+      text: Wer in die Stadt zurückwollte, musste sich durch den Brei essen.
+      zone: schluss
+      rang: 1
+      grund: Die Aufregung ist vorbei, und die Geschichte klingt aus.

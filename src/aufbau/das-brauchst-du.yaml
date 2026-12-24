@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: der Schreibplan und der Schreibfahrplan."
+recap: deutsch/schreibplan
+scope: |
+  Wiederholung: Ein Schreibplan sammelt Ideen (zum Beispiel in einer Mindmap) und ordnet sie, bevor man schreibt.
+  Der Schreibfahrplan hat vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann Ideen mit Cluster oder Mindmap sammeln und daraus einen **Schreibplan** machen.
+      Bei einer Geschichte kannst du die Erzählkurve als Schreibplan nutzen: Du verteilst deine Ideen auf die vier Teile.
+  - type: vue-component
+    component: SchreibfahrplanAnzeige
+    props:
+      auftrag:
+        anlass: Die Klasse sammelt Geschichten für ein Lesebuch.
+        adressat: deine Mitschülerinnen und Mitschüler
+        schreibform: Erzählung, die unterhält
+      station: 2
+      planHinweis: "Dein Plan: die Erzählkurve auf der nächsten Seite"
+      texte:
+        anlass: Anlass
+        adressat: Für wen
+        schreibform: Textart
+        duBistHier: Du bist hier
+        stationen:
+          - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+          - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+          - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+          - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+    nojs: |
+      Der Schreibfahrplan hat vier Stationen: 1 Ziel und Adressat, 2 Plan (hier bist du), 3 Schreiben, 4 Überarbeiten.
+      Anlass: Die Klasse sammelt Geschichten für ein Lesebuch.
+  - type: vue-component
+    id: fahrplan
+    component: Schreibfahrplan
+    props:
+      schreibformen: { data: schreibformen }
+      anzahl: 5
+      texte:
+        aufgabe: Du willst eine Geschichte schreiben. An welcher Station tust du was?
+        anlass: Anlass
+        adressat: Für wen
+        schreibform: Textart
+        stationen:
+          - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+          - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+          - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+          - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+        vorrat: Schritte
+        station: "Station {nr} {name}, Schritte: {n}"
+        leer: noch leer
+        gelegt: "Liegt jetzt an Station {ziel}: {karte}"
+        zurueck: "Liegt wieder bei den Schritten: {karte}"
+        falsch: "„{karte}“ passt nicht zu „{gewaehltName}“. Dort fragst du: {gewaehltFrage} Wann tust du diesen Schritt
+          wirklich?"
+        unbeantwortet: Leg jeden Schritt an eine Station. Dann kannst du prüfen.
+    examples:
+      accepted:
+        - seed: 1
+          answer:
+            wer: 1
+            hp: 2
+            sammeln: 2
+            vorlesen: 4
+            einleitung: 3
+      rejected:
+        - seed: 1
+          answer:
+            wer: 2
+            hp: 2
+            sammeln: 2
+            vorlesen: 4
+            einleitung: 3
