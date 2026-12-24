@@ -12,6 +12,7 @@ const thema: Thema = {
   steigerungen: ["eins", "zwei", "drei"],
   hoehepunkt: "{name} Ã¶ffnete.",
   schluss: "Ein Igel.",
+  dazu: "Es war still.",
 };
 const gruende = { einleitung: "a", problem: "b", steigerung: "c", hoehepunkt: "d", schluss: "e" };
 
@@ -25,7 +26,7 @@ test("zwei oder drei Steigerungen in der Reihenfolge der Daten, Platzhalter gefÃ
     expect([...stufen].sort()).toEqual(stufen);
     expect(stufen[0]).toBe("s1");
     expect(ids[0]).toBe("e");
-    expect(ids.slice(-2)).toEqual(["h", "z"]);
+    expect(ids.slice(-3)).toEqual(["h", "z", "e2"]);
     expect((g?.abschnitte ?? []).map((a) => a.text).join(" ")).not.toContain("{");
     expect((g?.abschnitte ?? []).map((a) => a.rang).every((r) => r >= 1)).toBe(true);
   }

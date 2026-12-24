@@ -41,6 +41,19 @@ blocks:
           Eine **Bildfolge** zeigt nur Augenblicke. Du erzählst auch, was dazwischen passiert, was jemand denkt und sagt.
 
           Ein **Erzählkern** ist eine knappe Nachricht, zum Beispiel: „Ein Junge findet im Bus eine Geige.“ Daraus machst du eine Geschichte mit allen vier Teilen. Du darfst Namen, Orte und Einzelheiten erfinden. Dem Kern darfst du nicht widersprechen.
+      - type: example
+        title: Vom Kern zum Plan
+        blocks:
+          - type: text
+            text: |
+              Kern: „Eine Katze fährt mit dem Linienbus.“
+
+              - **Einleitung:** Nachmittag, Haltestelle, Busfahrerin Aylin
+              - **Spannungsaufbau:** Katze springt hinein, niemand kann sie fangen
+              - **Höhepunkt:** An der Endstation läuft sie zu einer Haustür
+              - **Schluss:** Sie wohnt dort
+
+              **So nicht:** „Die Katze wollte mitfahren, blieb aber zu Hause.“ Das widerspricht dem Kern.
       - type: definition
         term: Erzählkern
         explanation: Eine knappe Nachricht über ein Ereignis, aus der du eine ganze Geschichte machst.
@@ -48,76 +61,40 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: drachen-legen
-        component: Erzaehlkurve
-        props:
-          modus: legen
-          geschichten:
-            data: bildgeschichte
-          texte:
-            aufgabe:
-              "„{titel}“: Die Sätze zur Bildfolge sind durcheinander. Leg sie auf die Erzählkurve. Tippe erst einen Satz an,
-              dann das Feld. Im Spannungsaufbau zählt auch die Reihenfolge: Ordne dort mit „früher“ und „später“. Ein
-              gelegter Satz kommt durch Antippen zurück."
-            zonen:
-              - id: einleitung
-                name: Einleitung
-                frage: Stellt es jemanden vor?
-              - id: spannungsaufbau
-                name: Spannungsaufbau
-                frage: Wird das Problem größer?
-              - id: hoehepunkt
-                name: Höhepunkt
-                frage: Entscheidet sich hier, wie es ausgeht?
-              - id: schluss
-                name: Schluss
-                frage: Löst es sich?
-            vorrat: Sätze der Geschichte
-            zone: "{n} {zone}, Sätze: {anzahl}"
-            platz: Platz {platz} von {von} im Spannungsaufbau
-            hoch: früher
-            runter: später
-            leer: noch leer
-            gelegt: "Liegt jetzt bei {ziel}: {karte}"
-            zurueck: "Liegt wieder bei den Sätzen: {karte}"
-            falschZone: "Dieser Satz passt nicht zu „{gewaehlt}“: „{abschnitt}“ {grund}"
-            falschFolge: Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Was muss vor diesem Satz passiert sein? „{abschnitt}“
-            leereZone: "{zone} ist noch leer. {frage}"
-            einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
-            unbeantwortet: Leg jeden Satz in eines der vier Felder. Dann kannst du prüfen.
-            gruende:
-              einleitung: Hier erfährst du, wer, wann und wo. Noch gibt es kein Problem.
-              problem: Hier geht zum ersten Mal etwas schief.
-              steigerung: Das Problem wird hier noch größer. Entschieden ist noch nichts.
-              hoehepunkt: Hier handelt die Figur, und es entscheidet sich, wie es ausgeht.
-              schluss: Die Aufregung ist vorbei, und die Geschichte klingt aus.
-            deineKurve: "So sieht deine Kurve aus:"
-            deineKurveText: "So viele Sätze liegen je Teil: Einleitung {e}, Spannungsaufbau {s}, Höhepunkt {h}, Schluss {z}."
-        examples:
-          accepted:
-            - seed: 1
-              answer:
-                zonen:
-                  b: einleitung
-                  d: spannungsaufbau
-                  z: spannungsaufbau
-                  l: hoehepunkt
-                  e: schluss
-                folge:
-                  - d
-                  - z
-          rejected:
-            - seed: 1
-              answer:
-                zonen:
-                  b: einleitung
-                  d: schluss
-                  z: spannungsaufbau
-                  l: hoehepunkt
-                  e: schluss
-                folge:
-                  - z
+      - type: single-choice
+        id: dazwischen
+        text: Was kann zwischen Bild D (Drachen im Baum) und Bild A (Kind auf der Leiter) passiert sein?
+        options:
+          - text: Der Drachen hing hoch oben im Baum, und die Schnur hing herunter.
+            correct: false
+            info: Das sagt nur, was Bild D schon zeigt.
+          - text: Jana zog vergeblich an der Schnur und holte dann die Leiter aus dem Schuppen.
+            correct: true
+            info: So kommt man von Bild D zu Bild A.
+          - text: Jana klebte einen Flicken auf den Riss und sah der Sonne beim Untergehen zu.
+            correct: false
+            info: Das nimmt Bild C vorweg.
+          - text: Jana ließ die Schnur los, ging nach Hause und dachte nicht mehr an den Drachen.
+            correct: false
+            info: Dann stünde sie in Bild A nicht auf der Leiter.
+        explanation: Zwischen zwei Bildern erzählst du, wie man vom einen zum anderen kommt.
+      - type: single-choice
+        id: denkt
+        text: In Bild D schaut Jana zum Drachen hinauf. Welcher Gedanke passt zu diesem Augenblick?
+        options:
+          - text: „Zum Glück ist er wieder heil bei mir unten angekommen.“
+            correct: false
+            info: In Bild D hängt er noch oben.
+          - text: „Was für ein schöner Abend, gleich geht die Sonne unter.“
+            correct: false
+            info: Die Sonne sieht man erst in Bild C, und ihr Problem fehlt.
+          - text: „Wie bekomme ich ihn da bloß wieder herunter?“
+            correct: true
+            info: Der Gedanke zeigt ihr Problem und führt zur Leiter.
+          - text: „Heute lasse ich meinen Drachen zum ersten Mal steigen.“
+            correct: false
+            info: Das gehört zu Bild B.
+        explanation: Gedanken zeigen, was die Figur in diesem Augenblick beschäftigt.
       - type: text
         text: |
           Ein neuer Erzählkern: **„Ein Mädchen findet einen Schlüssel und öffnet damit eine Gartentür.“**
@@ -131,12 +108,12 @@ blocks:
           - text: Auf dem Heimweg kam Lea jeden Tag an einer hohen Mauer mit einer verschlossenen Tür vorbei.
             correct: true
             info: Figur, Ort und die geschlossene Tür sind da. Neugier entsteht.
-          - text: Lea suchte seit dem Morgen ihre Hausschuhe, die wie immer unter dem Bett lagen.
+          - text: Lea besaß seit Jahren den Schlüssel zum Garten ihrer Tante und kannte jede Blume.
             correct: false
-            info: Das führt von der Gartentür weg.
-          - text: Am Ende des Sommers kannte Lea jede Blume in ihrem eigenen Balkonkasten.
+            info: "Der Kern sagt: Sie findet den Schlüssel. Hier hat sie ihn schon lange."
+          - text: Lea fand einen Schlüssel, schloss die Tür auf und stand in einem Rosengarten.
             correct: false
-            info: Weder Schlüssel noch Gartentür spielen eine Rolle.
+            info: Im ersten Satz ist schon alles geschehen. Es bleibt keine Spannung.
         explanation: Die Einleitung stellt Figur und Ort vor und legt die Spur zum Kern, ohne das Ergebnis zu verraten.
       - type: single-choice
         id: kern-schluss

@@ -90,15 +90,9 @@ export function unanswered(props: Props, _lang?: string): string {
 
 export function describe(task: Task, props: Props, _lang?: string): { task: string; solution: string } {
   return {
-    task: [
-      props.texte.aufgabe,
-      "",
-      task.satz.replace("___", "…"),
-      "",
-      fuellen(props.texte.stimmung, { stimmung: task.stimmung }),
-      "",
-      ...task.optionen.map((o) => `- ${o}`),
-    ].join("\n"),
+    task: [props.texte.aufgabe, "", task.satz.replace("___", "…"), "", ...task.optionen.map((o) => `- ${o}`)].join(
+      "\n",
+    ),
     solution: task.optionen.filter((o) => task.passt.includes(o)).join(", "),
   };
 }

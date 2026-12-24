@@ -37,12 +37,12 @@ Leerstelle, Begleitsatz, wörtliche Rede. Anrede „du“. Keine Klassenstufe in
 ## Exercise patterns
 
 - Kurve (`vue-component Erzaehlkurve`, Kopie mit Erweiterungen, K-07): `legen` (Geschichten aus
-  `src/data/baukasten.yaml`, feste aus `brei.yaml` und `bildgeschichte.yaml`), `pruefen` (ein Teil fehlt),
+  `src/data/baukasten.yaml`, eine feste aus `brei.yaml`), `pruefen` (ein Teil fehlt; immer vier Sätze, dafür `dazu` im Baukasten),
   `vergleichen` (`versatz` weit oder knapp: Höhepunkt zu früh), `planen` (Stichworte aus `plaene-aufbau.yaml` oder
   je eines aus den Listen in `reizwoerter.yaml`, ohne feste Reihenfolge).
 - Verbwahl (`vue-component Verbwahl`, eigene Komponente): `src/data/wortfelder.yaml` (Format wie `einsetzen` im
-  Wortnetz, dazu `stimmung`), vier Angebote, jedes passende Verb zählt.
-- Schreibfahrplan (K-01, unveränderte Kopie): `schreibformen.yaml`; Anzeige auf der Wiederholungsseite.
+  Wortnetz, dazu `stimmung`), vier Angebote, jedes passende Verb zählt; die Lage steht erst in der Rückmeldung.
+- Schreibfahrplan (K-01, unveränderte Kopie): `schreibformen.yaml`; Anzeige und Zuordnen auf der ersten Wiederholungsseite.
 - Auswahl (immer vier Angebote), Zuordnen, Ordnen der Runtime; offene Aufgabe (`open-task`) am Ende jeder Seite.
 - `test/aufgaben.test.ts` prüft alle Aufgaben: vier Angebote, verteilte Lösungsstelle (sie folgt aus der `id` der
   Frage: bei Fehlschlag eine `id` ändern), Generatoren nehmen ihre Lösung an und begründen falsche Antworten.

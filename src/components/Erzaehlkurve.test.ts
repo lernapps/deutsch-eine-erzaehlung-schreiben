@@ -158,6 +158,7 @@ const themen = [
     steigerungen: ["Es kam näher.", "Ein Schatten.", "Es zog am Zelt."],
     hoehepunkt: "{name} öffnete.",
     schluss: "Ein Igel.",
+    dazu: "Es war still.",
   },
 ];
 const e11: Props = {
@@ -186,6 +187,8 @@ test("legen, pruefen, vergleichen aus dem Baukasten: viele Startwerte", () => {
       expect(check(task, solution(task))).toBe(true);
       expect(check(task, wrong(task))).toBe(false);
       expect(reason(task, wrong(task), props)).toBeTruthy();
+      // beim Prüfen immer vier Sätze, sonst verriete die Zahl den fehlenden Teil
+      if (props.modus === "pruefen") expect(task.karten).toHaveLength(4);
       expect(describe(task, props).solution).toBeTruthy();
       if (task.fehlt) fehlende.add(task.fehlt);
       if (task.fassungen) {

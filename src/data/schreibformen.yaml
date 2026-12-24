@@ -13,7 +13,7 @@
       stationen:
         - 1
     - id: wozu
-      text: Ich überlege, ob meine Geschichte zum Lachen oder zum Gruseln sein soll.
+      text: "Ich überlege, wozu ich schreibe: Meine Klasse soll etwas zum Gruseln haben."
       stationen:
         - 1
     - id: sammeln
@@ -41,7 +41,7 @@
       stationen:
         - 4
     - id: verbessern
-      text: Ich ersetze in meinem Text ein blasses Verb durch ein treffendes.
+      text: Ich prüfe, ob mein fertiger Text einen Höhepunkt hat.
       stationen:
         - 4
     - id: vorlesen

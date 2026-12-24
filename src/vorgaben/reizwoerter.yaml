@@ -118,6 +118,43 @@ blocks:
                   Entdeckung: hoehepunkt
                 folge: []
       - type: single-choice
+        id: traegt-nicht
+        text:
+          "Reizwörter: **Fahrrad**, **Regen**, **Eule**. „Auf dem Heimweg platzte mein Fahrradreifen. Im Regen schob ich das
+          Rad durch den Wald. Eine Eule saß auf einem Ast. Endlich sah ich Papas Auto.“ Welches Wort trägt die
+          Geschichte noch nicht?"
+        options:
+          - text: Fahrrad
+            correct: false
+            info: "Streich es: Ohne die Panne gäbe es kein Problem."
+          - text: Regen
+            correct: false
+            info: Der Regen macht den Weg schwerer. Er passt zum Spannungsaufbau, auch wenn er noch mehr tun könnte.
+          - text: Eule
+            correct: true
+            info: "Streich den Eulen-Satz: Alles läuft genauso weiter."
+          - text: keines, alle drei tragen
+            correct: false
+            info: Mach die Streichprobe bei jedem Wort. Bei einem ändert sich nichts.
+        explanation: Die Streichprobe zeigt, welches Wort nur erwähnt ist.
+      - type: single-choice
+        id: mitarbeiten
+        text: Wie lässt du die Eule in der Geschichte mitarbeiten?
+        options:
+          - text: Die Eule saß auf einem sehr hohen Ast und hatte große gelbe Augen.
+            correct: false
+            info: Schön beschrieben, aber streichen könntest du sie immer noch.
+          - text: Die Eule flog auf, und im Scheinwerferlicht hinter ihr entdeckte ich die Straße.
+            correct: true
+            info: Jetzt hängt die Rettung an der Eule.
+          - text: Zu Hause malte ich am Abend ein Bild von der Eule in mein Heft.
+            correct: false
+            info: Das kommt nach dem Ende und ändert nichts an der Handlung.
+          - text: Ich dachte kurz daran, dass Eulen nachts besonders gut sehen können.
+            correct: false
+            info: Ein Gedanke ohne Folgen. Die Handlung bleibt gleich.
+        explanation: Ein Reizwort arbeitet mit, wenn durch es etwas geschieht.
+      - type: single-choice
         id: zwei-hoehepunkte
         text:
           "Kim plant: „Ich finde im Wald eine Höhle. Ich rette ein Reh aus einem Zaun. Am nächsten Tag gewinne ich den

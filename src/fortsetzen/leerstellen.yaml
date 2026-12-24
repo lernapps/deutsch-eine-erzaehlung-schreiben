@@ -46,6 +46,8 @@ blocks:
           - Deine Ergänzung **widerspricht dem Text nicht**.
           - Sie passt zu dem, wie die Figur **handelt**.
           - Du weißt, was im Text steht und was du nur **vermutest**.
+
+          **Passt:** Ben hat sich den Fuß verstaucht. **So nicht:** Ben saß um drei am Brunnen. Dann hätte Aylin ihn gesehen.
       - type: definition
         term: Leerstelle
         explanation: Etwas, das eine Geschichte nicht erzählt und das du selbst ergänzen kannst.
@@ -74,19 +76,36 @@ blocks:
         id: gedanken
         text: Ben geht zu seinem Platz. Welcher Gedanke passt am besten zu seinem Verhalten?
         options:
-          - text: „Wie toll, dass Aylin gestern gar nicht gemerkt hat, dass ich fehlte.“
+          - text: „Gleich erzähle ich ihr alles ganz laut vor der ganzen Klasse.“
             correct: false
-            info: Sie hat bis fünf gewartet, und er bringt ihr etwas. Er weiß, dass es aufgefallen ist.
+            info: Er legt die Schachtel wortlos hin und sieht weg. Er will gerade nicht reden.
           - text: „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“
             correct: true
             info: "Er sagt nichts, geht schnell und sieht weg: Er ist unsicher."
           - text: „Mir ist völlig egal, ob Aylin mir das jemals verzeiht.“
             correct: false
             info: Dann würde er ihr kaum etwas mitbringen.
-          - text: „Ich habe noch nie etwas von Aylin gehört. Wer ist das überhaupt?“
+          - text: „Die Schachtel ist für jemand anderen, ich lege sie nur kurz bei ihr ab.“
             correct: false
-            info: Die beiden waren verabredet. Er kennt sie.
+            info: Sie waren verabredet, und er sieht den ganzen Vormittag nicht hin. Das passt nicht zu einem Versehen.
         explanation: Was eine Figur denkt, muss zu dem passen, was sie tut.
+      - type: single-choice
+        id: warum-nicht
+        text: Warum kam Ben nicht? Welche Ergänzung passt zur ganzen Geschichte?
+        options:
+          - text: Ben wartete um drei am Brunnen, aber Aylin ließ sich nicht blicken.
+            correct: false
+            info: Aylin war da. Das widerspricht dem Text.
+          - text: Ben hatte keine Lust mehr auf Aylin und wollte es ihr deutlich zeigen.
+            correct: false
+            info: Dann brächte er ihr am Morgen nichts mit.
+          - text: Ben hatte sich um drei mit Aylin verabredet und sollte zum Brunnen kommen.
+            correct: false
+            info: Das steht schon da. Die Lücke bleibt offen.
+          - text: Ben musste auf seine kleine Schwester aufpassen und konnte nicht Bescheid sagen.
+            correct: true
+            info: Das erklärt sein Fehlen und passt zur Schachtel.
+        explanation: Prüf jede Ergänzung an jedem Satz und am Verhalten der Figur.
       - type: matching
         id: gedanken-augenblick
         text: Auch die Gedanken sind Leerstellen. Welcher Gedanke passt zu welchem Augenblick?

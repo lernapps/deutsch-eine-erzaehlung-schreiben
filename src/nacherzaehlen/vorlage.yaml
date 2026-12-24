@@ -44,7 +44,7 @@ blocks:
           - text: Das Mädchen hat ihn mit Absicht weiterkochen lassen.
             correct: false
             info: Das Mädchen ist fort, als die Mutter kocht.
-        explanation: Aus dem vergessenen Wort entsteht die Not.
+        explanation: Weil die Mutter das Wort nicht weiß, entsteht die Not.
   - type: section
     id: regel
     title: So erzählst du nach
@@ -56,7 +56,11 @@ blocks:
           - Erzähle in der **Reihenfolge** der Vorlage.
           - Lass nichts Wichtiges weg und erfinde nichts, was die Handlung ändert.
           - Erzähle mit **eigenen Worten**, nicht abgeschrieben.
-          - Schreib in der Vergangenheit.
+          - Schreib in der Vergangenheit. Das Märchen springt manchmal in die Gegenwart („da kocht es“). Du bleibst bei „da kochte es“.
+
+          **Probe:** Steht das so in der Geschichte?
+
+          **So nicht:** „Die Mutter kocht Brei, weil sie ein Fest feiert.“ Vom Fest steht nichts da, und „kocht“ ist Gegenwart.
   - type: section
     id: uebung
     title: Übung
@@ -142,15 +146,15 @@ blocks:
           - text: Eine alte Frau schenkt dem Mädchen das Töpfchen.
             correct: true
             info: So begegnet das Mädchen ihr im Wald.
-          - text: Die Mutter bekommt den Topf von einem reichen Kaufmann.
+          - text: Die alte Frau kommt zurück und hält den Topf an.
             correct: false
-            info: Ein Kaufmann kommt nicht vor.
+            info: Das Mädchen hält ihn an. Die Frau kommt nur im Wald vor.
           - text: Der Brei füllt Küche, Haus und Straße.
             correct: true
             info: Er kocht immerzu weiter.
-          - text: Der Brei fließt in einen Fluss und versinkt darin.
+          - text: Das Mädchen kommt heim, als erst die Küche voll ist.
             correct: false
-            info: Von einem Fluss steht nichts da.
+            info: Da ist nur noch ein einziges Haus übrig.
         explanation: Beim Nacherzählen prüfst du jeden Satz an der Vorlage.
       - type: single-choice
         id: nacherzaehlung
@@ -170,14 +174,50 @@ blocks:
             info: "Das Wichtigste fehlt: der Topf und die Not."
         explanation: Eine Nacherzählung behält, was für die Handlung wichtig ist, in der richtigen Reihenfolge.
       - type: single-choice
+        id: vergangenheit
+        text:
+          "In der Vorlage steht: „Also kocht es fort, und der Brei steigt über den Rand hinaus.“ Welcher Satz gehört in
+          deine Nacherzählung?"
+        options:
+          - text: Der Topf hört nicht auf, und schon läuft der Brei über den Rand.
+            correct: false
+            info: Eigene Worte, aber in der Gegenwart.
+          - text: Also kocht es fort, und der Brei steigt über den Rand hinaus.
+            correct: false
+            info: Abgeschrieben und in der Gegenwart.
+          - text: Der Topf hörte nicht auf, und bald lief der Brei über den Rand.
+            correct: true
+            info: Eigene Worte in der Vergangenheit, und alles steht so da.
+          - text: Der Topf zersprang, und der ganze Brei spritzte an die Wände.
+            correct: false
+            info: Vergangenheit, aber der Topf zerspringt in der Vorlage nicht.
+        explanation: Eigene Worte, Vergangenheit, und nichts dazuerfunden.
+      - type: multiple-choice
+        id: weglassen
+        text: Du erzählst ganz kurz nach. Was darf fehlen? Es können mehrere Antworten stimmen.
+        options:
+          - text: dass der Brei aus Hirse ist
+            correct: true
+            info: Für die Handlung ist es egal, woraus der Brei ist.
+          - text: dass die Mutter das Wort zum Aufhören nicht weiß
+            correct: false
+            info: Ohne das versteht niemand, warum der Brei überläuft.
+          - text: dass das Mädchen fromm ist
+            correct: true
+            info: Die Handlung bleibt auch ohne dieses Wort verständlich.
+          - text: dass das Mädchen den Topf am Ende anhält
+            correct: false
+            info: Das ist die Auflösung. Sie muss vorkommen.
+        explanation: Wichtig ist, was man braucht, um die Handlung zu verstehen.
+      - type: single-choice
         id: eigene-worte
         text:
           "In der Vorlage steht: „nun waren sie ihrer Armut und ihres Hungers ledig“. Welcher Satz sagt das mit eigenen
           Worten?"
         options:
-          - text: Nun waren sie ihrer Armut und ihres Hungers ledig.
+          - text: Nun waren sie ihre Armut und ihren Hunger los und ledig.
             correct: false
-            info: Das ist abgeschrieben.
+            info: "Fast abgeschrieben: nur die Endungen sind anders."
           - text: Nun waren sie noch ärmer und hungriger als vorher.
             correct: false
             info: Das sagt das Gegenteil.

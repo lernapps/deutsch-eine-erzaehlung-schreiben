@@ -32,3 +32,44 @@ blocks:
     nojs: |
       Der Schreibfahrplan hat vier Stationen: 1 Ziel und Adressat, 2 Plan (hier bist du), 3 Schreiben, 4 Überarbeiten.
       Anlass: Die Klasse sammelt Geschichten für ein Lesebuch.
+  - type: vue-component
+    id: fahrplan
+    component: Schreibfahrplan
+    props:
+      schreibformen: { data: schreibformen }
+      anzahl: 5
+      texte:
+        aufgabe: Du willst eine Geschichte schreiben. An welcher Station tust du was?
+        anlass: Anlass
+        adressat: Für wen
+        schreibform: Textart
+        stationen:
+          - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+          - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+          - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+          - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+        vorrat: Schritte
+        station: "Station {nr} {name}, Schritte: {n}"
+        leer: noch leer
+        gelegt: "Liegt jetzt an Station {ziel}: {karte}"
+        zurueck: "Liegt wieder bei den Schritten: {karte}"
+        falsch: "„{karte}“ passt nicht zu „{gewaehltName}“. Dort fragst du: {gewaehltFrage} Wann tust du diesen Schritt
+          wirklich?"
+        unbeantwortet: Leg jeden Schritt an eine Station. Dann kannst du prüfen.
+    examples:
+      accepted:
+        - seed: 1
+          answer:
+            wer: 1
+            hp: 2
+            sammeln: 2
+            vorlesen: 4
+            einleitung: 3
+      rejected:
+        - seed: 1
+          answer:
+            wer: 2
+            hp: 2
+            sammeln: 2
+            vorlesen: 4
+            einleitung: 3

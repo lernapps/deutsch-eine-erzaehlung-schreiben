@@ -2,7 +2,6 @@
 // Verbwahl (E11): Satz mit Lücke und Stimmung, darunter vier Verben als Knöpfe. Jedes passende zählt (Verbwahl.ts).
 import { computed, ref, watch } from "vue";
 import { generate, type Answer } from "./Verbwahl.ts";
-import { fuellen } from "./Zufall.ts";
 
 const props = defineProps<{
   felder: {
@@ -41,7 +40,6 @@ function waehlen(o: string): void {
       {{ teile[0] }}<span class="verbwahl-luecke">{{ wahl ?? "……" }}</span
       >{{ teile[1] }}
     </p>
-    <p>{{ fuellen(texte.stimmung, { stimmung: task.stimmung }) }}</p>
     <div class="verbwahl-knoepfe" role="group" :aria-label="texte.aufgabe">
       <button v-for="o in task.optionen" :key="o" type="button" :aria-pressed="wahl === o" @click="waehlen(o)">
         <span v-if="wahl === o" aria-hidden="true">➜ </span>{{ o }}

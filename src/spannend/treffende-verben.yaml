@@ -46,7 +46,7 @@ blocks:
           - Verben
         rows:
           - - leise, vorsichtig
-            - schleichen, tappen
+            - schleichen, tappen, huschen
           - - eilig
             - rennen, flitzen, stürmen
           - - müde, traurig
@@ -67,6 +67,8 @@ blocks:
             - stammeln, stottern
           - - genervt
             - murren, maulen, stöhnen
+          - - fröhlich
+            - jubeln, lachen
       - type: note
         title: Nicht übertreiben
         blocks:
@@ -92,7 +94,7 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: schlich
+              answer: tappte
           rejected:
             - seed: 1
               answer: stapfte

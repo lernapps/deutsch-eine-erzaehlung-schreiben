@@ -19,6 +19,8 @@ export interface Thema {
   steigerungen: string[];
   hoehepunkt: string;
   schluss: string;
+  /** Zweiter Satz der Einleitung, nur wenn beim Prüfen der Spannungsaufbau fehlt. */
+  dazu?: string | undefined;
 }
 
 export interface Gruende {
@@ -65,6 +67,7 @@ export function baue(
       ...stufen.map((i, n) => teil(`s${i + 1}`, t.steigerungen[i] ?? "", "spannungsaufbau", n + 2, gruende.steigerung)),
       teil("h", t.hoehepunkt, "hoehepunkt", 1, gruende.hoehepunkt),
       teil("z", t.schluss, "schluss", 1, gruende.schluss),
+      ...(t.dazu === undefined ? [] : [teil("e2", t.dazu, "einleitung", 2, gruende.einleitung)]),
     ],
   };
 }

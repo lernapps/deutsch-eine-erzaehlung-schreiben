@@ -36,7 +36,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          **Gerafft** erzählst du, was nicht so wichtig ist: viel Zeit, wenige Worte. **Gedehnt** erzählst du den Höhepunkt: wenig Zeit, viele Einzelheiten.
+          **Gerafft** erzählst du, was nicht so wichtig ist: viel Zeit, wenige Worte. **Gedehnt** erzählst du den Höhepunkt: wenig Zeit, viele Einzelheiten. **Häufiger Fehler:** alles lang erzählen. Länger allein ist noch nicht gedehnt, und gedehnt wird nur der Höhepunkt.
 
           Zum Dehnen helfen vier Dinge:
 
@@ -44,6 +44,13 @@ blocks:
           - was du **siehst, hörst, spürst**
           - **Gedanken** und Gefühle
           - **wörtliche Rede**
+      - type: figure
+        image: images/erzaehlkurve.svg
+        alt: "Die Erzählkurve: flach in der Einleitung, steigend im Spannungsaufbau, oben beim Höhepunkt, fallend im Schluss."
+        caption: Gedehnt wird dort, wo die Kurve am höchsten ist.
+        source: eigene Zeichnung
+        author: lernapps
+        licence: CC-BY-4.0
       - type: example
         title: Derselbe Augenblick
         blocks:
@@ -56,16 +63,54 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: ordering
-        id: schritte
-        text: Die Katze sitzt auf dem Ast, du holst sie herunter. Bring den Augenblick in die richtige Reihenfolge.
-        items:
-          - Ich stellte die Leiter an den Stamm und prüfte, ob sie wackelte.
-          - Sprosse für Sprosse stieg ich nach oben, bis ich den Ast erreichte.
-          - Oben streckte ich die Hand aus, und die Katze schnupperte an meinen Fingern.
-          - Mit ihr im Arm kletterte ich vorsichtig wieder hinunter.
-        hint: Überleg bei jedem Schritt, was vorher passiert sein muss. Ohne was kommst du gar nicht zum Ast?
-        explanation: "Beim Dehnen folgt ein kleiner Schritt logisch auf den anderen: Leiter, hinauf, zugreifen, hinunter."
+      - type: single-choice
+        id: welche-stelle
+        text: Vier Stellen einer Geschichte über eine Nachtwanderung. Welche dehnst du?
+        options:
+          - text: Wir packen die Rucksäcke und ziehen die Schuhe an.
+            correct: false
+            info: Das ist Vorbereitung in der Einleitung. Hier reicht ein Satz.
+          - text: Auf dem Heimweg gibt es Tee aus der Kanne.
+            correct: false
+            info: Das gehört zum Schluss. Die Spannung ist vorbei.
+          - text: Ich leuchte hinter den Busch, aus dem es knurrt.
+            correct: true
+            info: "Jetzt entscheidet sich, was dort ist: der Höhepunkt."
+          - text: Am Nachmittag erklärt die Lehrerin den Weg.
+            correct: false
+            info: Noch ist nichts passiert. Hier darfst du raffen.
+        explanation: Gedehnt wird der Höhepunkt. Alles andere darf kürzer sein.
+      - type: matching
+        id: vier-hilfen
+        text: Ein Augenblick ist gedehnt. Welche der vier Hilfen steckt in welchem Satz?
+        pairs:
+          - left: Ich schob den ersten Zweig zur Seite.
+            right: kleine Handlung
+          - left: Feuchte Blätter klebten kalt an meinen Fingern.
+            right: spüren, sehen, hören
+          - left: Was, wenn es ein Wildschwein war?
+            right: Gedanke
+          - left: „Bleib hinter mir“, flüsterte ich.
+            right: wörtliche Rede
+        hint: "Frag bei jedem Satz: Tue ich etwas, nehme ich etwas wahr, denke ich oder spreche ich?"
+        explanation: Wer diese vier abwechselt, macht aus einem Augenblick eine spannende Stelle.
+      - type: single-choice
+        id: lebendiger
+        text: "Am Höhepunkt steht nur: „Dann stellte ich Ben zur Rede, und er gab alles zu.“ Welche Fassung dehnt diese Stelle?"
+        options:
+          - text: „Schönes Wetter heute“, sagte ich. „Ja, sehr schön“, sagte Ben. Dann gab er alles zu.
+            correct: false
+            info: Das ist Rede, aber sie bringt die Handlung nicht voran. Das Geständnis bleibt gerafft.
+          - text: Ich stellte Ben neben dem roten Zaun am Ende der langen Straße zur Rede, und er gab alles zu.
+            correct: false
+            info: Länger, aber nur der Ort kommt dazu. Der Augenblick ist genauso kurz.
+          - text: Ich ging zu Ben, fragte ihn nach der Sache, er gab alles zu, und wir gingen heim.
+            correct: false
+            info: "Das fasst noch mehr in einen Satz: gerafft."
+          - text: Ich sah Ben an. „Warst du das?“ Er zupfte an seinem Ärmel. „Ja“, sagte er leise.
+            correct: true
+            info: Frage, Zögern und Antwort kommen nacheinander. Du erlebst den Augenblick mit.
+        explanation: Wörtliche Rede und kleine Handlungen machen aus einem Bericht eine Szene.
       - type: single-choice
         id: rede
         text: Am Höhepunkt ruft jemand etwas. Welcher Satz mit eingeschobenem Begleitsatz ist richtig?

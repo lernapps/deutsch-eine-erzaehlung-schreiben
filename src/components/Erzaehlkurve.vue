@@ -54,6 +54,7 @@ const props = defineProps<{
     steigerungen: string[];
     hoehepunkt: string;
     schluss: string;
+    dazu?: string;
   }[];
   /** Drei Listen für Reizwörter (planen). */
   reizlisten?: {

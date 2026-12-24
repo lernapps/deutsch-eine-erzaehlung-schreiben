@@ -13,6 +13,16 @@ blocks:
       - type: text
         text: |
           „Der süße Brei“ ist nun aus der Sicht der **Mutter** erzählt. Sie sagt „ich“.
+      - type: quote
+        text:
+          "Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst
+          sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht."
+        origin:
+          author: Brüder Grimm
+          work: Der süße Brei
+          year: 1857
+        source: Wikisource, Kinder- und Haus-Märchen Band 2, 1857, Seite 90, KHM 103
+        licence: gemeinfrei
       - type: single-choice
         id: wer-ich
         text: „Ich stand bis zu den Knöcheln im Brei und wusste nicht weiter.“ Warum passt der Satz zur Mutter?
@@ -41,6 +51,8 @@ blocks:
           - Sie weiß, was sie sieht, hört und selbst denkt.
           - Sie weiß nicht, was anderswo passiert oder was andere denken.
           - Die Handlung der Vorlage bleibt gleich.
+
+          **So nicht** (Mutter): „Ich kochte Brei, während meine Tochter gerade am Waldrand umkehrte.“ Das kann sie nicht sehen.
       - type: note
         title: Vermuten ist erlaubt
         blocks:
@@ -63,9 +75,9 @@ blocks:
           - text: „Meine Tochter denkt gerade an mich.“
             correct: false
             info: Was die Tochter denkt, kann sie nicht wissen.
-          - text: „Der Brei läuft mir über die Schuhe.“
+          - text: „Vielleicht ist meine Tochter noch im Wald.“
             correct: true
-            info: Das sieht und spürt sie.
+            info: Sie weiß es nicht, aber vermuten darf sie.
           - text: „In zehn Minuten kommt mein Kind zur Tür herein.“
             correct: false
             info: Was noch kommt, weiß sie nicht.
@@ -74,11 +86,11 @@ blocks:
         id: wer-spricht
         text: Wer erzählt diesen Satz?
         pairs:
-          - left: Ich ging mit knurrendem Magen in den Wald.
+          - left: Ich sah unsere Haustür kaum noch, so hoch stand der Brei.
             right: das Mädchen
           - left: Ich sah dem Kind den Kummer an und holte mein Töpfchen.
             right: die alte Frau
-          - left: Ich aß mich satt, und dann fiel mir kein Wort ein.
+          - left: Ich hörte die Tür und sah mein Kind im Brei stehen.
             right: die Mutter
           - left: Auf einmal quoll Brei unter meiner Haustür durch.
             right: eine Nachbarin

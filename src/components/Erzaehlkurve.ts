@@ -242,7 +242,8 @@ export function generate(seed: number, props: Props): Task {
     };
   }
   const g = geschichteVon(props, next);
-  const abschnitte = g?.abschnitte ?? [];
+  // den zweiten Einleitungssatz braucht nur das Prüfen
+  const abschnitte = (g?.abschnitte ?? []).filter((a) => a.id !== "e2");
   const ordnung = ordne(abschnitte);
   const ausBaukasten = props.themen !== undefined && g !== undefined ? { geschichte: g } : {};
   if (props.modus === "pruefen") {
@@ -250,7 +251,12 @@ export function generate(seed: number, props: Props): Task {
     return {
       modus: "pruefen",
       quelle: g?.id ?? "",
-      karten: ordnung.filter((a) => a.zone !== fehlt).map((a) => a.id),
+      // immer vier Sätze, sonst verriete die Zahl den fehlenden Teil: eine Steigerung, ohne Spannungsaufbau zwei Sätze
+      // Einleitung
+      karten: ordne(g?.abschnitte ?? [])
+        .filter((a) => a.zone !== fehlt && (a.id !== "e2" || fehlt === "spannungsaufbau"))
+        .filter((a, _i, alle) => !/^s\d$/.test(a.id) || a.id === alle.find((x) => /^s\d$/.test(x.id))?.id)
+        .map((a) => a.id),
       richtig: {},
       folgen: [],
       fehlt,

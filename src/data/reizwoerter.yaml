@@ -6,6 +6,7 @@
     - Bäckerei
     - Turnhalle
     - Flohmarkt
+    - Leuchtturm
 - id: problem
   zone: spannungsaufbau
   woerter:
@@ -14,6 +15,7 @@
     - Fußspuren
     - Gewitter
     - Brief
+    - Pfannkuchen
 - id: tat
   zone: hoehepunkt
   woerter:
