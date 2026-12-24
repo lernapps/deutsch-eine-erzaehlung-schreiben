@@ -1,0 +1,24 @@
+- id: ort
+  zone: einleitung
+  woerter:
+    - Dachboden
+    - Zeltlager
+    - Bäckerei
+    - Turnhalle
+    - Flohmarkt
+- id: problem
+  zone: spannungsaufbau
+  woerter:
+    - Schlüssel
+    - Stromausfall
+    - Fußspuren
+    - Gewitter
+    - Brief
+- id: tat
+  zone: hoehepunkt
+  woerter:
+    - Sprung
+    - Hilferuf
+    - Entdeckung
+    - Wettlauf
+    - Versteck

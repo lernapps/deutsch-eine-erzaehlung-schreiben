@@ -188,7 +188,7 @@ Je Seite (Einstieg, Wechsel, Lohn, Geschichte): Einstieg ist eine Aufgabe vor de
       and wait. A change: change the pattern first.
       Creator: Orchestrator: „Ja, die anderen Seiten folgen diesem Muster.“ Ja auch zur Abweichung bei pruefen.
 - [x] Kapitel aufbau fertig: Wiederholung Schreibplan, Seite kurve-pruefen mit pruefen, vergleichen, Fahrplan, offener Aufgabe
-- [ ] Kapitel spannend: Wiederholung wörtliche Rede, Verbwahl, Spannungsmittel, Höhepunkt dehnen
+- [x] Kapitel spannend: Wiederholung wörtliche Rede, Verbwahl, Spannungsmittel, Höhepunkt dehnen
 - [ ] Kapitel vorgaben: Reizwörter (freie Pläne), gezeichnete Bildfolge, Erzählkern
 - [ ] Kapitel nacherzaehlen: Der süße Brei, andere Sicht
 - [ ] Kapitel fortsetzen: Wiederholung Figuren, Leerstellen, Weiterschreiben

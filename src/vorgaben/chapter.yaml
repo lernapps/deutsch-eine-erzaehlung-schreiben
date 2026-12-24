@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Erzählen nach Vorgaben
+summary: Aus Reizwörtern, Bildern und einem Erzählkern wird deine Geschichte.
+pages:
+  - reizwoerter
+  - bilder-und-kern

@@ -1,0 +1,28 @@
+- id: drachen
+  titel: Der Drachen
+  abschnitte:
+    - id: b
+      text: An einem windigen Nachmittag ließ Jana auf der Wiese ihren roten Drachen steigen.
+      zone: einleitung
+      rang: 1
+      grund: Hier erfährst du, wer, wann und wo. Noch gibt es kein Problem.
+    - id: d
+      text: Da riss eine Bö den Drachen in die Krone eines Baumes.
+      zone: spannungsaufbau
+      rang: 1
+      grund: Hier geht zum ersten Mal etwas schief.
+    - id: z
+      text: Jana zog und zerrte, aber die Schnur verhedderte sich nur noch mehr.
+      zone: spannungsaufbau
+      rang: 2
+      grund: Das Problem wird hier noch größer. Entschieden ist noch nichts.
+    - id: l
+      text: Schließlich holte sie die Leiter, stieg bis zur obersten Sprosse und befreite den Drachen mit den Fingerspitzen.
+      zone: hoehepunkt
+      rang: 1
+      grund: Hier handelt die Figur, und es entscheidet sich, wie es ausgeht.
+    - id: e
+      text: Abends klebte ein blauer Flicken auf dem Riss, und Jana ging zufrieden heim.
+      zone: schluss
+      rang: 1
+      grund: Die Aufregung ist vorbei, und die Geschichte klingt aus.
