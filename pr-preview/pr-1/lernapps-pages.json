@@ -47,6 +47,20 @@
       "competencies": [
         "spannend-erzaehlen"
       ]
+    },
+    {
+      "path": "vorgaben/reizwoerter/",
+      "title": "Reizwörter",
+      "competencies": [
+        "erzaehlen-nach-vorgaben"
+      ]
+    },
+    {
+      "path": "vorgaben/bilder-und-kern/",
+      "title": "Bilder und Erzählkern",
+      "competencies": [
+        "erzaehlen-nach-vorgaben"
+      ]
     }
   ]
 }
