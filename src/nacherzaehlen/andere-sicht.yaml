@@ -53,8 +53,9 @@ blocks:
     blocks:
       - type: multiple-choice
         id: wissen
-        text: Die Mutter erzählt, während der Topf kocht. Was kann sie in diesem Augenblick wissen? Es können mehrere
-          Antworten stimmen.
+        text:
+          Die Mutter erzählt, während der Topf kocht. Was kann sie in diesem Augenblick wissen? Es können mehrere Antworten
+          stimmen.
         options:
           - text: „Ich bin satt, aber der Topf kocht weiter.“
             correct: true
@@ -117,7 +118,7 @@ blocks:
           - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
             kind: form
         solution: |
-          *Eine Möglichkeit:* Schon von Weitem roch ich süßen Brei. Als ich um die Ecke bog, klebte er bis zu den Fenstern. „Mutter!“, rief ich und watete durch die Gasse. Vor unserer Tür rief ich: „Töpfchen, steh!“ Zum Glück blieb es sofort still.
+          *Eine Möglichkeit:* Schon von Weitem roch ich süßen Brei. Als ich um die Ecke bog, klebte er bis zu den Fenstern. „Mutter!“, rief ich und watete durch die Gasse. Vor unserer Tür rief ich: „Töpfchen, steh!“ Zum Glück hörte das Töpfchen sofort auf.
       - type: text
         text: |
           Deine **Erzähl-Checkliste**, Frage 4: Halte ich die Reihenfolge der Vorlage ein, erzähle ich mit eigenen Worten, und weiß meine Erzählfigur nur, was sie wissen kann?

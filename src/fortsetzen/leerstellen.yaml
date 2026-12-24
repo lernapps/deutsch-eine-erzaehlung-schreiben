@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: quote
         text: |
-          **Die Schachtel.** Ben und Aylin wollten sich um drei am Brunnen treffen, um zusammen für den Vorlesewettbewerb zu üben. Aylin wartete bis fünf. Am nächsten Morgen legte Ben wortlos eine kleine Schachtel auf ihren Tisch und ging schnell an seinen Platz. Bis zur großen Pause sah er nicht ein einziges Mal zu ihr hinüber.
+          **Die Schachtel.** Ben und Aylin wollten sich um drei am Brunnen treffen, um zusammen für den Vorlesewettbewerb zu üben. Aylin war pünktlich da und wartete bis fünf. Am nächsten Morgen legte Ben wortlos eine kleine Schachtel auf ihren Tisch und ging schnell an seinen Platz. Bis zur großen Pause sah er nicht ein einziges Mal zu ihr hinüber.
         origin:
           author: Für diese App geschrieben
           year: 2026
@@ -80,9 +80,9 @@ blocks:
           - text: „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“
             correct: true
             info: "Er sagt nichts, geht schnell und sieht weg: Er ist unsicher."
-          - text: „Jetzt erzähle ich allen laut, was in der Schachtel ist.“
+          - text: „Mir ist völlig egal, ob Aylin mir das jemals verzeiht.“
             correct: false
-            info: Er legt sie wortlos hin. Er will keine Aufmerksamkeit.
+            info: Dann würde er ihr kaum etwas mitbringen.
           - text: „Ich habe noch nie etwas von Aylin gehört. Wer ist das überhaupt?“
             correct: false
             info: Die beiden waren verabredet. Er kennt sie.
@@ -118,4 +118,4 @@ blocks:
           - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
             kind: form
         solution: |
-          *Eine Möglichkeit:* Ben hatte am Nachmittag seine Oma ins Krankenhaus begleitet und das Treffen völlig vergessen. Abends fiel es ihm ein. Weil er sich schämte, bastelte er aus Pappe ein kleines Lesezeichen und schrieb darauf: „Morgen um drei? Diesmal komme ich.“
+          *Eine Möglichkeit:* Ben hatte am Nachmittag seine Oma ins Krankenhaus begleitet und das Treffen völlig vergessen. Abends fiel es ihm ein. Weil er sich schämte, bastelte er aus Pappe ein kleines Lesezeichen und schrieb darauf: „Heute um drei? Diesmal komme ich.“

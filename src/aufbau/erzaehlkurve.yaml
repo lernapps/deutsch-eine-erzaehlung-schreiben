@@ -30,7 +30,7 @@ blocks:
           - text: "Am Freitag schlug Jonas mit seiner Schwester im Garten ein Zelt auf."
             correct: true
             info: "Du erfährst, wer (Jonas und seine Schwester), wann (Freitag) und wo (Garten). Noch ist nichts passiert."
-          - text: "Am Freitag zog auf einmal jemand am Reißverschluss des Zeltes."
+          - text: "Am Freitag stieß auf einmal etwas gegen den Reißverschluss des Zeltes."
             correct: false
             info: "„Auf einmal“ zeigt: Etwas ist schon im Gange. Das kann nicht der Anfang sein."
         explanation: Ein Anfang stellt Figuren, Ort und Zeit vor. Erst danach kann etwas passieren.
@@ -50,7 +50,9 @@ blocks:
           - **Schluss** (fällt): Wie endet es?
       - type: figure
         image: images/erzaehlkurve.svg
-        alt: Die Erzählkurve. Sie verläuft in der Einleitung flach, steigt im Spannungsaufbau, ist beim Höhepunkt oben und fällt im Schluss.
+        alt:
+          Die Erzählkurve. Sie verläuft in der Einleitung flach, steigt im Spannungsaufbau, ist beim Höhepunkt oben und fällt
+          im Schluss.
         caption: Die Erzählkurve. Schau, wo die Linie am höchsten ist.
         source: eigene Zeichnung
         author: lernapps
@@ -98,8 +100,8 @@ blocks:
       - type: single-choice
         id: zone-bestimmen
         text:
-          "Mia sucht im Dunkeln nach ihrem Hund Bello. Jetzt liest du: „Am Teich fand sie nur noch sein Halsband.“ Wohin gehört
-          der Satz?"
+          "Mia sucht im Dunkeln nach ihrem Hund Bello. Jetzt liest du: „Am Teich fand sie nur noch sein Halsband.“ Wohin
+          gehört der Satz?"
         options:
           - text: Einleitung
             correct: false
@@ -121,7 +123,10 @@ blocks:
           modus: legen
           themen: { data: baukasten }
           texte:
-            aufgabe: "Leg die Sätze der Geschichte „{titel}“ auf die Erzählkurve. Tippe erst einen Satz an, dann das Feld, in das er gehört."
+            aufgabe:
+              "Leg die Sätze der Geschichte „{titel}“ auf die Erzählkurve. Tippe erst einen Satz an, dann das Feld, in das er
+              gehört. Im Spannungsaufbau zählt auch die Reihenfolge: Ordne dort mit „früher“ und „später“. Ein gelegter
+              Satz kommt durch Antippen zurück."
             zonen:
               - { id: einleitung, name: Einleitung, frage: "Stellt es jemanden vor?" }
               - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Wird das Problem größer?" }
@@ -148,7 +153,7 @@ blocks:
               hoehepunkt: "Hier handelt die Figur, und es entscheidet sich, wie es ausgeht."
               schluss: "Die Aufregung ist vorbei, und die Geschichte klingt aus."
             deineKurve: "So sieht deine Kurve aus:"
-            deineKurveText: "Jeder Punkt ist ein Satz von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+            deineKurveText: "So viele Sätze liegen je Teil: Einleitung {e}, Spannungsaufbau {s}, Höhepunkt {h}, Schluss {z}."
         examples:
           accepted:
             - seed: 1
@@ -197,9 +202,9 @@ blocks:
           - text: Der letzte Satz kommt viel zu plötzlich.
             correct: false
             info: "Ein plötzliches Ereignis darf sein. Mit ihm beginnt das Problem."
-          - text: Ein Park ist kein spannender Ort.
+          - text: Die Geschichte ist zu kurz und braucht mehr Sätze.
             correct: false
-            info: "An jedem Ort kann es spannend werden. Es kommt darauf an, was passiert."
+            info: "Auch eine lange Geschichte ist nicht spannend, wenn sie zu früh alles verrät."
         explanation: Wie es ausgeht, darf man frühestens am Höhepunkt erfahren. Sonst steigt keine Spannung.
   - type: section
     id: dein-text

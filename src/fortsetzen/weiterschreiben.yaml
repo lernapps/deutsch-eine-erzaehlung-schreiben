@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: quote
         text: |
-          **Die Klappe.** Hinter dem Schuppen fanden Pia und ihr Bruder Tom eine hölzerne Klappe im Boden. Tom packte sofort den eisernen Ring. „Warte“, sagte Pia. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Sie zählte die Schritte bis zum Haus, damit sie die Stelle wiederfand. Als sie zurückkam, stand die Klappe offen, und Tom war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
+          **Die Klappe.** Hinter dem Schuppen fanden Pia und ihr Bruder Tom eine hölzerne Klappe im Boden. Tom packte sofort den eisernen Ring. „Warte“, sagte Pia. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Sie zählte die Schritte bis zum Haus, damit sie die Stelle wiederfand. Als sie mit der Lampe zurückkam, stand die Klappe offen, und Tom war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
         origin:
           author: Für diese App geschrieben
           year: 2026
@@ -90,25 +90,25 @@ blocks:
           - Im Lichtkegel entdeckte sie eine Leiter und rief nach ihrem Bruder.
           - „Hier unten!“, kam es zurück, und Pia wartete, bis Oma neben ihr stand.
           - Gemeinsam halfen sie Tom die Sprossen hinauf und kochten danach Kakao.
-        explanation: "Erst leuchten, dann rufen, dann Hilfe abwarten, dann die Rettung: So wächst die Spannung und löst
-          sich."
+        explanation: "Erst leuchten, dann rufen, dann Hilfe abwarten, dann die Rettung: So wächst die Spannung und löst sich."
       - type: single-choice
         id: widerspruch
-        text: "Diese Fortsetzung hat einen Fehler: „Ohne Lampe stieg Pia die Leiter hinunter. Unten saß Tom und hielt
-          einen alten Kessel.“ Welchen?"
+        text:
+          "Diese Fortsetzung hat einen Fehler: „Ohne Lampe stieg Pia die Leiter hinunter. Unten saß Tom und hielt einen
+          alten Kessel.“ Welchen?"
         options:
           - text: Tom darf keinen Kessel finden.
             correct: false
             info: Was er findet, darfst du erfinden.
           - text: Pia hatte doch eine Lampe geholt und ist vorsichtig.
             correct: true
-            info: Sie ging extra die Lampe holen. Ohne Lampe widerspricht dem Text und ihrem Wesen.
+            info: Sie ging extra die Lampe holen. Dass sie ohne Lampe hinuntersteigt, widerspricht dem Text und ihrem Wesen.
           - text: Die Leiter ist zu kurz beschrieben.
             correct: false
             info: Wie lang sie ist, ist nicht wichtig.
-          - text: Tom ist in einer Geschichte zu oft zu sehen.
+          - text: Tom darf unten nicht sitzen, er muss verschwunden bleiben.
             correct: false
-            info: Tom ist eine Hauptfigur und darf vorkommen.
+            info: Wo Tom wieder auftaucht, darfst du selbst entscheiden.
         explanation: Lies die Vorlage noch einmal, bevor du deine Fortsetzung schreibst.
       - type: single-choice
         id: umschreiben

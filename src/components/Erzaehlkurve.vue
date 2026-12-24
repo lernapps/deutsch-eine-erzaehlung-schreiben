@@ -82,6 +82,7 @@ const props = defineProps<{
     falschPlanFolge?: string;
     leereZone: string;
     einHoehepunkt: string;
+    falschAnker?: string;
     unbeantwortet: string;
     gruende?: { einleitung: string; problem: string; steigerung: string; hoehepunkt: string; schluss: string };
     passtHoehepunkt?: string;

@@ -1,6 +1,6 @@
 // Der Erzählbaukasten (lernapps/apps#1486, eigenes Modul, kein gemeinsames Konzept): baut kurze Geschichten aus einem
 // Bauplan. Ein Thema hat Einleitung, Problem, drei Steigerungen in fester Folge, Höhepunkt und Schluss. Name und Zeit
-// wechseln, von den drei Steigerungen kommen zwei oder drei vor, immer in der Reihenfolge der Daten. So weiß der
+// wechseln, von den drei Steigerungen kommen die erste und ein oder zwei weitere vor, immer in der Reihenfolge der Daten. So weiß der
 // Generator die Lösung, bevor er mischt. Alle Namen eines Themas haben dasselbe grammatische Geschlecht.
 
 import type { Abschnitt, Geschichte, ZoneId } from "./Erzaehlkurve.ts";
@@ -46,12 +46,9 @@ export function baue(
     return f.charAt(0).toUpperCase() + f.slice(1);
   };
   const anzahl = next() < 0.5 ? 2 : 3;
-  const stufen = mischen(
-    t.steigerungen.map((_, i) => i),
-    next,
-  )
-    .slice(0, anzahl)
-    .sort((a, b) => a - b);
+  // die erste immer: „Zuerst …“ darf nicht fehlen, wenn „Dann …“ folgt
+  const rest = mischen(t.steigerungen.map((_, i) => i).slice(1), next).slice(0, anzahl - 1);
+  const stufen = [0, ...rest].sort((a, b) => a - b);
   const teil = (id: string, text: string, zone: ZoneId, rang: number, grund: string): Abschnitt => ({
     id,
     text: satz(text),

@@ -17,7 +17,7 @@ blocks:
         id: tragend
         text: Bei welcher Idee braucht die Geschichte alle drei Wörter?
         options:
-          - text: Ich gehe mit meinem Hund in den Park. Auf dem Weg denke ich an Schlüssel und Keller.
+          - text: Ich gehe mit meinem Hund lange in den Park. Auf dem Weg denke ich an Schlüssel und an den Keller.
             correct: false
             info: Schlüssel und Keller werden nur erwähnt. Ohne sie passiert genau dasselbe.
           - text: Die Kellertür ist zugefallen. Mein Hund scharrt an einer Kiste und findet dort den alten Schlüssel.
@@ -60,8 +60,8 @@ blocks:
             data: reizwoerter
           texte:
             aufgabe:
-              Diese drei Reizwörter sollen in deine Geschichte. Leg jedes dorthin, wo du es brauchen willst. Denk dir dabei
-              aus, was passiert.
+              Diese drei Reizwörter sollen in deine Geschichte. Leg jedes dorthin, wo du es brauchen willst. Genau eines der
+              Wörter kommt an den Höhepunkt.
             zonen:
               - id: einleitung
                 name: Einleitung
@@ -95,8 +95,9 @@ blocks:
               hoehepunkt: Hier handelt die Figur, und es entscheidet sich, wie es ausgeht.
               schluss: Die Aufregung ist vorbei, und die Geschichte klingt aus.
             deineKurve: "So sieht deine Kurve aus:"
-            deineKurveText: "Jeder Punkt ist ein Stichwort von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+            deineKurveText: "So viele Stichworte liegen je Teil: Einleitung {e}, Spannungsaufbau {s}, Höhepunkt {h}, Schluss {z}."
             passtHoehepunkt: "Frag dich: Passt dein Höhepunkt zum spannendsten Stichwort?"
+            falschAnker: "„{wort}“ passt nicht zu „{gewaehlt}“. Frag dich: {frage}"
             muster: "Eine mögliche Lösung (andere sind auch richtig):"
         examples:
           accepted:
@@ -122,18 +123,18 @@ blocks:
           "Kim plant: „Ich finde im Wald eine Höhle. Ich rette ein Reh aus einem Zaun. Am nächsten Tag gewinne ich den
           Staffellauf.“ Was ist schwierig?"
         options:
-          - text: Die Geschichte hat zu wenige Figuren.
+          - text: Die Geschichte hat zu wenige Figuren, die miteinander sprechen.
             correct: false
             info: Eine Geschichte kann auch mit einer Figur spannend sein.
-          - text: Es kommen zu viele Orte im Freien vor.
+          - text: Die Geschichte spielt an zu vielen Orten, die alle draußen liegen.
             correct: false
             info: Wo es spielt, darfst du wählen.
           - text: Die Geschichte hat zwei Höhepunkte, die nicht zusammengehören.
             correct: true
             info: Rettung und Staffellauf sind zwei Geschichten. Wähle eine.
-          - text: Ein Reh ist kein Tier für eine Geschichte.
+          - text: Die Rettung des Rehs ist zu kurz erzählt, sonst passt aber alles.
             correct: false
-            info: Jedes Tier kann mitspielen. Es geht um den Aufbau.
+            info: Ausführlicher erzählen hilft. Die zwei Geschichten bleiben aber zwei.
         explanation: Eine Erzählung läuft auf einen Höhepunkt zu. Alles andere bereitet ihn vor oder löst ihn auf.
   - type: section
     id: dein-text
@@ -146,7 +147,7 @@ blocks:
         points:
           - text: Alle drei Reizwörter kommen vor.
             source: /vorgaben/reizwoerter/#regel
-          - text: Ohne jedes der Wörter müsste die Geschichte anders laufen.
+          - text: Fehlte eines der Wörter, müsste die Geschichte anders laufen.
             source: /vorgaben/reizwoerter/#regel
           - text: Es gibt genau einen Höhepunkt.
             source: /vorgaben/reizwoerter/#regel

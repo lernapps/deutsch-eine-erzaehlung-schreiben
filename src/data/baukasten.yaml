@@ -11,8 +11,8 @@
     - "Schon am Beckenrand wurde {name} immer schneller."
     - "Bald raste er so schnell, dass die Bademeisterin nur noch mit offenem Mund zusehen konnte."
     - "Jetzt raste er direkt auf das tiefe Becken zu."
-  hoehepunkt: "Kurz vor dem Wasser ließ {name} den Lenker los und griff mit beiden Händen nach einer Stange."
-  schluss: "Später saß er in ein Handtuch gewickelt am Rand und bestellte sich eine große Portion Pommes."
+  hoehepunkt: "Kurz vor dem Wasser bekam {name} mit beiden Händen eine Stange zu fassen und hielt sich fest, während das Fahrrad allein ins Becken platschte."
+  schluss: "Später saß er stolz am Rand und bestellte sich eine große Portion Pommes."
 - id: bello
   titel: "Wo ist Bello?"
   namen: [Mia, Emma, Nele]
@@ -34,7 +34,7 @@
   steigerungen:
     - "Zuerst kam das Rascheln näher, bis es direkt vor dem Zelt war."
     - "Dann glitt ein großer Schatten langsam an der Zeltwand entlang."
-    - "Jetzt zog etwas von außen am Reißverschluss."
+    - "Jetzt stupste etwas von außen gegen den Reißverschluss."
   hoehepunkt: "{name} nahm allen Mut zusammen, riss den Eingang auf und sah im Licht der Taschenlampe: Es war nur ein Igel."
   schluss: "Die beiden lachten, bis ihnen der Bauch wehtat, und krochen zurück in ihre Schlafsäcke."
 - id: kuchen
@@ -47,19 +47,19 @@
     - "Zuerst klingelte sie bei der Nachbarin, aber die war nicht zu Hause."
     - "Dann rannte sie zum Laden an der Ecke, aber der hatte gerade zugemacht."
     - "Jetzt hörte {name} auch noch den Schlüssel in der Tür: Opa kam eine ganze Stunde zu früh."
-  hoehepunkt: "{name} entschied sich blitzschnell, rührte Apfelmus statt Ei in den Teig und schob ihn in den Ofen."
+  hoehepunkt: "{name} rührte blitzschnell Apfelmus statt Ei in den Teig, und tatsächlich kam ein wunderbar goldgelber Kuchen aus dem Ofen."
   schluss: "Am Nachmittag saß {name} mit Opa am Küchentisch, und er nahm sich sogar zwei Stücke."
 - id: vulkan
   titel: "{name} und der Vulkan"
   namen: [Ali, Ben, Luca]
   zeiten: [Montag, Dienstag, Freitag]
-  einleitung: "Am {zeit} sollte {name} in der Schule der Klasse sein selbst gebasteltes Vulkanmodell zeigen."
+  einleitung: "Am {zeit} sollte {name} in der Schule sein selbst gebasteltes Vulkanmodell zeigen."
   problem: "Auf dem Schulweg merkte er, dass der Vulkan an einer Seite eingedrückt war."
   steigerungen:
     - "Zuerst versuchte er, die Stelle unterwegs mit Kaugummi zu flicken, doch der hielt nicht."
     - "Dann fing es auch noch an zu regnen, und die rote Farbe lief ihm über die Jacke."
     - "Kaum stand er im Klassenzimmer, rief ihn die Lehrerin als Ersten auf."
-  hoehepunkt: "Vor allen Kindern holte {name} tief Luft und erklärte, so sehe ein Vulkan nach einem Ausbruch aus, und alle klatschten."
+  hoehepunkt: "Als er vor der Klasse stand, holte {name} tief Luft und erklärte, so sehe ein Vulkan nach einem Ausbruch aus, und alle klatschten."
   schluss: "Zu Hause erzählte er stolz, dass sein kaputter Vulkan der beste in der ganzen Klasse gewesen war."
 - id: pfannkuchen
   titel: "Pfannkuchen im Sturm"
@@ -72,4 +72,4 @@
     - "Bald flog ein Pfannkuchen nach dem anderen hinaus, und die Möwen stürzten sich darauf."
     - "Jetzt riss der Sturm sogar den Herd aus der Ecke und schob ihn zum Fenster."
   hoehepunkt: "{name} packte die Pfanne, stellte sich breitbeinig ins Fenster und fing einen Pfannkuchen im Flug."
-  schluss: "Später schob sie den Herd zurück, schloss das Fenster und aß den geretteten Pfannkuchen mit Erdbeermarmelade."
+  schluss: "Später schloss sie das Fenster, wischte den Boden und aß den geretteten Pfannkuchen mit Erdbeermarmelade."

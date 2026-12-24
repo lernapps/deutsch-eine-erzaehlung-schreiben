@@ -15,7 +15,7 @@ blocks:
           Ein Elfmeter dauert nur wenige Sekunden. Trotzdem kann man lange davon erzählen.
       - type: single-choice
         id: gedehnt
-        text: Welche Stelle erzählt den Schuss gedehnt?
+        text: Welche Stelle erzählt den Elfmeter gedehnt?
         options:
           - text: Am Nachmittag spielten wir, es gab einen Elfmeter, ich traf, und danach gingen wir heim.
             correct: false
@@ -64,6 +64,7 @@ blocks:
           - Sprosse für Sprosse stieg ich nach oben, bis ich den Ast erreichte.
           - Oben streckte ich die Hand aus, und die Katze schnupperte an meinen Fingern.
           - Mit ihr im Arm kletterte ich vorsichtig wieder hinunter.
+        hint: Überleg bei jedem Schritt, was vorher passiert sein muss. Ohne was kommst du gar nicht zum Ast?
         explanation: "Beim Dehnen folgt ein kleiner Schritt logisch auf den anderen: Leiter, hinauf, zugreifen, hinunter."
       - type: single-choice
         id: rede
@@ -71,7 +72,7 @@ blocks:
         options:
           - text: „Halt, rief Sara, die Brücke ist morsch!“
             correct: false
-            info: Der Begleitsatz steht in der Rede. Er braucht eigene Anführungszeichen ringsum.
+            info: Hier steht der Begleitsatz mit in den Anführungszeichen. Schließ die Rede vor ihm und öffne sie danach wieder.
           - text: „Halt“, rief Sara, „die Brücke ist morsch!“
             correct: true
             info: Die Rede ist zweimal eingeschlossen, der Begleitsatz steht zwischen zwei Kommas.

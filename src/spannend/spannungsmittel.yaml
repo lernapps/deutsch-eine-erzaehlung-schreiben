@@ -14,13 +14,13 @@ blocks:
         id: start
         text: Ein Kind kommt abends in den Schuppen. Welcher Anfang macht dich neugierig?
         options:
-          - text: Im Schuppen lag unser alter Gartenschlauch.
+          - text: Im Schuppen lag wie immer unser alter, grüner Gartenschlauch.
             correct: false
             info: Alles ist gesagt. Es gibt nichts zu erwarten.
           - text: Die Schuppentür stand offen. Dabei schloss Opa sie immer ab.
             correct: true
             info: "Du fragst dich sofort: Wer war da? Etwas ist anders als sonst."
-          - text: Der Schuppen ist aus Holz und grün gestrichen.
+          - text: Der Schuppen ist aus Holz, hat ein Fenster und ist grün gestrichen.
             correct: false
             info: Das beschreibt nur, wie er aussieht.
           - text: Im Schuppen war eine Katze, die sich dort ausruhte.
@@ -63,16 +63,17 @@ blocks:
         pairs:
           - left: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen.
             right: Andeutung
-          - left: Ich hob den Deckel. Erst nur einen Spalt. Dann hielt ich inne und lauschte.
+          - left: Ich hob den Deckel erst nur einen winzigen Spalt weit an und hielt dann lange inne, bevor ich weitermachte.
             right: Verzögerung
-          - left: Mein Bauch zog sich zusammen. Sollte ich weglaufen?
+          - left: Mein Bauch zog sich zusammen, und ich fragte mich, ob ich nicht lieber weglaufen sollte.
             right: Gedanken und Gefühle
-          - left: Plock. Plock. Hinter mir raschelte Papier.
+          - left: Hinter mir hörte ich erst ein leises Plock und dann das Rascheln von Papier.
             right: Geräusche
           - left: Licht aus. Tür zu. Niemand da.
             right: kurze Sätze
+        hint: "Frag bei jeder Stelle: Wird etwas nur halb verraten, hinausgezögert, gefühlt, gehört oder ganz knapp gesagt?"
         explanation: Die Andeutung verrät nur halb, die Verzögerung schiebt auf, Gedanken und Gefühle zeigen das Innere,
-          Geräusche lassen mithören, kurze Sätze machen Tempo.
+          Geräusche lassen mithören, kurze Sätze heben jeden Augenblick einzeln hervor.
       - type: single-choice
         id: wirkung
         text: „Die Kiste wackelte. Ein Mal. Zwei Mal. Dann nichts.“ Was bewirken die kurzen Sätze?
@@ -89,15 +90,15 @@ blocks:
           - text: Sie zeigen, dass die Geschichte jetzt zu Ende ist.
             correct: false
             info: Die Frage, was in der Kiste ist, ist noch offen.
-        explanation: Kurze Sätze bremsen beim Lesen und machen die Stelle gespannt.
+        explanation: Kurze Sätze heben jeden Augenblick einzeln hervor und machen die Stelle atemlos.
       - type: single-choice
         id: verzoegern
         text: Der Brief mit dem Ergebnis ist da. Welche Fassung zögert die Auflösung hinaus?
         options:
-          - text: Ich riss den Brief auf. Ich hatte gewonnen! Dann erzählte ich es allen.
+          - text: Ich riss den Brief sofort auf. Ich hatte gewonnen! Dann rief ich laut und erzählte es allen.
             correct: false
             info: Das Ergebnis steht schon im zweiten Satz.
-          - text: Ich hatte gewonnen, das stand in dem Brief, den ich langsam öffnete.
+          - text: Ich hatte gewonnen, das stand in dem Brief, den ich am Küchentisch ganz langsam und vorsichtig öffnete.
             correct: false
             info: Der Gewinn steht am Anfang. Langsam öffnen nützt dann nichts mehr.
           - text: Der Brief kam am Montag mit der Post, zusammen mit einer Zeitung und viel Werbung.

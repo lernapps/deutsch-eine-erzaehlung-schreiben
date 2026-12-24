@@ -6,13 +6,13 @@
     art: Verb
   saetze:
     - satz: Der Drache ___ zur Kühlschranktür, damit niemand ihn hörte.
-      stimmung: leise und vorsichtig
+      stimmung: niemand soll den Drachen hören
       passt:
         - schlich
         - tappte
       falsch:
         - wort: stapfte
-          grund: „stapfte“ ist ein schwerer, lauter Schritt.
+          grund: Wer stapft, macht schwere, laute Schritte.
         - wort: rannte
           grund: „rannte“ ist schnell, und schnelle Schritte hört man.
         - wort: marschierte
@@ -20,7 +20,7 @@
         - wort: polterte
           grund: „polterte“ ist sehr laut.
     - satz: Als die Glocke läutete, ___ Mia zur Tür, weil sie als Erste draußen sein wollte.
-      stimmung: eilig
+      stimmung: Mia hat keine Sekunde zu verlieren
       passt:
         - rannte
         - flitzte
@@ -35,7 +35,7 @@
         - wort: humpelte
           grund: Wer humpelt, kommt nur mit Mühe voran.
     - satz: Nach der Niederlage ___ Ben mit hängendem Kopf nach Hause.
-      stimmung: traurig und ohne Schwung
+      stimmung: Ben ist enttäuscht und ohne Schwung
       passt:
         - trottete
         - schlurfte
@@ -49,7 +49,7 @@
         - wort: tänzelte
           grund: „tänzelte“ klingt leicht und gut gelaunt.
     - satz: Lea hatte gewonnen und ___ strahlend über den Schulhof.
-      stimmung: fröhlich
+      stimmung: Lea könnte vor Freude die ganze Welt umarmen
       passt:
         - hüpfte
         - tänzelte
@@ -63,7 +63,7 @@
         - wort: humpelte
           grund: Wer humpelt, hat Schmerzen.
     - satz: Im dunklen Keller ___ Paul mit klopfendem Herzen zum Lichtschalter.
-      stimmung: ängstlich und vorsichtig
+      stimmung: Paul fürchtet, dass dort unten jemand ist
       passt:
         - schlich
         - tappte
@@ -82,7 +82,7 @@
     art: Verb
   saetze:
     - satz: „Pst, die Lehrerin kommt“, ___ Ida ihrer Nachbarin ins Ohr.
-      stimmung: leise und geheim
+      stimmung: nur die Nachbarin darf es hören
       passt:
         - flüsterte
         - wisperte
@@ -97,7 +97,7 @@
         - wort: rief
           grund: Wer ruft, spricht laut.
     - satz: „Achtung, der Ball!“, ___ Tom über den ganzen Platz.
-      stimmung: laut und warnend
+      stimmung: alle auf dem Platz müssen die Warnung hören
       passt:
         - rief
         - brüllte
@@ -112,7 +112,7 @@
         - wort: fragte
           grund: Eine Warnung ist keine Frage.
     - satz: „Wir haben gewonnen!“, ___ die Mädchen und fielen sich um den Hals.
-      stimmung: voller Freude
+      stimmung: die Mädchen sind außer sich vor Freude
       passt:
         - jubelten
         - riefen
@@ -126,7 +126,7 @@
         - wort: flüsterten
           grund: Eine so große Freude bleibt nicht leise.
     - satz: „Da … da bewegt sich etwas hinter dem Vorhang“, ___ Jonas.
-      stimmung: ängstlich, die Stimme zittert
+      stimmung: Jonas zittert vor Angst
       passt:
         - stammelte
         - stotterte
@@ -140,7 +140,7 @@
         - wort: scherzte
           grund: Wer scherzt, hat keine Angst.
     - satz: „Schon wieder Hausaufgaben“, ___ Emil und verdrehte die Augen.
-      stimmung: genervt
+      stimmung: Emil hat gar keine Lust
       passt:
         - murrte
         - maulte

@@ -28,5 +28,4 @@ blocks:
       - text: „Warte auf mich“! rief Ben.
         correct: false
         info: Das Ausrufezeichen gehört zur Rede, also vor das schließende Anführungszeichen. Dann kommt das Komma.
-    explanation: Die Anführungszeichen umschließen nur, was gesprochen wird. Vor einem nachgestellten Begleitsatz
-      steht ein Komma.
+    explanation: Die Anführungszeichen umschließen nur, was gesprochen wird. Vor einem nachgestellten Begleitsatz steht ein Komma.

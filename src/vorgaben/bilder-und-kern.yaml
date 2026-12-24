@@ -58,7 +58,8 @@ blocks:
           texte:
             aufgabe:
               "„{titel}“: Die Sätze zur Bildfolge sind durcheinander. Leg sie auf die Erzählkurve. Tippe erst einen Satz an,
-              dann das Feld."
+              dann das Feld. Im Spannungsaufbau zählt auch die Reihenfolge: Ordne dort mit „früher“ und „später“. Ein
+              gelegter Satz kommt durch Antippen zurück."
             zonen:
               - id: einleitung
                 name: Einleitung
@@ -92,7 +93,7 @@ blocks:
               hoehepunkt: Hier handelt die Figur, und es entscheidet sich, wie es ausgeht.
               schluss: Die Aufregung ist vorbei, und die Geschichte klingt aus.
             deineKurve: "So sieht deine Kurve aus:"
-            deineKurveText: "Jeder Punkt ist ein Satz von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+            deineKurveText: "So viele Sätze liegen je Teil: Einleitung {e}, Spannungsaufbau {s}, Höhepunkt {h}, Schluss {z}."
         examples:
           accepted:
             - seed: 1
@@ -130,9 +131,9 @@ blocks:
           - text: Auf dem Heimweg kam Lea jeden Tag an einer hohen Mauer mit einer verschlossenen Tür vorbei.
             correct: true
             info: Figur, Ort und die geschlossene Tür sind da. Neugier entsteht.
-          - text: Lea hatte noch nie einen Schlüssel gesehen und wohnte in einem Haus ohne jede Tür.
+          - text: Lea suchte seit dem Morgen ihre Hausschuhe, die wie immer unter dem Bett lagen.
             correct: false
-            info: Das ist absurd und führt von der Gartentür weg.
+            info: Das führt von der Gartentür weg.
           - text: Am Ende des Sommers kannte Lea jede Blume in ihrem eigenen Balkonkasten.
             correct: false
             info: Weder Schlüssel noch Gartentür spielen eine Rolle.
@@ -172,7 +173,7 @@ blocks:
           - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
             kind: form
         solution: |
-          *Eine Möglichkeit:* Nach der Schule saß Emil im Bus der Linie 7. Unter dem Sitz vor ihm stand ein schwarzer Kasten mit einer Geige. An der nächsten Haltestelle sah er eine Frau, die verzweifelt winkte, doch der Bus fuhr schon los. „Halten Sie an!“, rief Emil, drängte sich nach vorn und hob den Kasten hoch. Der Fahrer bremste. Zwei Wochen später saß Emil in der ersten Reihe und hörte sie spielen.
+          *Eine Möglichkeit:* Nach der Schule saß Emil im Bus der Linie 7. Unter dem Sitz vor ihm stand ein schwarzer Kasten mit einer Geige. An der nächsten Haltestelle sah er eine Frau, die verzweifelt winkte, doch der Bus fuhr schon los. „Halten Sie an!“, rief Emil, drängte sich nach vorn und hob den Kasten hoch. Der Fahrer bremste. Zwei Wochen später saß Emil in der ersten Reihe und hörte der Frau beim Geigen zu.
       - type: text
         text: |
           Deine **Erzähl-Checkliste**, Frage 3: Kommen alle Vorgaben vor, und tragen sie meine Geschichte?

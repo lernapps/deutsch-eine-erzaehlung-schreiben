@@ -98,6 +98,8 @@ export interface Texte {
   unbeantwortet: string;
   /** Gründe je Teil, für Geschichten aus dem Baukasten. */
   gruende?: Gruende | undefined;
+  /** planen frei: Anfang oder Ende liegt falsch, mit {wort}, {gewaehlt} und {frage}. */
+  falschAnker?: string | undefined;
   /** planen frei: Frage hinter jeder Rückmeldung. */
   passtHoehepunkt?: string | undefined;
   /** planen frei: Überschrift der Musterlösung. */
@@ -146,6 +148,8 @@ export interface Task {
   geschichte?: Geschichte;
   /** planen: keine feste Reihenfolge. */
   frei?: boolean;
+  /** planen frei mit festen Plänen: Stichworte, die nur an diese Stelle passen (Anfang und Ende). */
+  anker?: Record<string, ZoneId>;
   /** planen: die Zonen der Musterlösung je Stichwort. */
   muster?: Record<string, ZoneId>;
   /** pruefen: die fehlende Zone. */
@@ -228,6 +232,11 @@ export function generate(seed: number, props: Props): Task {
         ? {
             frei: true,
             muster: Object.fromEntries((plan.woerter ?? []).map((w, i) => [w, (muster?.[i] ?? "schluss") as ZoneId])),
+            anker: Object.fromEntries(
+              (plan.woerter ?? []).flatMap((w, i) =>
+                muster?.[i] === "einleitung" || muster?.[i] === "schluss" ? [[w, muster[i] as ZoneId]] : [],
+              ),
+            ),
           }
         : {}),
     };
@@ -288,12 +297,19 @@ const gleich = (a: readonly string[], b: readonly string[]) => a.length === b.le
 export function planFehler(
   task: Task,
   answer: PlanAnswer,
-): { art: "leer"; zone: ZoneId } | { art: "hoehepunkt" } | { art: "folge"; wort: string; vorher: string } | undefined {
+):
+  | { art: "leer"; zone: ZoneId }
+  | { art: "hoehepunkt" }
+  | { art: "anker"; wort: string }
+  | { art: "folge"; wort: string; vorher: string }
+  | undefined {
   const belegt = (zone: ZoneId) => task.karten.filter((w) => answer.zonen[w] === zone).length;
   if (task.karten.some((w) => !ZONEN.includes(answer.zonen[w] as ZoneId))) return { art: "leer", zone: "einleitung" };
   if (belegt("hoehepunkt") !== 1) return { art: "hoehepunkt" };
   if (task.karten.length >= 4)
     for (const zone of ["einleitung", "schluss"] as const) if (belegt(zone) === 0) return { art: "leer", zone };
+  const anker = task.karten.find((w) => task.anker?.[w] !== undefined && answer.zonen[w] !== task.anker[w]);
+  if (anker !== undefined) return { art: "anker", wort: anker };
   if (task.frei) return undefined;
   // die Reihenfolge der Geschichte: Zone und Platz im Spannungsaufbau dürfen nicht rückwärts laufen
   const soll = task.folgen[0] ?? [];
@@ -402,6 +418,14 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     const f = planFehler(task, plan);
     if (f === undefined) return undefined;
     if (f.art === "hoehepunkt") return nachfrage(props.texte.einHoehepunkt);
+    if (f.art === "anker") {
+      const zone = props.texte.zonen.find((z) => z.id === plan.zonen[f.wort]);
+      return fuellen(props.texte.falschAnker ?? "", {
+        wort: f.wort,
+        gewaehlt: zone?.name ?? "",
+        frage: zone?.frage ?? "",
+      });
+    }
     if (f.art === "folge")
       return fuellen(props.texte.falschPlanFolge ?? props.texte.falschFolge, {
         wort: f.wort,

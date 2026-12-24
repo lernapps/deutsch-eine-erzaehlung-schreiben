@@ -23,6 +23,7 @@ test("zwei oder drei Steigerungen in der Reihenfolge der Daten, Platzhalter gefÃ
     const stufen = ids.filter((i) => i.startsWith("s"));
     expect(stufen.length).toBeGreaterThanOrEqual(2);
     expect([...stufen].sort()).toEqual(stufen);
+    expect(stufen[0]).toBe("s1");
     expect(ids[0]).toBe("e");
     expect(ids.slice(-2)).toEqual(["h", "z"]);
     expect((g?.abschnitte ?? []).map((a) => a.text).join(" ")).not.toContain("{");

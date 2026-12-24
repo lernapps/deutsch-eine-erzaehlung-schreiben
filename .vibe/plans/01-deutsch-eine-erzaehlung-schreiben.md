@@ -192,7 +192,7 @@ Je Seite (Einstieg, Wechsel, Lohn, Geschichte): Einstieg ist eine Aufgabe vor de
 - [x] Kapitel vorgaben: Reizwörter (freie Pläne), gezeichnete Bildfolge, Erzählkern
 - [x] Kapitel nacherzaehlen: Der süße Brei, andere Sicht
 - [x] Kapitel fortsetzen: Wiederholung Figuren, Leerstellen, Weiterschreiben
-- [ ] Test über alle Aufgaben: Lösungsposition verteilt, gleich viele Optionen, Generator lehnt nichts Richtiges ab
+- [x] Test über alle Aufgaben: Lösungsposition verteilt, gleich viele Optionen, Generator lehnt nichts Richtiges ab
 - [ ] Prüfer (Kind, Fach), dann Fable-Prüfer; Funde beheben; Prüfer noch einmal über geänderte Seiten
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

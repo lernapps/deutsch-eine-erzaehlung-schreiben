@@ -30,7 +30,7 @@ blocks:
           - text: Der Schluss, mit dem alles ausklingt
             correct: false
             info: Die Pfannkuchen am Abend sind ein Schluss.
-        explanation: "Ohne Höhepunkt bleibt die spannendste Frage offen: Wie geht es gut oder schlecht aus?"
+        explanation: "Ohne Höhepunkt bleibt die spannendste Frage offen: Geht es gut oder schlecht aus, und wie?"
   - type: section
     id: regel
     title: Zwei Prüffragen
@@ -48,7 +48,7 @@ blocks:
             text: |
               **So nicht:** Unser Hamster war weg, aber später fand ich ihn im Schuh. Zuerst suchte ich unter dem Bett.
 
-              **Besser:** Unser Hamster war weg. Zuerst suchte ich unter dem Bett. Dann raschelte es im Schuh.
+              **Besser:** Am Montag fütterte ich unseren Hamster. Plötzlich war er weg. Ich suchte unter dem Bett. Da raschelte es im Schuh: Er war es! Abends saß er wieder im Käfig.
   - type: section
     id: uebung
     title: Übung
@@ -95,13 +95,13 @@ blocks:
               hoehepunkt: Hier handelt die Figur, und es entscheidet sich, wie es ausgeht.
               schluss: Die Aufregung ist vorbei, und die Geschichte klingt aus.
             deineKurve: "So sieht deine Kurve aus:"
-            deineKurveText: "Jeder Punkt ist ein Satz von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+            deineKurveText: "So viele Sätze liegen je Teil: Einleitung {e}, Spannungsaufbau {s}, Höhepunkt {h}, Schluss {z}."
             fehlt: "Es fehlt: {zone}"
             falschFehlt: "„{gewaehlt}“ ist nicht der fehlende Teil. Such den Satz, der auf diese Frage antwortet: {frage}"
         examples:
           accepted:
             - seed: 1
-              answer: hoehepunkt
+              answer: spannungsaufbau
           rejected:
             - seed: 1
               answer: einleitung
@@ -131,20 +131,20 @@ blocks:
             unbeantwortet: Wähle eine Fassung. Dann kannst du prüfen.
             gruende: *id002
             deineKurve: "So sieht deine Kurve aus:"
-            deineKurveText: "Jeder Punkt ist ein Satz von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+            deineKurveText: "So viele Sätze liegen je Teil: Einleitung {e}, Spannungsaufbau {s}, Höhepunkt {h}, Schluss {z}."
             fassungA: Fassung A
             fassungB: Fassung B
             waehle: "{fassung} verrät zu früh"
             falschVergleich:
-              "Lies in beiden Fassungen, wann dieser Satz kommt: „{satz}“ Nach welchem dieser Sätze passiert trotzdem
-              noch Aufregendes?"
+              "Lies in beiden Fassungen, wann dieser Satz kommt: „{satz}“ In welcher Fassung passiert nach ihm noch
+              Aufregendes?"
         examples:
           accepted:
             - seed: 1
-              answer: b
+              answer: a
           rejected:
             - seed: 1
-              answer: a
+              answer: b
       - type: vue-component
         id: zu-frueh-knapp
         component: Erzaehlkurve
@@ -171,7 +171,7 @@ blocks:
             unbeantwortet: Wähle eine Fassung. Dann kannst du prüfen.
             gruende: *id002
             deineKurve: "So sieht deine Kurve aus:"
-            deineKurveText: "Jeder Punkt ist ein Satz von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+            deineKurveText: "So viele Sätze liegen je Teil: Einleitung {e}, Spannungsaufbau {s}, Höhepunkt {h}, Schluss {z}."
             fassungA: Fassung A
             fassungB: Fassung B
             waehle: "{fassung} verrät zu früh"
@@ -189,7 +189,7 @@ blocks:
         props:
           schreibformen:
             data: schreibformen
-          anzahl: 4
+          anzahl: 5
           texte:
             aufgabe: Du willst eine Geschichte schreiben. An welcher Station tust du was?
             anlass: Anlass
@@ -221,17 +221,19 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                einleitung: 3
                 wer: 1
                 hp: 2
+                sammeln: 2
                 vorlesen: 4
+                einleitung: 3
           rejected:
             - seed: 1
               answer:
-                einleitung: 1
-                wer: 1
+                wer: 2
                 hp: 2
+                sammeln: 2
                 vorlesen: 4
+                einleitung: 3
   - type: section
     id: dein-text
     title: Jetzt du
@@ -261,8 +263,9 @@ blocks:
             unbeantwortet: Leg jedes Stichwort in eines der vier Felder. Dann kannst du prüfen.
             gruende: *id002
             deineKurve: "So sieht deine Kurve aus:"
-            deineKurveText: "Jeder Punkt ist ein Stichwort von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+            deineKurveText: "So viele Stichworte liegen je Teil: Einleitung {e}, Spannungsaufbau {s}, Höhepunkt {h}, Schluss {z}."
             passtHoehepunkt: "Frag dich: Passt dein Höhepunkt zum spannendsten Stichwort?"
+            falschAnker: "„{wort}“ passt nicht zu „{gewaehlt}“. Frag dich: {frage}"
             muster: "Eine mögliche Lösung (andere sind auch richtig):"
         examples:
           accepted:

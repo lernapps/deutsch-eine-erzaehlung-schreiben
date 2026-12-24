@@ -36,7 +36,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein **Wortfeld** sind Wörter mit ähnlicher Bedeutung. Frag dich zuerst: Wie fühlt sich die Figur, und wie soll die Stelle klingen? Wähle dann das Verb.
+          Ein **Wortfeld** sind Wörter mit ähnlicher Bedeutung. (*wispern, raunen:* ganz leise sprechen. *verkünden:* feierlich mitteilen. *prahlen:* angeben. *stolzieren:* stolz und steif gehen.) Frag dich zuerst: Wie fühlt sich die Figur, und wie soll die Stelle klingen? Wähle dann das Verb.
       - type: table
         caption: Wortfeld gehen
         header:
@@ -84,9 +84,9 @@ blocks:
           feld: gehen
           texte:
             aufgabe: Welches Verb aus dem Wortfeld gehen passt?
-            stimmung: "So soll es klingen: {stimmung}."
+            stimmung: "Die Lage: {stimmung}."
             unbeantwortet: Tippe ein Verb an. Dann kannst du prüfen.
-            nachfrage: "Gesucht ist ein Verb, das so klingt: {stimmung}."
+            nachfrage: "Denk an die Lage: {stimmung}."
         examples:
           accepted:
             - seed: 1
@@ -103,9 +103,9 @@ blocks:
           feld: sagen
           texte:
             aufgabe: Welches Verb aus dem Wortfeld sagen passt?
-            stimmung: "So soll es klingen: {stimmung}."
+            stimmung: "Die Lage: {stimmung}."
             unbeantwortet: Tippe ein Verb an. Dann kannst du prüfen.
-            nachfrage: "Gesucht ist ein Verb, das so klingt: {stimmung}."
+            nachfrage: "Denk an die Lage: {stimmung}."
         examples:
           accepted:
             - seed: 1
@@ -116,8 +116,8 @@ blocks:
       - type: single-choice
         id: verbessern
         text:
-          „Nachts ging ich durch den Flur, damit Opa nicht aufwacht, und ging wieder ins Bett, als eine Diele knarrte.“
-          Welche Fassung passt?
+          „Nachts ging ich durch den Flur, ohne Opa zu wecken, und ging wieder ins Bett, als eine Diele knarrte.“ Welche
+          Fassung passt?
         options:
           - text: Nachts stapfte ich durch den Flur und kroch wieder ins Bett, als eine Diele knarrte.
             correct: false
