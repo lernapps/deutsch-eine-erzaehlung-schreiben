@@ -60,7 +60,7 @@ höher die Linie, desto spannender. Von links nach rechts läuft die Geschichte.
 - **Einleitung** (flach): Wer, wann, wo?
 - **Spannungsaufbau** (steigt): Welches Problem taucht auf und wird größer?
 - **Höhepunkt** (oben): Wie entscheidet es sich?
-- **Schluss** (fällt): Wie endet es?
+- **Schluss** (fällt): Wie endet die Geschichte?
 
 Bild: Die Erzählkurve. Sie verläuft in der Einleitung flach, steigt im Spannungsaufbau, ist beim Höhepunkt oben und fällt im Schluss. Bildunterschrift: Die Erzählkurve. Schau, wo die Linie am höchsten ist.
 
