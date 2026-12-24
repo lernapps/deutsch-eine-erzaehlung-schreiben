@@ -191,7 +191,7 @@ Je Seite (Einstieg, Wechsel, Lohn, Geschichte): Einstieg ist eine Aufgabe vor de
 - [x] Kapitel spannend: Wiederholung wörtliche Rede, Verbwahl, Spannungsmittel, Höhepunkt dehnen
 - [x] Kapitel vorgaben: Reizwörter (freie Pläne), gezeichnete Bildfolge, Erzählkern
 - [x] Kapitel nacherzaehlen: Der süße Brei, andere Sicht
-- [ ] Kapitel fortsetzen: Wiederholung Figuren, Leerstellen, Weiterschreiben
+- [x] Kapitel fortsetzen: Wiederholung Figuren, Leerstellen, Weiterschreiben
 - [ ] Test über alle Aufgaben: Lösungsposition verteilt, gleich viele Optionen, Generator lehnt nichts Richtiges ab
 - [ ] Prüfer (Kind, Fach), dann Fable-Prüfer; Funde beheben; Prüfer noch einmal über geänderte Seiten
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
