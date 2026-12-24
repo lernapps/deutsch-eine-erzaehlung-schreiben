@@ -51,6 +51,16 @@ Andeutung, Verzögerung, Gedanken und Gefühle, Geräusche und kurze Sätze eins
 
 Mit **Spannungsmitteln** hältst du die Frage „Wie geht es weiter?“ offen.
 
+- **Andeutung:** halb verraten, was kommt. Meist früh.
+- **Verzögerung:** die Auflösung hinausschieben. Kurz vor dem Höhepunkt.
+- **Gedanken und Gefühle:** zeigen, was in dir vorgeht.
+- **Geräusche:** die Leser mithören lassen.
+- **Kurze Sätze:** vor allem am Höhepunkt.
+
+**Häufiger Fehler:** gleich auflösen („Es knackte. Es war nur die Katze.“).
+
+Bild: Die Erzählkurve: flach in der Einleitung, steigend im Spannungsaufbau, oben beim Höhepunkt, fallend im Schluss. Bildunterschrift: Wo welches Mittel wirkt: Andeutung früh, Verzögerung kurz vor dem höchsten Punkt, kurze Sätze ganz oben.
+
 **Beispiel: So klingt es, und so nicht**
 
 **Andeutung:** Dabei sollte das erst der Anfang sein.
@@ -76,6 +86,14 @@ Mit **Spannungsmitteln** hältst du die Frage „Wie geht es weiter?“ offen.
 
 - Aufgabe `verzoegern` (unten)
 
+Eine ganze Geschichte:
+
+(1) Am Abend sollte ich nur schnell den Müll hinausbringen. (2) Später wünschte ich, ich hätte bis morgen gewartet. (3) In der Tonne rumpelte es. (4) Ich fasste den Deckel, ließ wieder los, sah mich um und fasste noch einmal zu. (5) Deckel auf. Zwei Augen. Ein Fauchen. (6) Es war der dicke Waschbär aus Nachbars Garten.
+
+- Aufgabe `satz-vier` (unten)
+
+- Aufgabe `wo-kurz` (unten)
+
 ### Jetzt du
 
 - Aufgabe `mittel-schreiben` (unten)
@@ -97,9 +115,9 @@ Mit **Spannungsmitteln** hältst du die Frage „Wie geht es weiter?“ offen.
 
 - Aufgabe: Welches Spannungsmittel steckt in der Stelle?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen. – Andeutung; Ich hob den Deckel erst nur einen winzigen Spalt weit an und hielt dann lange inne, bevor ich weitermachte. – Verzögerung; Mein Bauch zog sich zusammen, und ich fragte mich, ob ich nicht lieber weglaufen sollte. – Gedanken und Gefühle; Hinter mir hörte ich erst ein leises Plock und dann das Rascheln von Papier. – Geräusche; Licht aus. Tür zu. Niemand da. – kurze Sätze
-- Erklärung: Die Andeutung verrät nur halb, die Verzögerung schiebt auf, Gedanken und Gefühle zeigen das Innere, Geräusche lassen mithören, kurze Sätze heben jeden Augenblick einzeln hervor.
-- Tipp der App: Frag bei jeder Stelle: Wird etwas nur halb verraten, hinausgezögert, gefühlt, gehört oder ganz knapp gesagt?
+- Lösung: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen. – Andeutung; Ich hob den Deckel erst nur einen winzigen Spalt weit an, rückte meine Brille zurecht und sah noch einmal zur Tür. – Verzögerung; Warum nur hatte ich den Zettel nicht gelesen, und was würde Mama jetzt von mir denken? – Gedanken und Gefühle; Unter meinem Bett schabte etwas, und gleich darauf quietschte leise eine Sprungfeder. – Geräusche; Licht aus. Tür zu. Niemand da. – kurze Sätze
+- Erklärung: Jedes Mittel hält die Spannung auf seine Weise.
+- Tipp der App: Frag: Wird etwas angedeutet, verzögert, gedacht, gehört oder knapp gesagt?
 - Link: [../?via=tutor#mittel-zuordnen](../?via=tutor#mittel-zuordnen)
 
 ### Aufgabe wirkung
@@ -127,6 +145,32 @@ Mit **Spannungsmitteln** hältst du die Frage „Wie geht es weiter?“ offen.
 - Lösung: Ich drehte den Umschlag um. Meine Finger zitterten. Erst beim dritten Versuch riss das Papier.
 - Erklärung: Verzögern heißt: kurz vor der Auflösung kleine Schritte erzählen, ohne sie zu verraten.
 - Link: [../?via=tutor#verzoegern](../?via=tutor#verzoegern)
+
+### Aufgabe satz-vier
+
+- Aufgabe: Welches Spannungsmittel steckt in Satz 4?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Andeutung – Die Andeutung steht in Satz 2: Er verrät halb, was noch kommt.
+  - ✓ Verzögerung – Greifen, loslassen, umsehen: Das Öffnen wird hinausgeschoben.
+  - ✗ Geräusche – In Satz 4 hörst du nichts. Das Rumpeln steht in Satz 3.
+  - ✗ kurze Sätze – Satz 4 ist ein langer Satz. Die kurzen stehen in Satz 5.
+- Lösung: Verzögerung
+- Erklärung: Die Verzögerung steht kurz vor der Auflösung.
+- Link: [../?via=tutor#satz-vier](../?via=tutor#satz-vier)
+
+### Aufgabe wo-kurz
+
+- Aufgabe: In Satz 5 werden die Sätze plötzlich ganz kurz. An welcher Stelle der Kurve sind wir?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ in der Einleitung – Die Einleitung ist Satz 1: ruhig und ohne Problem.
+  - ✗ am Anfang des Spannungsaufbaus – Er beginnt beim Rumpeln in Satz 3.
+  - ✓ am Höhepunkt – Der Deckel geht auf, jetzt entscheidet sich, was in der Tonne ist.
+  - ✗ im Schluss – Der Schluss ist Satz 6: Die Spannung löst sich.
+- Lösung: am Höhepunkt
+- Erklärung: Kurze Sätze setzt du dort ein, wo es am spannendsten ist.
+- Link: [../?via=tutor#wo-kurz](../?via=tutor#wo-kurz)
 
 ### Aufgabe mittel-schreiben
 

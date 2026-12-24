@@ -14,7 +14,7 @@ Linie: flach, steigend, oben, fallend.
 
 ## Die Kurve prüfen
 
-Eine Erzählung prüfen: Sind Einleitung, Spannungsaufbau, Höhepunkt und Schluss da? Erfährt man erst am Höhepunkt, wie es ausgeht? Dazu der Schreibfahrplan mit seinen vier Stationen und ein Plan in Stichworten.
+Eine Erzählung prüfen: Sind Einleitung, Spannungsaufbau, Höhepunkt und Schluss da? Erfährt man erst am Höhepunkt, wie es ausgeht? Dazu ein Plan in Stichworten.
 
 ## Gehört nicht dazu
 

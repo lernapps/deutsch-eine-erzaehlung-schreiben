@@ -59,6 +59,8 @@ Beim **Fortsetzen** schreibst du weiter. Deine Fortsetzung passt, wenn
 - sie nichts vergisst oder **widerspricht**, was schon geschah,
 - sie zu einem Höhepunkt und einem Schluss führt.
 
+**Probe:** Würde Pia das tun? **So nicht:** „Pia sprang blind ins Dunkle.“ **Passt:** „Pia legte sich flach an den Rand und leuchtete.“
+
 Beim **Umschreiben** erzählst du dieselben Ereignisse neu, etwa aus der Sicht einer anderen Figur. Frag wieder: Kann sie das wissen?
 
 ### Übung
@@ -77,7 +79,15 @@ Beim **Umschreiben** erzählst du dieselben Ereignisse neu, etwa aus der Sicht e
 
 - Aufgabe `fortsetzung-schreiben` (unten)
 
-Deine **Erzähl-Checkliste**, Frage 5: Passt meine Fortsetzung zu den Figuren und zu dem, was vorher geschah?
+Deine ganze **Erzähl-Checkliste**:
+
+1. Hat meine Geschichte Einleitung, Hauptteil mit Höhepunkt und Schluss?
+2. Steigt die Spannung bis zum Höhepunkt, mit wörtlicher Rede und treffenden Verben?
+3. Kommen alle Vorgaben vor, und tragen sie meine Geschichte?
+4. Halte ich die Vorlage ein, und weiß meine Erzählfigur nur, was sie wissen kann?
+5. Passt meine Fortsetzung zu den Figuren und zum Geschehen?
+
+- Aufgabe `eigene-geschichte` (unten)
 
 ### Aufgabe wo-kurve
 
@@ -105,9 +115,9 @@ Deine **Erzähl-Checkliste**, Frage 5: Passt meine Fortsetzung zu den Figuren un
 - Aufgabe: Welche Fortsetzung passt zu Pia und zum bisherigen Geschehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Pia sprang ohne zu überlegen ins Loch und lachte laut, weil sie Dunkelheit liebte. – Das passt nicht zu Pia, die erst an Licht und Hilfe denkt.
+  - ✗ Pia stieg mit der Lampe sofort allein hinunter, um ihren Bruder zu holen. – Mutig und lieb, aber Pia will erst Oma Bescheid sagen.
   - ✓ Pia leuchtete hinunter, rief nach Tom und wartete, bis Oma neben ihr stand. – Sie bleibt vorsichtig, und das Klappern wird zum nächsten Schritt.
-  - ✗ Pia ging ins Haus, legte sich hin und dachte nicht mehr an die Klappe. – Ihr Bruder ist verschwunden. Das lässt sie nicht kalt, und die Spannung wird nie gelöst.
+  - ✗ Pia rief Oma, die beiden schlossen die Klappe und aßen drinnen Kuchen. – Dann ist Tom vergessen, und die Spannung wird nie gelöst.
   - ✗ Tom saß am Küchentisch und sagte, eine Klappe habe es nie gegeben. – Er widerspricht dem, was beide gesehen haben.
 - Lösung: Pia leuchtete hinunter, rief nach Tom und wartete, bis Oma neben ihr stand.
 - Erklärung: Eine gute Fortsetzung wächst aus Figuren und Ereignissen.
@@ -115,10 +125,11 @@ Deine **Erzähl-Checkliste**, Frage 5: Passt meine Fortsetzung zu den Figuren un
 
 ### Aufgabe fortsetzung-ordnen
 
-- Aufgabe: Eine Fortsetzung ist durcheinandergeraten. Bring sie in die richtige Reihenfolge.
+- Aufgabe: Tom erzählt, was unten geschah. Bring seine Sätze in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Pia kniete sich an den Rand und leuchtete in das Loch., 2. Im Lichtkegel entdeckte sie eine Leiter und rief nach ihrem Bruder., 3. „Hier unten!“, kam es zurück, und Pia wartete, bis Oma neben ihr stand., 4. Gemeinsam halfen sie Tom die Sprossen hinauf und kochten danach Kakao.
-- Erklärung: Erst leuchten, dann rufen, dann Hilfe abwarten, dann die Rettung: So wächst die Spannung und löst sich.
+- Lösung: 1. Ich kletterte die Sprossen hinunter, nur ganz kurz, dachte ich., 2. Unten rutschte ich aus, und meine Füße fanden die Leiter nicht mehr., 3. Ich tastete im Dunkeln umher und stieß gegen Blech, dass es klapperte., 4. Da fiel von oben Licht auf mich, und ich hörte Pia meinen Namen rufen.
+- Erklärung: Hinunter, ausrutschen, im Dunkeln suchen, gefunden werden: So wächst die Spannung und löst sich.
+- Tipp der App: Frag bei jedem Satz: Wo ist Tom gerade, und was muss vorher geschehen sein?
 - Link: [../?via=tutor#fortsetzung-ordnen](../?via=tutor#fortsetzung-ordnen)
 
 ### Aufgabe widerspruch
@@ -149,13 +160,27 @@ Deine **Erzähl-Checkliste**, Frage 5: Passt meine Fortsetzung zu den Figuren un
 
 ### Aufgabe fortsetzung-schreiben
 
-- Aufgabe: Wähle: Setze „Die Klappe“ bis zum Schluss fort, **oder** erzähle sie aus Toms Sicht in der Ich-Form neu. Schreib mindestens sechs Sätze.
+- Aufgabe: Wähle: Setze „Die Klappe“ bis zum Schluss fort, **oder** erzähle sie aus Toms Sicht in der Ich-Form neu. Was unten geschah, darfst du erfinden, solange es dem Text nicht widerspricht. Schreib mindestens sechs Sätze.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Die Figuren bleiben so, wie sie im Text sind. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
   - P2 (Inhalt) Nichts widerspricht dem, was vorher geschah. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
   - P3 (Inhalt) Die Fortsetzung führt zu Höhepunkt und Schluss, oder du erzählst nur, was Tom wissen kann. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
   - P4 (Form) Du erzählst in der Vergangenheit und in ganzen Sätzen.
-- Musterantwort: *Eine Möglichkeit (Fortsetzung):* Pia hielt die Lampe über das Loch. „Tom?“, rief sie. Wieder klapperte es. Sie wartete, bis Oma neben ihr kniete, und dann stiegen beide vorsichtig hinab. Unten hockte Tom zwischen alten Milchkannen, die er beim Stolpern umgeworfen hatte. „Ich wollte nur kurz gucken“, murmelte er. Oma lachte, und Pia zählte erleichtert die Stufen nach oben.
+- Musterantwort: *Eine Möglichkeit (Fortsetzung):* Pia hielt die Lampe über das Loch. „Tom?“, rief sie. Wieder klapperte es. Sie wartete, bis Oma neben ihr kniete, und dann stiegen beide vorsichtig hinab. Unten hockte Tom zwischen alten Milchkannen, die er beim Stolpern umgeworfen hatte. „Ich wollte nur kurz gucken“, murmelte er. Oma lachte, und Pia zählte erleichtert die Stufen nach oben. *Eine Möglichkeit (Toms Sicht):* Pia wollte erst die Lampe holen, aber so lange konnte ich nicht warten. Ich zog die Klappe auf und stieg hinunter. Auf der dritten Sprosse rutschte ich ab. Ich saß im Stockdunkeln, und bei jeder Bewegung schepperte es. Endlich fiel Licht auf mein Gesicht. „Du hättest warten sollen“, sagte Pia.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#fortsetzung-schreiben](../?via=tutor#fortsetzung-schreiben)
+
+### Aufgabe eigene-geschichte
+
+- Aufgabe: Zum Abschluss: Hol deinen Plan von der Seite „Die Kurve prüfen“ (oder plane neu) und schreib daraus deine ganze Geschichte. Überarbeite sie danach mit den Fragen 1 bis 3.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Geschichte hat Einleitung, Hauptteil mit Höhepunkt und Schluss. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
+  - P2 (Inhalt) Die Spannung steigt bis zum Höhepunkt. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
+  - P3 (Inhalt) Treffende Verben und wörtliche Rede kommen vor. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
+  - P4 (Inhalt) Alles aus deinem Plan trägt die Geschichte. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
+  - P5 (Form) Du erzählst in der Vergangenheit und in ganzen Sätzen.
+- Musterantwort: *Ein Anfang, wie er klingen kann:* Beim Sportfest stand ich als Letzte in der Staffel. Mein Schnürsenkel hing lose, aber ich sah nur auf den Stab, der gleich kommen musste.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigene-geschichte](../?via=tutor#eigene-geschichte)

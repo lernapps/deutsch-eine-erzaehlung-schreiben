@@ -66,7 +66,11 @@ Beim **Nacherzählen** gibst du eine Geschichte weiter, die es schon gibt.
 - Erzähle in der **Reihenfolge** der Vorlage.
 - Lass nichts Wichtiges weg und erfinde nichts, was die Handlung ändert.
 - Erzähle mit **eigenen Worten**, nicht abgeschrieben.
-- Schreib in der Vergangenheit.
+- Schreib in der Vergangenheit. Das Märchen springt manchmal in die Gegenwart („da kocht es“). Du bleibst bei „da kochte es“.
+
+**Probe:** Steht das so in der Geschichte?
+
+**So nicht:** „Die Mutter kocht Brei, weil sie ein Fest feiert.“ Vom Fest steht nichts da, und „kocht“ ist Gegenwart.
 
 ### Übung
 
@@ -75,6 +79,10 @@ Beim **Nacherzählen** gibst du eine Geschichte weiter, die es schon gibt.
 - Aufgabe `stimmt` (unten)
 
 - Aufgabe `nacherzaehlung` (unten)
+
+- Aufgabe `vergangenheit` (unten)
+
+- Aufgabe `weglassen` (unten)
 
 - Aufgabe `eigene-worte` (unten)
 
@@ -92,7 +100,7 @@ Beim **Nacherzählen** gibst du eine Geschichte weiter, die es schon gibt.
   - ✗ Die alte Frau hat der Familie den Topf wieder weggenommen. – Die Frau kommt nach der Begegnung im Wald nicht mehr vor.
   - ✗ Das Mädchen hat ihn mit Absicht weiterkochen lassen. – Das Mädchen ist fort, als die Mutter kocht.
 - Lösung: Die Mutter kennt das Wort zum Aufhören nicht.
-- Erklärung: Aus dem vergessenen Wort entsteht die Not.
+- Erklärung: Weil die Mutter das Wort nicht weiß, entsteht die Not.
 - Link: [../?via=tutor#warum-wort](../?via=tutor#warum-wort)
 
 ### Aufgabe brei-legen
@@ -135,8 +143,7 @@ Beim **Nacherzählen** gibst du eine Geschichte weiter, die es schon gibt.
   - Nr. 28: „Der süße Brei“: Leg die Sätze der Nacherzählung auf die Erzählkurve. Tippe erst einen Satz an, dann das Feld. Im Spannungsaufbau zählt auch die Reihenfolge: Ordne dort mit „früher“ und „später“. Ein gelegter Satz kommt durch Antippen zurück. - Als das Mädchen einmal fort war, ließ die Mutter den Topf kochen, aber sie wusste nicht, wie man ihn anhält. - Wer in die Stadt zurückwollte, musste sich durch den Brei essen. - Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen, das auf ein Wort hin süßen Brei kochte. - Der Brei quoll über den Rand und füllte die Küche und das ganze Haus. - Bald stand er auch im Nachbarhaus und auf der Straße, und niemand wusste Rat. - Da kam das Mädchen heim und rief: „Töpfchen, steh!“, und endlich hörte der Topf auf. → Lösung: - Einleitung: Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen, das auf ein Wort hin süßen Brei kochte. - Spannungsaufbau: Als das Mädchen einmal fort war, ließ die Mutter den Topf kochen, aber sie wusste nicht, wie man ihn anhält. - Spannungsaufbau: Der Brei quoll über den Rand und füllte die Küche und das ganze Haus. - Spannungsaufbau: Bald stand er auch im Nachbarhaus und auf der Straße, und niemand wusste Rat. - Höhepunkt: Da kam das Mädchen heim und rief: „Töpfchen, steh!“, und endlich hörte der Topf auf. - Schluss: Wer in die Stadt zurückwollte, musste sich durch den Brei essen.
   - Nr. 29: „Der süße Brei“: Leg die Sätze der Nacherzählung auf die Erzählkurve. Tippe erst einen Satz an, dann das Feld. Im Spannungsaufbau zählt auch die Reihenfolge: Ordne dort mit „früher“ und „später“. Ein gelegter Satz kommt durch Antippen zurück. - Der Brei quoll über den Rand und füllte die Küche und das ganze Haus. - Bald stand er auch im Nachbarhaus und auf der Straße, und niemand wusste Rat. - Da kam das Mädchen heim und rief: „Töpfchen, steh!“, und endlich hörte der Topf auf. - Wer in die Stadt zurückwollte, musste sich durch den Brei essen. - Als das Mädchen einmal fort war, ließ die Mutter den Topf kochen, aber sie wusste nicht, wie man ihn anhält. - Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen, das auf ein Wort hin süßen Brei kochte. → Lösung: - Einleitung: Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen, das auf ein Wort hin süßen Brei kochte. - Spannungsaufbau: Als das Mädchen einmal fort war, ließ die Mutter den Topf kochen, aber sie wusste nicht, wie man ihn anhält. - Spannungsaufbau: Der Brei quoll über den Rand und füllte die Küche und das ganze Haus. - Spannungsaufbau: Bald stand er auch im Nachbarhaus und auf der Straße, und niemand wusste Rat. - Höhepunkt: Da kam das Mädchen heim und rief: „Töpfchen, steh!“, und endlich hörte der Topf auf. - Schluss: Wer in die Stadt zurückwollte, musste sich durch den Brei essen.
   - Nr. 30: „Der süße Brei“: Leg die Sätze der Nacherzählung auf die Erzählkurve. Tippe erst einen Satz an, dann das Feld. Im Spannungsaufbau zählt auch die Reihenfolge: Ordne dort mit „früher“ und „später“. Ein gelegter Satz kommt durch Antippen zurück. - Als das Mädchen einmal fort war, ließ die Mutter den Topf kochen, aber sie wusste nicht, wie man ihn anhält. - Da kam das Mädchen heim und rief: „Töpfchen, steh!“, und endlich hörte der Topf auf. - Bald stand er auch im Nachbarhaus und auf der Straße, und niemand wusste Rat. - Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen, das auf ein Wort hin süßen Brei kochte. - Der Brei quoll über den Rand und füllte die Küche und das ganze Haus. - Wer in die Stadt zurückwollte, musste sich durch den Brei essen. → Lösung: - Einleitung: Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen, das auf ein Wort hin süßen Brei kochte. - Spannungsaufbau: Als das Mädchen einmal fort war, ließ die Mutter den Topf kochen, aber sie wusste nicht, wie man ihn anhält. - Spannungsaufbau: Der Brei quoll über den Rand und füllte die Küche und das ganze Haus. - Spannungsaufbau: Bald stand er auch im Nachbarhaus und auf der Straße, und niemand wusste Rat. - Höhepunkt: Da kam das Mädchen heim und rief: „Töpfchen, steh!“, und endlich hörte der Topf auf. - Schluss: Wer in die Stadt zurückwollte, musste sich durch den Brei essen.
-  - Nr. 31: „Der süße Brei“: Leg die Sätze der Nacherzählung auf die Erzählkurve. Tippe erst einen Satz an, dann das Feld. Im Spannungsaufbau zählt auch die Reihenfolge: Ordne dort mit „früher“ und „später“. Ein gelegter Satz kommt durch Antippen zurück. - Der Brei quoll über den Rand und füllte die Küche und das ganze Haus. - Da kam das Mädchen heim und rief: „Töpfchen, steh!“, und endlich hörte der Topf auf. - Als das Mädchen einmal fort war, ließ die Mutter den Topf kochen, aber sie wusste nicht, wie man ihn anhält. - Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen, das auf ein Wort hin süßen Brei kochte. - Bald stand er auch im Nachbarhaus und auf der Straße, und niemand wusste Rat. - Wer in die Stadt zurückwollte, musste sich durch den Brei essen. → Lösung: - Einleitung: Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen, das auf ein Wort hin süßen Brei kochte. - Spannungsaufbau: Als das Mädchen einmal fort war, ließ die Mutter den Topf kochen, aber sie wusste nicht, wie man ihn anhält. - Spannungsaufbau: Der Brei quoll über den Rand und füllte die Küche und das ganze Haus. - Spannungsaufbau: Bald stand er auch im Nachbarhaus und auf der Straße, und niemand wusste Rat. - Höhepunkt: Da kam das Mädchen heim und rief: „Töpfchen, steh!“, und endlich hörte der Topf auf. - Schluss: Wer in die Stadt zurückwollte, musste sich durch den Brei essen.
-- Hier stehen die Nummern 1 bis 31 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 30 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe stimmt
 
@@ -144,9 +151,9 @@ Beim **Nacherzählen** gibst du eine Geschichte weiter, die es schon gibt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Eine alte Frau schenkt dem Mädchen das Töpfchen. – So begegnet das Mädchen ihr im Wald.
-  - ✗ Die Mutter bekommt den Topf von einem reichen Kaufmann. – Ein Kaufmann kommt nicht vor.
+  - ✗ Die alte Frau kommt zurück und hält den Topf an. – Das Mädchen hält ihn an. Die Frau kommt nur im Wald vor.
   - ✓ Der Brei füllt Küche, Haus und Straße. – Er kocht immerzu weiter.
-  - ✗ Der Brei fließt in einen Fluss und versinkt darin. – Von einem Fluss steht nichts da.
+  - ✗ Das Mädchen kommt heim, als erst die Küche voll ist. – Da ist nur noch ein einziges Haus übrig.
 - Lösung: Eine alte Frau schenkt dem Mädchen das Töpfchen.; Der Brei füllt Küche, Haus und Straße.
 - Erklärung: Beim Nacherzählen prüfst du jeden Satz an der Vorlage.
 - Link: [../?via=tutor#stimmt](../?via=tutor#stimmt)
@@ -164,12 +171,38 @@ Beim **Nacherzählen** gibst du eine Geschichte weiter, die es schon gibt.
 - Erklärung: Eine Nacherzählung behält, was für die Handlung wichtig ist, in der richtigen Reihenfolge.
 - Link: [../?via=tutor#nacherzaehlung](../?via=tutor#nacherzaehlung)
 
+### Aufgabe vergangenheit
+
+- Aufgabe: In der Vorlage steht: „Also kocht es fort, und der Brei steigt über den Rand hinaus.“ Welcher Satz gehört in deine Nacherzählung?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Topf hört nicht auf, und schon läuft der Brei über den Rand. – Eigene Worte, aber in der Gegenwart.
+  - ✗ Also kocht es fort, und der Brei steigt über den Rand hinaus. – Abgeschrieben und in der Gegenwart.
+  - ✓ Der Topf hörte nicht auf, und bald lief der Brei über den Rand. – Eigene Worte in der Vergangenheit, und alles steht so da.
+  - ✗ Der Topf zersprang, und der ganze Brei spritzte an die Wände. – Vergangenheit, aber der Topf zerspringt in der Vorlage nicht.
+- Lösung: Der Topf hörte nicht auf, und bald lief der Brei über den Rand.
+- Erklärung: Eigene Worte, Vergangenheit, und nichts dazuerfunden.
+- Link: [../?via=tutor#vergangenheit](../?via=tutor#vergangenheit)
+
+### Aufgabe weglassen
+
+- Aufgabe: Du erzählst ganz kurz nach. Was darf fehlen? Es können mehrere Antworten stimmen.
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ dass der Brei aus Hirse ist – Für die Handlung ist es egal, woraus der Brei ist.
+  - ✗ dass die Mutter das Wort zum Aufhören nicht weiß – Ohne das versteht niemand, warum der Brei überläuft.
+  - ✓ dass das Mädchen fromm ist – Die Handlung bleibt auch ohne dieses Wort verständlich.
+  - ✗ dass das Mädchen den Topf am Ende anhält – Das ist die Auflösung. Sie muss vorkommen.
+- Lösung: dass der Brei aus Hirse ist; dass das Mädchen fromm ist
+- Erklärung: Wichtig ist, was man braucht, um die Handlung zu verstehen.
+- Link: [../?via=tutor#weglassen](../?via=tutor#weglassen)
+
 ### Aufgabe eigene-worte
 
 - Aufgabe: In der Vorlage steht: „nun waren sie ihrer Armut und ihres Hungers ledig“. Welcher Satz sagt das mit eigenen Worten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nun waren sie ihrer Armut und ihres Hungers ledig. – Das ist abgeschrieben.
+  - ✗ Nun waren sie ihre Armut und ihren Hunger los und ledig. – Fast abgeschrieben: nur die Endungen sind anders.
   - ✗ Nun waren sie noch ärmer und hungriger als vorher. – Das sagt das Gegenteil.
   - ✓ Von da an mussten Mutter und Tochter nie mehr hungern. – Derselbe Sinn in eigenen Wörtern.
   - ✗ Von da an verkauften sie Brei und wurden steinreich. – Das steht nicht in der Vorlage.

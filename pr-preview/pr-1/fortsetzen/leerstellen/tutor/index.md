@@ -59,6 +59,8 @@ Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, ab
 - Sie passt zu dem, wie die Figur **handelt**.
 - Du weißt, was im Text steht und was du nur **vermutest**.
 
+**Passt:** Ben hat sich den Fuß verstaucht. **So nicht:** Ben saß um drei am Brunnen. Dann hätte Aylin ihn gesehen.
+
 - **Leerstelle**: Etwas, das eine Geschichte nicht erzählt und das du selbst ergänzen kannst.
 
 ### Übung
@@ -66,6 +68,8 @@ Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, ab
 - Aufgabe `sicher` (unten)
 
 - Aufgabe `gedanken` (unten)
+
+- Aufgabe `warum-nicht` (unten)
 
 - Aufgabe `gedanken-augenblick` (unten)
 
@@ -104,13 +108,26 @@ Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, ab
 - Aufgabe: Ben geht zu seinem Platz. Welcher Gedanke passt am besten zu seinem Verhalten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Wie toll, dass Aylin gestern gar nicht gemerkt hat, dass ich fehlte.“ – Sie hat bis fünf gewartet, und er bringt ihr etwas. Er weiß, dass es aufgefallen ist.
+  - ✗ „Gleich erzähle ich ihr alles ganz laut vor der ganzen Klasse.“ – Er legt die Schachtel wortlos hin und sieht weg. Er will gerade nicht reden.
   - ✓ „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“ – Er sagt nichts, geht schnell und sieht weg: Er ist unsicher.
   - ✗ „Mir ist völlig egal, ob Aylin mir das jemals verzeiht.“ – Dann würde er ihr kaum etwas mitbringen.
-  - ✗ „Ich habe noch nie etwas von Aylin gehört. Wer ist das überhaupt?“ – Die beiden waren verabredet. Er kennt sie.
+  - ✗ „Die Schachtel ist für jemand anderen, ich lege sie nur kurz bei ihr ab.“ – Sie waren verabredet, und er sieht den ganzen Vormittag nicht hin. Das passt nicht zu einem Versehen.
 - Lösung: „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“
 - Erklärung: Was eine Figur denkt, muss zu dem passen, was sie tut.
 - Link: [../?via=tutor#gedanken](../?via=tutor#gedanken)
+
+### Aufgabe warum-nicht
+
+- Aufgabe: Warum kam Ben nicht? Welche Ergänzung passt zur ganzen Geschichte?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ben wartete um drei am Brunnen, aber Aylin ließ sich nicht blicken. – Aylin war da. Das widerspricht dem Text.
+  - ✗ Ben hatte keine Lust mehr auf Aylin und wollte es ihr deutlich zeigen. – Dann brächte er ihr am Morgen nichts mit.
+  - ✗ Ben hatte sich um drei mit Aylin verabredet und sollte zum Brunnen kommen. – Das steht schon da. Die Lücke bleibt offen.
+  - ✓ Ben musste auf seine kleine Schwester aufpassen und konnte nicht Bescheid sagen. – Das erklärt sein Fehlen und passt zur Schachtel.
+- Lösung: Ben musste auf seine kleine Schwester aufpassen und konnte nicht Bescheid sagen.
+- Erklärung: Prüf jede Ergänzung an jedem Satz und am Verhalten der Figur.
+- Link: [../?via=tutor#warum-nicht](../?via=tutor#warum-nicht)
 
 ### Aufgabe gedanken-augenblick
 

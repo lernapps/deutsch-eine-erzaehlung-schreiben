@@ -47,6 +47,10 @@ Eine Geschichte aus der Sicht einer Figur erzählen, die nur weiß, was sie wiss
 
 „Der süße Brei“ ist nun aus der Sicht der **Mutter** erzählt. Sie sagt „ich“.
 
+> Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht.
+>
+> – Brüder Grimm, Der süße Brei, 1857
+
 - Aufgabe `wer-ich` (unten)
 
 ### Kann die Figur das wissen?
@@ -56,6 +60,8 @@ Wenn du aus der **Sicht einer Figur** erzählst, sagst du „ich“. Stell dir b
 - Sie weiß, was sie sieht, hört und selbst denkt.
 - Sie weiß nicht, was anderswo passiert oder was andere denken.
 - Die Handlung der Vorlage bleibt gleich.
+
+**So nicht** (Mutter): „Ich kochte Brei, während meine Tochter gerade am Waldrand umkehrte.“ Das kann sie nicht sehen.
 
 **Merke: Vermuten ist erlaubt**
 
@@ -95,9 +101,9 @@ Deine **Erzähl-Checkliste**, Frage 4: Halte ich die Reihenfolge der Vorlage ein
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Ich bin satt, aber der Topf kocht weiter.“ – Das spürt und sieht sie selbst.
   - ✗ „Meine Tochter denkt gerade an mich.“ – Was die Tochter denkt, kann sie nicht wissen.
-  - ✓ „Der Brei läuft mir über die Schuhe.“ – Das sieht und spürt sie.
+  - ✓ „Vielleicht ist meine Tochter noch im Wald.“ – Sie weiß es nicht, aber vermuten darf sie.
   - ✗ „In zehn Minuten kommt mein Kind zur Tür herein.“ – Was noch kommt, weiß sie nicht.
-- Lösung: „Ich bin satt, aber der Topf kocht weiter.“; „Der Brei läuft mir über die Schuhe.“
+- Lösung: „Ich bin satt, aber der Topf kocht weiter.“; „Vielleicht ist meine Tochter noch im Wald.“
 - Erklärung: Frag bei jedem Satz: Sieht, hört, spürt oder denkt sie das selbst?
 - Link: [../?via=tutor#wissen](../?via=tutor#wissen)
 
@@ -105,7 +111,7 @@ Deine **Erzähl-Checkliste**, Frage 4: Halte ich die Reihenfolge der Vorlage ein
 
 - Aufgabe: Wer erzählt diesen Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ich ging mit knurrendem Magen in den Wald. – das Mädchen; Ich sah dem Kind den Kummer an und holte mein Töpfchen. – die alte Frau; Ich aß mich satt, und dann fiel mir kein Wort ein. – die Mutter; Auf einmal quoll Brei unter meiner Haustür durch. – eine Nachbarin
+- Lösung: Ich sah unsere Haustür kaum noch, so hoch stand der Brei. – das Mädchen; Ich sah dem Kind den Kummer an und holte mein Töpfchen. – die alte Frau; Ich hörte die Tür und sah mein Kind im Brei stehen. – die Mutter; Auf einmal quoll Brei unter meiner Haustür durch. – eine Nachbarin
 - Erklärung: Jede Figur erzählt nur das, was sie selbst erlebt.
 - Link: [../?via=tutor#wer-spricht](../?via=tutor#wer-spricht)
 

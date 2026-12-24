@@ -51,7 +51,7 @@ Ein Elfmeter dauert nur wenige Sekunden. Trotzdem kann man lange davon erzählen
 
 ### Raffen und dehnen
 
-**Gerafft** erzählst du, was nicht so wichtig ist: viel Zeit, wenige Worte. **Gedehnt** erzählst du den Höhepunkt: wenig Zeit, viele Einzelheiten.
+**Gerafft** erzählst du, was nicht so wichtig ist: viel Zeit, wenige Worte. **Gedehnt** erzählst du den Höhepunkt: wenig Zeit, viele Einzelheiten. **Häufiger Fehler:** alles lang erzählen. Länger allein ist noch nicht gedehnt, und gedehnt wird nur der Höhepunkt.
 
 Zum Dehnen helfen vier Dinge:
 
@@ -59,6 +59,8 @@ Zum Dehnen helfen vier Dinge:
 - was du **siehst, hörst, spürst**
 - **Gedanken** und Gefühle
 - **wörtliche Rede**
+
+Bild: Die Erzählkurve: flach in der Einleitung, steigend im Spannungsaufbau, oben beim Höhepunkt, fallend im Schluss. Bildunterschrift: Gedehnt wird dort, wo die Kurve am höchsten ist.
 
 **Beispiel: Derselbe Augenblick**
 
@@ -68,7 +70,11 @@ Zum Dehnen helfen vier Dinge:
 
 ### Übung
 
-- Aufgabe `schritte` (unten)
+- Aufgabe `welche-stelle` (unten)
+
+- Aufgabe `vier-hilfen` (unten)
+
+- Aufgabe `lebendiger` (unten)
 
 - Aufgabe `rede` (unten)
 
@@ -91,14 +97,40 @@ Deine **Erzähl-Checkliste**, Frage 2: Steigt die Spannung bis zum Höhepunkt, m
 - Erklärung: Gedehnt ist nicht einfach lang. Gedehnt heißt: den wichtigen Augenblick Schritt für Schritt erzählen.
 - Link: [../?via=tutor#gedehnt](../?via=tutor#gedehnt)
 
-### Aufgabe schritte
+### Aufgabe welche-stelle
 
-- Aufgabe: Die Katze sitzt auf dem Ast, du holst sie herunter. Bring den Augenblick in die richtige Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Ich stellte die Leiter an den Stamm und prüfte, ob sie wackelte., 2. Sprosse für Sprosse stieg ich nach oben, bis ich den Ast erreichte., 3. Oben streckte ich die Hand aus, und die Katze schnupperte an meinen Fingern., 4. Mit ihr im Arm kletterte ich vorsichtig wieder hinunter.
-- Erklärung: Beim Dehnen folgt ein kleiner Schritt logisch auf den anderen: Leiter, hinauf, zugreifen, hinunter.
-- Tipp der App: Überleg bei jedem Schritt, was vorher passiert sein muss. Ohne was kommst du gar nicht zum Ast?
-- Link: [../?via=tutor#schritte](../?via=tutor#schritte)
+- Aufgabe: Vier Stellen einer Geschichte über eine Nachtwanderung. Welche dehnst du?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Wir packen die Rucksäcke und ziehen die Schuhe an. – Das ist Vorbereitung in der Einleitung. Hier reicht ein Satz.
+  - ✗ Auf dem Heimweg gibt es Tee aus der Kanne. – Das gehört zum Schluss. Die Spannung ist vorbei.
+  - ✓ Ich leuchte hinter den Busch, aus dem es knurrt. – Jetzt entscheidet sich, was dort ist: der Höhepunkt.
+  - ✗ Am Nachmittag erklärt die Lehrerin den Weg. – Noch ist nichts passiert. Hier darfst du raffen.
+- Lösung: Ich leuchte hinter den Busch, aus dem es knurrt.
+- Erklärung: Gedehnt wird der Höhepunkt. Alles andere darf kürzer sein.
+- Link: [../?via=tutor#welche-stelle](../?via=tutor#welche-stelle)
+
+### Aufgabe vier-hilfen
+
+- Aufgabe: Ein Augenblick ist gedehnt. Welche der vier Hilfen steckt in welchem Satz?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Ich schob den ersten Zweig zur Seite. – kleine Handlung; Feuchte Blätter klebten kalt an meinen Fingern. – spüren, sehen, hören; Was, wenn es ein Wildschwein war? – Gedanke; „Bleib hinter mir“, flüsterte ich. – wörtliche Rede
+- Erklärung: Wer diese vier abwechselt, macht aus einem Augenblick eine spannende Stelle.
+- Tipp der App: Frag bei jedem Satz: Tue ich etwas, nehme ich etwas wahr, denke ich oder spreche ich?
+- Link: [../?via=tutor#vier-hilfen](../?via=tutor#vier-hilfen)
+
+### Aufgabe lebendiger
+
+- Aufgabe: Am Höhepunkt steht nur: „Dann stellte ich Ben zur Rede, und er gab alles zu.“ Welche Fassung dehnt diese Stelle?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Schönes Wetter heute“, sagte ich. „Ja, sehr schön“, sagte Ben. Dann gab er alles zu. – Das ist Rede, aber sie bringt die Handlung nicht voran. Das Geständnis bleibt gerafft.
+  - ✗ Ich stellte Ben neben dem roten Zaun am Ende der langen Straße zur Rede, und er gab alles zu. – Länger, aber nur der Ort kommt dazu. Der Augenblick ist genauso kurz.
+  - ✗ Ich ging zu Ben, fragte ihn nach der Sache, er gab alles zu, und wir gingen heim. – Das fasst noch mehr in einen Satz: gerafft.
+  - ✓ Ich sah Ben an. „Warst du das?“ Er zupfte an seinem Ärmel. „Ja“, sagte er leise. – Frage, Zögern und Antwort kommen nacheinander. Du erlebst den Augenblick mit.
+- Lösung: Ich sah Ben an. „Warst du das?“ Er zupfte an seinem Ärmel. „Ja“, sagte er leise.
+- Erklärung: Wörtliche Rede und kleine Handlungen machen aus einem Bericht eine Szene.
+- Link: [../?via=tutor#lebendiger](../?via=tutor#lebendiger)
 
 ### Aufgabe rede
 
