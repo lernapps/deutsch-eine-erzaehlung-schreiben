@@ -39,7 +39,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jeder Teil beantwortet eine Frage. Die Kurve zeigt, wie spannend es gerade ist.
+          Eine Erzählung hat Einleitung, Hauptteil und Schluss. Auf der Kurve teilen wir den Hauptteil in
+          Spannungsaufbau und Höhepunkt. Jeder Teil beantwortet eine Frage. Die Kurve zeigt, wie spannend es ist.
 
           - **Einleitung** (flach): Wer, wann, wo?
           - **Spannungsaufbau** (steigt): Welches Problem taucht auf und wird größer?
@@ -53,10 +54,10 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Einleitung:** Am Freitag schlug Jonas im Garten ein Zelt auf.
+              **Einleitung:** Am Freitag schlug Jonas mit seiner Schwester im Garten ein Zelt auf.
               **Spannungsaufbau:** Nachts raschelte es. Ein Schatten glitt an der Zeltwand entlang.
-              **Höhepunkt:** Jonas riss mit der Taschenlampe den Eingang auf.
-              **Schluss:** Draußen saß ein Igel. Sie lachten.
+              **Höhepunkt:** Jonas knipste die Taschenlampe an und riss den Eingang auf.
+              **Schluss:** Draußen saß ein Igel. Die beiden lachten.
       - type: note
         title: "Häufiger Fehler"
         blocks:
@@ -70,13 +71,13 @@ blocks:
     blocks:
       - type: true-false
         id: hauptteil
-        text: Der Hauptteil einer Erzählung endet am Höhepunkt. Danach folgt nur noch der Schluss.
+        text: Auf unserer Erzählkurve gehört der Höhepunkt noch zum Hauptteil. Danach kommt der Schluss.
         answer: true
         explanation: Zum Hauptteil gehören Spannungsaufbau und Höhepunkt. Was danach kommt, rundet die Geschichte ab.
       - type: single-choice
         id: zone-bestimmen
         text:
-          "Mia sucht im Dunkeln nach ihrem Hund. Jetzt liest du: „Am Teich fand sie nur noch sein Halsband.“ Wohin gehört
+          "Mia sucht im Dunkeln nach ihrem Hund Bello. Jetzt liest du: „Am Teich fand sie nur noch sein Halsband.“ Wohin gehört
           der Satz?"
         options:
           - text: Einleitung
@@ -178,7 +179,7 @@ blocks:
           - text: "„Da raschelte es“ gehört an den Schluss."
             correct: false
             info: "Mit dem Rascheln beginnt das Problem. Das gehört zum Spannungsaufbau."
-        explanation: Die Lösung darf erst nach dem Höhepunkt sichtbar werden. Sonst steigt keine Spannung.
+        explanation: Wie es ausgeht, darf man frühestens am Höhepunkt erfahren. Sonst steigt keine Spannung.
   - type: section
     id: dein-text
     title: Jetzt du

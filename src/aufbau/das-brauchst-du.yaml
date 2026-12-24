@@ -9,7 +9,7 @@ blocks:
   - type: text
     text: |
       Kannst du das schon? Ich kann Ideen mit Cluster oder Mindmap sammeln und daraus einen **Schreibplan** machen.
-      Bei einer Geschichte ist der Schreibplan die Erzählkurve: Du verteilst deine Ideen auf die vier Teile.
+      Bei einer Geschichte kannst du die Erzählkurve als Schreibplan nutzen: Du verteilst deine Ideen auf die vier Teile.
   - type: vue-component
     component: SchreibfahrplanAnzeige
     props:
