@@ -51,7 +51,9 @@ Verben aus den Wortfeldern gehen und sagen passend zur Stimmung wählen.
 
 ### Wortfelder
 
-Ein **Wortfeld** sind Wörter mit ähnlicher Bedeutung. (*wispern, raunen:* ganz leise sprechen. *verkünden:* feierlich mitteilen. *prahlen:* angeben. *stolzieren:* stolz und steif gehen.) Frag dich zuerst: Wie fühlt sich die Figur, und wie soll die Stelle klingen? Wähle dann das Verb.
+Ein **Wortfeld** sind Wörter mit ähnlicher Bedeutung. Frag dich zuerst: Wie fühlt sich die Figur, und wie soll die Stelle klingen? Wähle dann das Verb.
+
+*Schwere Wörter:* wispern, raunen: ganz leise sprechen · verkünden: feierlich mitteilen · prahlen: angeben · stolzieren: stolz und steif gehen.
 
 Wortfeld gehen:
 - So fühlt es sich an | Verben
