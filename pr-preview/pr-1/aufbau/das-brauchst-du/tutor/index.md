@@ -44,6 +44,6 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 Kurz wiederholt: der Schreibplan und der Schreibfahrplan.
 
 Kannst du das schon? Ich kann Ideen mit Cluster oder Mindmap sammeln und daraus einen **Schreibplan** machen.
-Bei einer Geschichte ist der Schreibplan die Erzählkurve: Du verteilst deine Ideen auf die vier Teile.
+Bei einer Geschichte kannst du die Erzählkurve als Schreibplan nutzen: Du verteilst deine Ideen auf die vier Teile.
 
 Interaktiv: Der Schreibfahrplan hat vier Stationen: 1 Ziel und Adressat, 2 Plan (hier bist du), 3 Schreiben, 4 Überarbeiten. Anlass: Die Klasse sammelt Geschichten für ein Lesebuch.
