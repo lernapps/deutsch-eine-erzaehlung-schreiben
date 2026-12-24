@@ -6,12 +6,12 @@
   namen: [Otto, Fritz, Kurt]
   zeiten: [Dienstag, Freitag, Sonntag]
   einleitung: "An einem verregneten {zeit} wollte das Nilpferd {name} im Schwimmbad Fahrrad fahren."
-  problem: "Doch seine Bremse war kaputt, und er fuhr trotzdem los."
+  problem: "Seine Bremse war kaputt, aber er fuhr trotzdem los."
   steigerungen:
     - "Schon am Beckenrand wurde {name} immer schneller."
     - "Bald raste er so schnell, dass die Bademeisterin nur noch mit offenem Mund zusehen konnte."
-    - "Schließlich schoss das Rad sogar die Rampe zum Sprungturm hinauf."
-  hoehepunkt: "Kurz vor dem tiefen Becken ließ {name} den Lenker los und griff mit beiden Händen nach einer Stange."
+    - "Jetzt raste er direkt auf das tiefe Becken zu."
+  hoehepunkt: "Kurz vor dem Wasser ließ {name} den Lenker los und griff mit beiden Händen nach einer Stange."
   schluss: "Später saß er in ein Handtuch gewickelt am Rand und bestellte sich eine große Portion Pommes."
 - id: bello
   titel: "Wo ist Bello?"
@@ -22,7 +22,7 @@
   steigerungen:
     - "Zuerst rief {name} nach ihm und schaute hinter jeden Busch, aber der Hund war nirgends zu sehen."
     - "Nach einer Stunde Suchen fand sie am Teich nur noch sein Halsband."
-    - "Schließlich wurde es auch noch dunkel, und über dem Park grollte ein Gewitter."
+    - "Jetzt wurde es auch noch dunkel, und über dem Park grollte ein Gewitter."
   hoehepunkt: "Da hörte {name} ein leises Winseln unter der Brücke, kletterte hinunter und zog Bello aus einem Loch."
   schluss: "Zu Hause bekam er eine große Schale Futter und schlief sofort ein."
 - id: zelt
@@ -32,11 +32,11 @@
   einleitung: "Am {zeit} schlug {name} mit seiner Schwester im Garten ein Zelt auf."
   problem: "Mitten in der Nacht hörte er draußen ein lautes Rascheln."
   steigerungen:
-    - "Zuerst kam das Rascheln näher und hörte direkt vor dem Zelt auf."
+    - "Zuerst kam das Rascheln näher, bis es direkt vor dem Zelt war."
     - "Dann glitt ein großer Schatten langsam an der Zeltwand entlang."
-    - "Schließlich zog etwas von außen am Reißverschluss."
-  hoehepunkt: "{name} nahm allen Mut zusammen, knipste die Taschenlampe an und riss den Eingang auf."
-  schluss: "Draußen saß ein Igel und blinzelte ins Licht, und die beiden lachten, bis ihnen der Bauch wehtat."
+    - "Jetzt zog etwas von außen am Reißverschluss."
+  hoehepunkt: "{name} nahm allen Mut zusammen, riss den Eingang auf und sah im Licht der Taschenlampe: Es war nur ein Igel."
+  schluss: "Die beiden lachten, bis ihnen der Bauch wehtat, und krochen zurück in ihre Schlafsäcke."
 - id: kuchen
   titel: "Der Kuchen für Opa"
   namen: [Lea, Sofia, Ida]
@@ -46,7 +46,7 @@
   steigerungen:
     - "Zuerst klingelte sie bei der Nachbarin, aber die war nicht zu Hause."
     - "Dann rannte sie zum Laden an der Ecke, aber der hatte gerade zugemacht."
-    - "Schließlich hörte {name} auch noch den Schlüssel in der Tür: Opa kam eine ganze Stunde zu früh."
+    - "Jetzt hörte {name} auch noch den Schlüssel in der Tür: Opa kam eine ganze Stunde zu früh."
   hoehepunkt: "{name} entschied sich blitzschnell, rührte Apfelmus statt Ei in den Teig und schob ihn in den Ofen."
   schluss: "Am Nachmittag saß {name} mit Opa am Küchentisch, und er nahm sich sogar zwei Stücke."
 - id: vulkan
@@ -56,11 +56,11 @@
   einleitung: "Am {zeit} sollte {name} in der Schule der Klasse sein selbst gebasteltes Vulkanmodell zeigen."
   problem: "Auf dem Schulweg merkte er, dass der Vulkan an einer Seite eingedrückt war."
   steigerungen:
-    - "Zuerst flickte er die Stelle mit Kleber, doch der wollte einfach nicht trocknen."
+    - "Zuerst versuchte er, die Stelle unterwegs mit Kaugummi zu flicken, doch der hielt nicht."
     - "Dann fing es auch noch an zu regnen, und die rote Farbe lief ihm über die Jacke."
     - "Kaum stand er im Klassenzimmer, rief ihn die Lehrerin als Ersten auf."
-  hoehepunkt: "Als {name} dann vor der Klasse stand, holte er tief Luft und erklärte, so sehe ein Vulkan nach einem Ausbruch aus."
-  schluss: "Die Klasse klatschte, und die Lehrerin sagte, so einen echten Ausbruch habe sie noch nie gesehen."
+  hoehepunkt: "Vor allen Kindern holte {name} tief Luft und erklärte, so sehe ein Vulkan nach einem Ausbruch aus, und alle klatschten."
+  schluss: "Zu Hause erzählte er stolz, dass sein kaputter Vulkan der beste in der ganzen Klasse gewesen war."
 - id: pfannkuchen
   titel: "Pfannkuchen im Sturm"
   namen: [Paula, Frieda, Greta]
@@ -70,6 +70,6 @@
   steigerungen:
     - "Zuerst segelte nur ein Pfannkuchen hinaus über den Hafen."
     - "Bald flog ein Pfannkuchen nach dem anderen hinaus, und die Möwen stürzten sich darauf."
-    - "Schließlich riss der Sturm sogar den Herd aus der Ecke und schob ihn zum Fenster."
+    - "Jetzt riss der Sturm sogar den Herd aus der Ecke und schob ihn zum Fenster."
   hoehepunkt: "{name} packte die Pfanne, stellte sich breitbeinig ins Fenster und fing einen Pfannkuchen im Flug."
-  schluss: "Am Abend aß sie ihn in aller Ruhe mit Erdbeermarmelade."
+  schluss: "Später schob sie den Herd zurück, schloss das Fenster und aß den geretteten Pfannkuchen mit Erdbeermarmelade."

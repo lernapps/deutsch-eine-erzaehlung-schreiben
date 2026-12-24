@@ -14,24 +14,25 @@ blocks:
     blocks:
       - type: text
         text: |
+          Eine Erzählung ist eine Geschichte. Spannend ist sie, wenn man unbedingt wissen will, wie es weitergeht.
           Vier Sätze gehören zu einer Geschichte von Jonas. Nach dieser Seite kannst du sagen, was in Einleitung,
           Spannungsaufbau, Höhepunkt und Schluss gehört.
       - type: single-choice
         id: anfang-finden
         text: Welcher Satz steht ganz am Anfang der Geschichte?
         options:
-          - text: "Draußen saß ein Igel und blinzelte ins Licht."
+          - text: "Am Freitag saß vor dem Zelt ein Igel und blinzelte ins Licht."
             correct: false
-            info: "Hier ist die Aufregung schon vorbei. Ein Anfang erzählt erst, wer da ist, wann und wo."
-          - text: "Er knipste die Taschenlampe an und riss den Eingang auf."
+            info: "Der Igel erklärt das Geräusch. Ein Anfang erzählt erst, wer da ist und wo."
+          - text: "Am Freitag riss Jonas mit klopfendem Herzen den Eingang auf."
             correct: false
-            info: "Hier handelt Jonas mitten in der Aufregung. Wir wissen aber noch gar nicht, wo er ist."
+            info: "Hier handelt Jonas mitten in der Aufregung. Wir wissen noch nicht, warum."
           - text: "Am Freitag schlug Jonas mit seiner Schwester im Garten ein Zelt auf."
             correct: true
-            info: "Du erfährst, wer (Jonas und seine Schwester), wann (Freitag) und wo (Garten)."
-          - text: "Auf einmal zog etwas am Reißverschluss."
+            info: "Du erfährst, wer (Jonas und seine Schwester), wann (Freitag) und wo (Garten). Noch ist nichts passiert."
+          - text: "Am Freitag zog auf einmal jemand am Reißverschluss des Zeltes."
             correct: false
-            info: "„Auf einmal“ zeigt: Es ist schon etwas im Gange. Das kann nicht der Anfang sein."
+            info: "„Auf einmal“ zeigt: Etwas ist schon im Gange. Das kann nicht der Anfang sein."
         explanation: Ein Anfang stellt Figuren, Ort und Zeit vor. Erst danach kann etwas passieren.
   - type: section
     id: regel
@@ -40,40 +41,60 @@ blocks:
       - type: text
         text: |
           Eine Erzählung hat Einleitung, Hauptteil und Schluss. Auf der Kurve teilen wir den Hauptteil in
-          Spannungsaufbau und Höhepunkt. Jeder Teil beantwortet eine Frage. Die Kurve zeigt, wie spannend es ist.
+          Spannungsaufbau und Höhepunkt. Jeder Teil beantwortet eine Frage. Die Erzählkurve zeigt die Spannung: Je
+          höher die Linie, desto spannender. Von links nach rechts läuft die Geschichte.
 
           - **Einleitung** (flach): Wer, wann, wo?
           - **Spannungsaufbau** (steigt): Welches Problem taucht auf und wird größer?
           - **Höhepunkt** (oben): Wie entscheidet es sich?
           - **Schluss** (fällt): Wie endet es?
+      - type: figure
+        image: images/erzaehlkurve.svg
+        alt: Die Erzählkurve. Sie verläuft in der Einleitung flach, steigt im Spannungsaufbau, ist beim Höhepunkt oben und fällt im Schluss.
+        caption: Die Erzählkurve. Schau, wo die Linie am höchsten ist.
+        source: eigene Zeichnung
+        author: lernapps
+        licence: CC-BY-4.0
       - type: definition
         term: Hauptteil
         explanation: Spannungsaufbau und Höhepunkt zusammen.
       - type: example
-        title: "Beispiel: Die Nacht im Zelt"
+        title: "Beispiel: Die Radtour"
         blocks:
           - type: text
             text: |
-              **Einleitung:** Am Freitag schlug Jonas mit seiner Schwester im Garten ein Zelt auf.
-              **Spannungsaufbau:** Nachts raschelte es. Ein Schatten glitt an der Zeltwand entlang.
-              **Höhepunkt:** Jonas knipste die Taschenlampe an und riss den Eingang auf.
-              **Schluss:** Draußen saß ein Igel. Die beiden lachten.
+              **Einleitung:** Am Samstag radelte Tom mit seinem Vater zum See.
+              **Spannungsaufbau:** Unterwegs platzte ein Reifen. Dann wurde der Himmel schwarz.
+              **Höhepunkt:** Tom winkte einen Traktor heran, und der Bauer nahm sie mit.
+              **Schluss:** Abends saßen sie trocken beim Tee.
       - type: note
         title: "Häufiger Fehler"
         blocks:
           - type: text
             text: |
-              Wer im ersten Satz schon verrät, dass es nur ein Igel war, nimmt der Geschichte die Spannung. Der
-              Höhepunkt kommt **erst** nach dem Spannungsaufbau.
+              Verrate am Anfang nicht, wie es ausgeht. Wer schon im ersten Satz weiß, dass alles gut endet, hat
+              beim Problem keine Angst mehr.
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: true-false
+      - type: single-choice
         id: hauptteil
-        text: Auf unserer Erzählkurve gehört der Höhepunkt noch zum Hauptteil. Danach kommt der Schluss.
-        answer: true
-        explanation: Zum Hauptteil gehören Spannungsaufbau und Höhepunkt. Was danach kommt, rundet die Geschichte ab.
+        text: Welche Teile bilden zusammen den Hauptteil?
+        options:
+          - text: Einleitung und Spannungsaufbau
+            correct: false
+            info: "Die Einleitung steht für sich. Sie bereitet den Hauptteil erst vor."
+          - text: Höhepunkt und Schluss
+            correct: false
+            info: "Der Schluss ist ein eigener Teil, in dem alles ausklingt."
+          - text: Spannungsaufbau und Höhepunkt
+            correct: true
+            info: "Vom ersten Problem bis zur Entscheidung: Das ist der Hauptteil."
+          - text: Einleitung und Schluss
+            correct: false
+            info: "Sie rahmen den Hauptteil ein: Sie stehen davor und danach."
+        explanation: Der Hauptteil reicht vom ersten Problem bis zum Höhepunkt.
       - type: single-choice
         id: zone-bestimmen
         text:
@@ -100,7 +121,7 @@ blocks:
           modus: legen
           themen: { data: baukasten }
           texte:
-            aufgabe: "Leg die Sätze der Geschichte „{titel}“ auf die Erzählkurve."
+            aufgabe: "Leg die Sätze der Geschichte „{titel}“ auf die Erzählkurve. Tippe erst einen Satz an, dann das Feld, in das er gehört."
             zonen:
               - { id: einleitung, name: Einleitung, frage: "Stellt es jemanden vor?" }
               - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Wird das Problem größer?" }
@@ -109,9 +130,9 @@ blocks:
             vorrat: Sätze der Geschichte
             zone: "{n} {zone}, Sätze: {anzahl}"
             platz: "Platz {platz} von {von} im Spannungsaufbau"
-            hoch: hoch
-            runter: runter
-            leer: hier ablegen
+            hoch: früher
+            runter: später
+            leer: noch leer
             gelegt: "Liegt jetzt bei {ziel}: {karte}"
             zurueck: "Liegt wieder bei den Sätzen: {karte}"
             falschZone: "Dieser Satz passt nicht zu „{gewaehlt}“: „{abschnitt}“ {grund}"
@@ -119,7 +140,7 @@ blocks:
               „{abschnitt}“"
             leereZone: "{zone} ist noch leer. {frage}"
             einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
-            unbeantwortet: Leg jeden Satz in eine Zone. Dann kannst du prüfen.
+            unbeantwortet: Leg jeden Satz in eines der vier Felder. Dann kannst du prüfen.
             gruende:
               einleitung: "Hier erfährst du, wer, wann und wo. Noch gibt es kein Problem."
               problem: "Hier geht zum ersten Mal etwas schief."
@@ -127,7 +148,7 @@ blocks:
               hoehepunkt: "Hier handelt die Figur, und es entscheidet sich, wie es ausgeht."
               schluss: "Die Aufregung ist vorbei, und die Geschichte klingt aus."
             deineKurve: "So sieht deine Kurve aus:"
-            deineKurveText: "Sätze flach: {e}, steigend: {s}, oben: {h}, fallend: {z}. Passt das zu einer spannenden Geschichte?"
+            deineKurveText: "Jeder Punkt ist ein Satz von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
         examples:
           accepted:
             - seed: 1
@@ -162,23 +183,23 @@ blocks:
                   - s2
                   - s3
       - type: single-choice
-        id: igel-zu-frueh
+        id: zu-frueh-verraten
         text: |
-          Timo erzählt: „Am Freitag zelteten wir im Garten. Nachts kam übrigens nur ein Igel vorbei. Da raschelte es.“
-          Was ist das Problem an diesem Anfang?
+          Timo erzählt: „Am Sonntag ging ich mit Bello in den Park. Abends lag er wieder zu Hause im Körbchen. Plötzlich
+          riss er sich los.“ Was nimmt dieser Geschichte die Spannung?
         options:
-          - text: Es fehlt, wer im Zelt ist.
+          - text: Man erfährt zu wenig darüber, wer Bello ist.
             correct: false
-            info: "„Wir zelteten“ sagt, wer da ist. Das Problem liegt beim zweiten Satz."
-          - text: Der zweite Satz verrät den Ausgang, bevor es spannend wird.
+            info: "Dass Bello ein Hund ist, sieht man am Körbchen. Das Problem liegt beim zweiten Satz."
+          - text: Der zweite Satz sagt schon, wie es ausgeht.
             correct: true
-            info: "Weil du schon weißt, dass es nur ein Igel ist, fürchtest du dich beim Rascheln nicht mehr."
-          - text: Die Geschichte spielt nachts, das ist zu dunkel für eine Einleitung.
+            info: "Weil Bello abends im Körbchen liegt, sorgst du dich nicht mehr um ihn."
+          - text: Der letzte Satz kommt viel zu plötzlich.
             correct: false
-            info: "Eine Geschichte darf nachts spielen. Die Uhrzeit ist kein Fehler."
-          - text: "„Da raschelte es“ gehört an den Schluss."
+            info: "Ein plötzliches Ereignis darf sein. Mit ihm beginnt das Problem."
+          - text: Ein Park ist kein spannender Ort.
             correct: false
-            info: "Mit dem Rascheln beginnt das Problem. Das gehört zum Spannungsaufbau."
+            info: "An jedem Ort kann es spannend werden. Es kommt darauf an, was passiert."
         explanation: Wie es ausgeht, darf man frühestens am Höhepunkt erfahren. Sonst steigt keine Spannung.
   - type: section
     id: dein-text
@@ -199,4 +220,5 @@ blocks:
           Stühlen stand eine Kiste, die ich noch nie gesehen hatte.
       - type: text
         text: |
-          **Erzähl-Checkliste, Frage 1:** Hat meine Geschichte Einleitung, Hauptteil mit Höhepunkt und Schluss?
+          Deine **Erzähl-Checkliste** wächst mit jedem Kapitel. Frage 1: Hat meine Geschichte Einleitung, Hauptteil
+          mit Höhepunkt und Schluss?

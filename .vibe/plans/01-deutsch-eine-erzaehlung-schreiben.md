@@ -33,6 +33,8 @@ Kinder bauen eine Erzählung als Kurve auf, erzählen spannend, nach Vorgaben, n
 
 ## Notes
 
+Prüfung der Musterseite (Kind, Fach): Steigerungen in zwingender Reihenfolge, Bezüge und Orte korrigiert; Kurvenbild im Erklärteil; Einstiegsoptionen gleich gebaut; generische Stimmt-Frage ersetzt; Bedienhinweis beim Legen. Offen: am Handy liegen die Sätze unter den vier Feldern (so beschreibt es K-07).
+
 Fach `deutsch`, Stufe laut Karte (intern 5-6).
 
 | Kapitel | Baustein | Weg zum Können | Fehlvorstellung, die die Rückmeldung trifft |
@@ -173,10 +175,10 @@ Je Seite (Einstieg, Wechsel, Lohn, Geschichte): Einstieg ist eine Aufgabe vor de
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite aufbau/erzaehlkurve: Erzaehlbaukasten, Erzaehlkurve (Kopie, mit Kurve nach der Antwort), vier Übungen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
