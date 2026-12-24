@@ -61,6 +61,20 @@
       "competencies": [
         "erzaehlen-nach-vorgaben"
       ]
+    },
+    {
+      "path": "nacherzaehlen/vorlage/",
+      "title": "Nach einer Vorlage erzählen",
+      "competencies": [
+        "nacherzaehlen"
+      ]
+    },
+    {
+      "path": "nacherzaehlen/andere-sicht/",
+      "title": "Aus anderer Sicht erzählen",
+      "competencies": [
+        "nacherzaehlen"
+      ]
     }
   ]
 }
