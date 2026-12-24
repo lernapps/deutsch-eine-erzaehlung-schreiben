@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Aus anderer Sicht erzählen
+description: Eine Geschichte aus der Sicht einer Figur erzählen, die nur weiß, was sie wissen kann.
+competencies:
+  - nacherzaehlen
+scope: |
+  Aus der Sicht einer Figur nacherzählen: in der Ich-Form, mit dem, was die Figur sieht, hört, denkt und fühlt. Die Figur weiß nicht, was sie nicht erlebt hat oder was in anderen vorgeht. Die Handlung der Vorlage bleibt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Mutter erzählt
+    blocks:
+      - type: text
+        text: |
+          „Der süße Brei“ ist nun aus der Sicht der **Mutter** erzählt. Sie sagt „ich“.
+      - type: single-choice
+        id: wer-ich
+        text: „Ich stand bis zu den Knöcheln im Brei und wusste nicht weiter.“ Warum passt der Satz zur Mutter?
+        options:
+          - text: Er beschreibt, was sie selbst erlebt und fühlt.
+            correct: true
+            info: "Sie steht im Brei und weiß nicht weiter: Das erlebt sie selbst."
+          - text: Er beschreibt, was das Mädchen im Wald erlebt.
+            correct: false
+            info: Im Wald ist von Brei in der Küche keine Rede.
+          - text: Er erzählt, was die alte Frau denkt.
+            correct: false
+            info: Die alte Frau kommt in der Küche nicht vor.
+          - text: Er fasst das Ende der ganzen Geschichte zusammen.
+            correct: false
+            info: Am Ende hört der Topf auf. Hier ist die Not noch da.
+        explanation: Eine Ich-Erzählerin erzählt, was sie selbst sieht, tut, denkt und fühlt.
+  - type: section
+    id: regel
+    title: Kann die Figur das wissen?
+    blocks:
+      - type: text
+        text: |
+          Wenn du aus der **Sicht einer Figur** erzählst, sagst du „ich“. Stell dir bei jedem Satz die Frage: **Kann die Figur das wissen?**
+
+          - Sie weiß, was sie sieht, hört und selbst denkt.
+          - Sie weiß nicht, was anderswo passiert oder was andere denken.
+          - Die Handlung der Vorlage bleibt gleich.
+      - type: note
+        title: Vermuten ist erlaubt
+        blocks:
+          - type: text
+            text: |
+              Die Mutter kann sagen: „Vielleicht ist meine Tochter noch im Wald.“ Sie weiß es nicht, sie vermutet es.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: wissen
+        text: Die Mutter erzählt, während der Topf kocht. Was kann sie in diesem Augenblick wissen? Es können mehrere
+          Antworten stimmen.
+        options:
+          - text: „Ich bin satt, aber der Topf kocht weiter.“
+            correct: true
+            info: Das spürt und sieht sie selbst.
+          - text: „Meine Tochter denkt gerade an mich.“
+            correct: false
+            info: Was die Tochter denkt, kann sie nicht wissen.
+          - text: „Der Brei läuft mir über die Schuhe.“
+            correct: true
+            info: Das sieht und spürt sie.
+          - text: „In zehn Minuten kommt mein Kind zur Tür herein.“
+            correct: false
+            info: Was noch kommt, weiß sie nicht.
+        explanation: "Frag bei jedem Satz: Sieht, hört, spürt oder denkt sie das selbst?"
+      - type: matching
+        id: wer-spricht
+        text: Wer erzählt diesen Satz?
+        pairs:
+          - left: Ich ging mit knurrendem Magen in den Wald.
+            right: das Mädchen
+          - left: Ich sah dem Kind den Kummer an und holte mein Töpfchen.
+            right: die alte Frau
+          - left: Ich aß mich satt, und dann fiel mir kein Wort ein.
+            right: die Mutter
+          - left: Auf einmal quoll Brei unter meiner Haustür durch.
+            right: eine Nachbarin
+        explanation: Jede Figur erzählt nur das, was sie selbst erlebt.
+      - type: single-choice
+        id: fassung
+        text: Welche Fassung aus Sicht der Mutter passt zur Vorlage?
+        options:
+          - text: Die Mutter sagte das Wort, und der Brei quoll heraus. Sie wurde ganz unruhig.
+            correct: false
+            info: Sie erzählt von sich in der dritten Person, nicht mit „ich“.
+          - text: Ich sagte „Koche“ und wusste, dass meine Tochter jetzt gerade an der Brücke angelte.
+            correct: false
+            info: Wo die Tochter ist, kann die Mutter nicht wissen, und Angeln steht nicht da.
+          - text: Ich rief „Töpfchen, koche“, und dann rief ich „steh“. Sofort hörte der Topf auf.
+            correct: false
+            info: In der Vorlage kennt sie das Wort zum Aufhören nicht.
+          - text: Ich rief „Töpfchen, koche“ und aß mich satt. Aber wie hielt man das Ding bloß an?
+            correct: true
+            info: Ich-Form, ihr Wissen und die Handlung der Vorlage stimmen.
+        explanation: Sicht wechseln heißt nicht, die Handlung zu ändern.
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: sicht-schreiben
+        task: |
+          Erzähle aus der Sicht des **Mädchens**, wie es heimkommt und die Stadt voller Brei sieht. Schreib vier bis sechs Sätze in der Ich-Form.
+        points:
+          - text: Du schreibst in der Ich-Form.
+            source: /nacherzaehlen/andere-sicht/#regel
+          - text: Alles, was du erzählst, kann das Mädchen wissen.
+            source: /nacherzaehlen/andere-sicht/#regel
+          - text: Die Handlung passt zur Vorlage.
+            source: /nacherzaehlen/andere-sicht/#regel
+          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
+            kind: form
+        solution: |
+          *Eine Möglichkeit:* Schon von Weitem roch ich süßen Brei. Als ich um die Ecke bog, klebte er bis zu den Fenstern. „Mutter!“, rief ich und watete durch die Gasse. Vor unserer Tür rief ich: „Töpfchen, steh!“ Zum Glück blieb es sofort still.
+      - type: text
+        text: |
+          Deine **Erzähl-Checkliste**, Frage 4: Halte ich die Reihenfolge der Vorlage ein, erzähle ich mit eigenen Worten, und weiß meine Erzählfigur nur, was sie wissen kann?

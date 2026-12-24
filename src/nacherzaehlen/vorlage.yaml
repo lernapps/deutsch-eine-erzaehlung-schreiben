@@ -1,0 +1,208 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nach einer Vorlage erzählen
+description: Das Märchen „Der süße Brei“ der Brüder Grimm in der richtigen Reihenfolge und mit eigenen Worten nacherzählen.
+competencies:
+  - nacherzaehlen
+scope: |
+  Das Märchen „Der süße Brei“ (Brüder Grimm) nacherzählen: die wichtigen Ereignisse in der Reihenfolge der Vorlage, mit eigenen Worten, in der Vergangenheit, ohne Neues hinzuzuerfinden, das die Handlung ändert.
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Vorlage
+    blocks:
+      - type: text
+        text: |
+          Lies das Märchen der Brüder Grimm. Die Schreibweise ist an heute angepasst, Wörter und Sätze sind unverändert.
+
+          *Jammer:* Not. *ledig:* frei von etwas. *Auf eine Zeit:* einmal. *wollts:* wollte es.
+      - type: quote
+        text: |
+          **Der süße Brei.** Es war einmal ein armes frommes Mädchen, das lebte mit seiner Mutter allein, und sie hatten nichts mehr zu essen. Da ging das Kind hinaus in den Wald, und begegnete ihm da eine alte Frau, die wusste seinen Jammer schon und schenkte ihm ein Töpfchen, zu dem sollt es sagen: „Töpfchen, koche“, so kochte es guten süßen Hirsenbrei, und wenn es sagte: „Töpfchen, steh“, so hörte es wieder auf zu kochen.
+
+          Das Mädchen brachte den Topf seiner Mutter heim, und nun waren sie ihrer Armut und ihres Hungers ledig und aßen süßen Brei, sooft sie wollten. Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht.
+
+          Also kocht es fort, und der Brei steigt über den Rand hinaus und kocht immerzu, die Küche und das ganze Haus voll, und das zweite Haus und dann die Straße, als wollts die ganze Welt satt machen, und ist die größte Not, und kein Mensch weiß sich da zu helfen. Endlich, wie nur noch ein einziges Haus übrig ist, da kommt das Kind heim und spricht nur: „Töpfchen, steh“, da steht es und hört auf zu kochen; und wer wieder in die Stadt wollte, der musste sich durchessen.
+        origin:
+          author: Brüder Grimm
+          work: Kinder- und Haus-Märchen, Band 2, Nr. 103
+          year: 1857
+        source: Wikisource, Kinder- und Haus-Märchen Band 2, 1857, Seite 90, KHM 103
+        licence: gemeinfrei
+      - type: single-choice
+        id: warum-wort
+        text: Warum hört der Topf nicht auf, als die Mutter satt ist?
+        options:
+          - text: Die Mutter kennt das Wort zum Aufhören nicht.
+            correct: true
+            info: "Die Vorlage sagt: Sie weiß das Wort nicht."
+          - text: Der Topf ist zerbrochen und lässt sich nicht anhalten.
+            correct: false
+            info: Er ist heil. Auf „Töpfchen, steh“ hört er sofort.
+          - text: Die alte Frau hat der Familie den Topf wieder weggenommen.
+            correct: false
+            info: Die Frau kommt nach der Begegnung im Wald nicht mehr vor.
+          - text: Das Mädchen hat ihn mit Absicht weiterkochen lassen.
+            correct: false
+            info: Das Mädchen ist fort, als die Mutter kocht.
+        explanation: Aus dem vergessenen Wort entsteht die Not.
+  - type: section
+    id: regel
+    title: So erzählst du nach
+    blocks:
+      - type: text
+        text: |
+          Beim **Nacherzählen** gibst du eine Geschichte weiter, die es schon gibt.
+
+          - Erzähle in der **Reihenfolge** der Vorlage.
+          - Lass nichts Wichtiges weg und erfinde nichts, was die Handlung ändert.
+          - Erzähle mit **eigenen Worten**, nicht abgeschrieben.
+          - Schreib in der Vergangenheit.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: brei-legen
+        component: Erzaehlkurve
+        props:
+          modus: legen
+          geschichten:
+            data: brei
+          texte:
+            aufgabe: "„{titel}“: Leg die Sätze der Nacherzählung auf die Erzählkurve. Tippe erst einen Satz an, dann das Feld."
+            zonen:
+              - id: einleitung
+                name: Einleitung
+                frage: Stellt es jemanden vor?
+              - id: spannungsaufbau
+                name: Spannungsaufbau
+                frage: Wird das Problem größer?
+              - id: hoehepunkt
+                name: Höhepunkt
+                frage: Entscheidet sich hier, wie es ausgeht?
+              - id: schluss
+                name: Schluss
+                frage: Löst es sich?
+            vorrat: Sätze der Geschichte
+            zone: "{n} {zone}, Sätze: {anzahl}"
+            platz: Platz {platz} von {von} im Spannungsaufbau
+            hoch: früher
+            runter: später
+            leer: noch leer
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Sätzen: {karte}"
+            falschZone: "Dieser Satz passt nicht zu „{gewaehlt}“: „{abschnitt}“ {grund}"
+            falschFolge: Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Was muss vor diesem Satz passiert sein? „{abschnitt}“
+            leereZone: "{zone} ist noch leer. {frage}"
+            einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
+            unbeantwortet: Leg jeden Satz in eines der vier Felder. Dann kannst du prüfen.
+            gruende:
+              einleitung: Hier erfährst du, wer, wann und wo. Noch gibt es kein Problem.
+              problem: Hier geht zum ersten Mal etwas schief.
+              steigerung: Das Problem wird hier noch größer. Entschieden ist noch nichts.
+              hoehepunkt: Hier handelt die Figur, und es entscheidet sich, wie es ausgeht.
+              schluss: Die Aufregung ist vorbei, und die Geschichte klingt aus.
+            deineKurve: "So sieht deine Kurve aus:"
+            deineKurveText: "Jeder Punkt ist ein Satz von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                zonen:
+                  e: einleitung
+                  s1: spannungsaufbau
+                  s2: spannungsaufbau
+                  s3: spannungsaufbau
+                  h: hoehepunkt
+                  z: schluss
+                folge:
+                  - s1
+                  - s2
+                  - s3
+          rejected:
+            - seed: 1
+              answer:
+                zonen:
+                  e: einleitung
+                  s1: schluss
+                  s2: spannungsaufbau
+                  s3: spannungsaufbau
+                  h: hoehepunkt
+                  z: schluss
+                folge:
+                  - s2
+                  - s3
+      - type: multiple-choice
+        id: stimmt
+        text: Was steht wirklich in der Vorlage? Es können mehrere Antworten stimmen.
+        options:
+          - text: Eine alte Frau schenkt dem Mädchen das Töpfchen.
+            correct: true
+            info: So begegnet das Mädchen ihr im Wald.
+          - text: Die Mutter bekommt den Topf von einem reichen Kaufmann.
+            correct: false
+            info: Ein Kaufmann kommt nicht vor.
+          - text: Der Brei füllt Küche, Haus und Straße.
+            correct: true
+            info: Er kocht immerzu weiter.
+          - text: Der Brei fließt in einen Fluss und versinkt darin.
+            correct: false
+            info: Von einem Fluss steht nichts da.
+        explanation: Beim Nacherzählen prüfst du jeden Satz an der Vorlage.
+      - type: single-choice
+        id: nacherzaehlung
+        text: Welche kurze Nacherzählung hält sich an die Vorlage?
+        options:
+          - text: Die Mutter kochte Brei, bis die Straße voll war. Danach ging das Mädchen in den Wald und bekam den Topf.
+            correct: false
+            info: "Die Reihenfolge ist vertauscht: Erst kommt der Topf, dann die Not."
+          - text: Das Mädchen bekam den Topf. Die Mutter kochte allein, und ein Drache fraß den ganzen Brei auf.
+            correct: false
+            info: Der Drache ist erfunden und ändert die Handlung.
+          - text:
+              Das Mädchen bekam im Wald den Topf. Als die Mutter allein kochte, überschwemmte Brei die Stadt, bis das Mädchen
+              „steh“ rief.
+            correct: true
+            info: Reihenfolge und Ereignisse stimmen, die Wörter sind eigene.
+          - text: Das Mädchen ging in den Wald und traf eine alte Frau. Sie redeten lange über das Wetter und die Bäume.
+            correct: false
+            info: "Das Wichtigste fehlt: der Topf und die Not."
+        explanation: Eine Nacherzählung behält, was für die Handlung wichtig ist, in der richtigen Reihenfolge.
+      - type: single-choice
+        id: eigene-worte
+        text:
+          "In der Vorlage steht: „nun waren sie ihrer Armut und ihres Hungers ledig“. Welcher Satz sagt das mit eigenen
+          Worten?"
+        options:
+          - text: Nun waren sie ihrer Armut und ihres Hungers ledig.
+            correct: false
+            info: Das ist abgeschrieben.
+          - text: Nun waren sie noch ärmer und hungriger als vorher.
+            correct: false
+            info: Das sagt das Gegenteil.
+          - text: Von da an mussten Mutter und Tochter nie mehr hungern.
+            correct: true
+            info: Derselbe Sinn in eigenen Wörtern.
+          - text: Von da an verkauften sie Brei und wurden steinreich.
+            correct: false
+            info: Das steht nicht in der Vorlage.
+        explanation: Eigene Worte, aber derselbe Sinn.
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: brei-nacherzaehlen
+        task: |
+          Erzähle „Der süße Brei“ in fünf bis acht Sätzen nach. Schau dabei nicht in die Vorlage, nur danach zum Prüfen.
+        points:
+          - text: Die wichtigen Ereignisse stehen in der Reihenfolge der Vorlage.
+            source: /nacherzaehlen/vorlage/#regel
+          - text: Nichts Wichtiges fehlt, nichts Neues ändert die Handlung.
+            source: /nacherzaehlen/vorlage/#regel
+          - text: Du erzählst mit eigenen Worten.
+            source: /nacherzaehlen/vorlage/#regel
+          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
+            kind: form
+        solution: |
+          *Eine Möglichkeit:* Ein Mädchen lebte mit seiner Mutter in großer Armut. Im Wald schenkte ihm eine alte Frau ein Töpfchen. Auf „Töpfchen, koche“ machte es Brei, auf „Töpfchen, steh“ hörte es auf. Einmal war das Mädchen fort, und die Mutter ließ den Topf kochen. Weil sie das Wort zum Anhalten nicht kannte, lief der Brei durch Haus und Straße. Erst als das Mädchen heimkam, hörte der Topf auf. Wer in die Stadt wollte, musste sich durchessen.
