@@ -1,0 +1,312 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Kurve prüfen
+description: Finden, welcher Teil fehlt und ob eine Geschichte ihren Ausgang zu früh verrät.
+competencies:
+  - erzaehlung-aufbauen
+scope: |
+  Eine Erzählung prüfen: Sind Einleitung, Spannungsaufbau, Höhepunkt und Schluss da? Erfährt man erst am Höhepunkt, wie es ausgeht? Dazu der Schreibfahrplan mit seinen vier Stationen und ein Plan in Stichworten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was stimmt hier nicht?
+    blocks:
+      - type: text
+        text: |
+          Lena liest ihrer Oma vor: „Am Samstag baute ich mit Papa ein Baumhaus. Plötzlich knackte ein Ast unter mir, und die Leiter fiel um. Am Abend gab es Pfannkuchen.“
+          Oma fragt: „Und wie bist du heruntergekommen?“
+      - type: single-choice
+        id: was-fehlt
+        text: Welcher Teil fehlt in Lenas Geschichte?
+        options:
+          - text: Die Einleitung mit Figuren, Ort und Zeit
+            correct: false
+            info: „Am Samstag“, „ich“, „mit Papa“ und das Baumhaus stehen im ersten Satz.
+          - text: Ein Problem, das plötzlich auftaucht
+            correct: false
+            info: Der knackende Ast und die umgefallene Leiter sind das Problem.
+          - text: Der Höhepunkt, an dem sich alles entscheidet
+            correct: true
+            info: Lena sitzt oben fest, und sofort ist Abend. Wie sie herunterkam, fehlt.
+          - text: Der Schluss, mit dem alles ausklingt
+            correct: false
+            info: Die Pfannkuchen am Abend sind ein Schluss.
+        explanation: "Ohne Höhepunkt bleibt die spannendste Frage offen: Wie geht es gut oder schlecht aus?"
+  - type: section
+    id: regel
+    title: Zwei Prüffragen
+    blocks:
+      - type: text
+        text: |
+          Bevor du eine Geschichte abgibst, prüfst du sie an der Erzählkurve. Stell zwei Fragen:
+
+          1. **Sind alle Teile da?** Einleitung, Spannungsaufbau, Höhepunkt, Schluss.
+          2. **Erfährt man erst am Höhepunkt, wie es ausgeht?** Wer es früher verrät, nimmt die Spannung.
+      - type: example
+        title: Zu früh verraten
+        blocks:
+          - type: text
+            text: |
+              **So nicht:** Unser Hamster war weg, aber später fand ich ihn im Schuh. Zuerst suchte ich unter dem Bett.
+
+              **Besser:** Unser Hamster war weg. Zuerst suchte ich unter dem Bett. Dann raschelte es im Schuh.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: teil-fehlt
+        component: Erzaehlkurve
+        props:
+          modus: pruefen
+          themen:
+            data: baukasten
+          texte:
+            aufgabe: Bei der Geschichte „{titel}“ fehlt ein Teil. Lies und entscheide, welcher.
+            zonen: &id001
+              - id: einleitung
+                name: Einleitung
+                frage: Stellt es jemanden vor?
+              - id: spannungsaufbau
+                name: Spannungsaufbau
+                frage: Wird das Problem größer?
+              - id: hoehepunkt
+                name: Höhepunkt
+                frage: Entscheidet sich hier, wie es ausgeht?
+              - id: schluss
+                name: Schluss
+                frage: Löst es sich?
+            vorrat: Sätze der Geschichte
+            zone: "{n} {zone}, Sätze: {anzahl}"
+            platz: Platz {platz} von {von} im Spannungsaufbau
+            hoch: früher
+            runter: später
+            leer: noch leer
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Sätzen: {karte}"
+            falschZone: "Dieser Satz passt nicht zu „{gewaehlt}“: „{abschnitt}“ {grund}"
+            falschFolge: Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Was muss vor diesem Satz passiert sein? „{abschnitt}“
+            leereZone: "{zone} ist noch leer. {frage}"
+            einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
+            unbeantwortet: Tippe den Teil an, der fehlt. Dann kannst du prüfen.
+            gruende: &id002
+              einleitung: Hier erfährst du, wer, wann und wo. Noch gibt es kein Problem.
+              problem: Hier geht zum ersten Mal etwas schief.
+              steigerung: Das Problem wird hier noch größer. Entschieden ist noch nichts.
+              hoehepunkt: Hier handelt die Figur, und es entscheidet sich, wie es ausgeht.
+              schluss: Die Aufregung ist vorbei, und die Geschichte klingt aus.
+            deineKurve: "So sieht deine Kurve aus:"
+            deineKurveText: "Jeder Punkt ist ein Satz von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+            fehlt: "Es fehlt: {zone}"
+            falschFehlt: "„{gewaehlt}“ ist nicht der fehlende Teil. Such den Satz, der auf diese Frage antwortet: {frage}"
+        examples:
+          accepted:
+            - seed: 1
+              answer: hoehepunkt
+          rejected:
+            - seed: 1
+              answer: einleitung
+      - type: vue-component
+        id: zu-frueh
+        component: Erzaehlkurve
+        props:
+          modus: vergleichen
+          versatz: weit
+          themen:
+            data: baukasten
+          texte:
+            aufgabe: „{titel}“ in zwei Fassungen. Welche verrät viel zu früh, wie es ausgeht?
+            zonen: *id001
+            vorrat: Sätze der Geschichte
+            zone: "{n} {zone}, Sätze: {anzahl}"
+            platz: Platz {platz} von {von} im Spannungsaufbau
+            hoch: früher
+            runter: später
+            leer: noch leer
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Sätzen: {karte}"
+            falschZone: "Dieser Satz passt nicht zu „{gewaehlt}“: „{abschnitt}“ {grund}"
+            falschFolge: Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Was muss vor diesem Satz passiert sein? „{abschnitt}“
+            leereZone: "{zone} ist noch leer. {frage}"
+            einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
+            unbeantwortet: Wähle eine Fassung. Dann kannst du prüfen.
+            gruende: *id002
+            deineKurve: "So sieht deine Kurve aus:"
+            deineKurveText: "Jeder Punkt ist ein Satz von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+            fassungA: Fassung A
+            fassungB: Fassung B
+            waehle: "{fassung} verrät zu früh"
+            falschVergleich:
+              "Lies in beiden Fassungen, wann dieser Satz kommt: „{satz}“ Nach welchem dieser Sätze passiert trotzdem
+              noch Aufregendes?"
+        examples:
+          accepted:
+            - seed: 1
+              answer: b
+          rejected:
+            - seed: 1
+              answer: a
+      - type: vue-component
+        id: zu-frueh-knapp
+        component: Erzaehlkurve
+        props:
+          modus: vergleichen
+          versatz: knapp
+          themen:
+            data: baukasten
+          texte:
+            aufgabe: "Jetzt genau lesen: „{titel}“ in zwei Fassungen. Welche verrät den Ausgang etwas zu früh?"
+            zonen: *id001
+            vorrat: Sätze der Geschichte
+            zone: "{n} {zone}, Sätze: {anzahl}"
+            platz: Platz {platz} von {von} im Spannungsaufbau
+            hoch: früher
+            runter: später
+            leer: noch leer
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Sätzen: {karte}"
+            falschZone: "Dieser Satz passt nicht zu „{gewaehlt}“: „{abschnitt}“ {grund}"
+            falschFolge: Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Was muss vor diesem Satz passiert sein? „{abschnitt}“
+            leereZone: "{zone} ist noch leer. {frage}"
+            einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
+            unbeantwortet: Wähle eine Fassung. Dann kannst du prüfen.
+            gruende: *id002
+            deineKurve: "So sieht deine Kurve aus:"
+            deineKurveText: "Jeder Punkt ist ein Satz von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+            fassungA: Fassung A
+            fassungB: Fassung B
+            waehle: "{fassung} verrät zu früh"
+            falschVergleich: "Such in beiden Fassungen diesen Satz: „{satz}“ Was steht direkt danach? Ist die Gefahr da schon vorbei?"
+        examples:
+          accepted:
+            - seed: 1
+              answer: b
+          rejected:
+            - seed: 1
+              answer: a
+      - type: vue-component
+        id: fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen:
+            data: schreibformen
+          anzahl: 4
+          texte:
+            aufgabe: Du willst eine Geschichte schreiben. An welcher Station tust du was?
+            anlass: Anlass
+            adressat: Für wen
+            schreibform: Textart
+            stationen:
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
+            vorrat: Schritte
+            station: "Station {nr} {name}, Schritte: {n}"
+            leer: noch leer
+            gelegt: "Liegt jetzt an Station {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Schritten: {karte}"
+            falsch:
+              "„{karte}“ passt nicht zu „{gewaehltName}“. Dort fragst du: {gewaehltFrage} Wann tust du diesen Schritt
+              wirklich?"
+            unbeantwortet: Leg jeden Schritt an eine Station. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                einleitung: 3
+                wer: 1
+                hp: 2
+                vorlesen: 4
+          rejected:
+            - seed: 1
+              answer:
+                einleitung: 1
+                wer: 1
+                hp: 2
+                vorlesen: 4
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
+      - type: vue-component
+        id: stichworte
+        component: Erzaehlkurve
+        props:
+          modus: planen
+          plaene:
+            data: plaene-aufbau
+          texte:
+            aufgabe: "{titel}"
+            zonen: *id001
+            vorrat: Stichworte
+            zone: "{n} {zone}, Stichworte: {anzahl}"
+            platz: Platz {platz} von {von} im Spannungsaufbau
+            hoch: früher
+            runter: später
+            leer: noch leer
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Stichworten: {karte}"
+            falschZone: "Dieser Satz passt nicht zu „{gewaehlt}“: „{abschnitt}“ {grund}"
+            falschFolge: Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Was muss vor diesem Satz passiert sein? „{abschnitt}“
+            leereZone: "{zone} ist noch leer. {frage}"
+            einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
+            unbeantwortet: Leg jedes Stichwort in eines der vier Felder. Dann kannst du prüfen.
+            gruende: *id002
+            deineKurve: "So sieht deine Kurve aus:"
+            deineKurveText: "Jeder Punkt ist ein Stichwort von dir: flach {e}, steigend {s}, oben {h}, fallend {z}."
+            passtHoehepunkt: "Frag dich: Passt dein Höhepunkt zum spannendsten Stichwort?"
+            muster: "Eine mögliche Lösung (andere sind auch richtig):"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                zonen:
+                  Opas Geburtstag: einleitung
+                  Torte fehlt: spannungsaufbau
+                  Gäste klingeln: spannungsaufbau
+                  Spur aus Sahne bis zur Hundehütte: hoehepunkt
+                  Kekse statt Torte: schluss
+                folge:
+                  - Torte fehlt
+                  - Gäste klingeln
+          rejected:
+            - seed: 1
+              answer:
+                zonen:
+                  Kekse statt Torte: hoehepunkt
+                  Torte fehlt: hoehepunkt
+                  Spur aus Sahne bis zur Hundehütte: hoehepunkt
+                  Gäste klingeln: hoehepunkt
+                  Opas Geburtstag: hoehepunkt
+                folge: []
+      - type: open-task
+        id: eigener-plan
+        task: |
+          Denk dir eine eigene Geschichte aus, die bei dir zu Hause, in der Schule oder an einem erfundenen Ort spielt. Schreib zu jedem der vier Teile Stichworte: Das ist dein Schreibplan.
+        points:
+          - text: Jeder der vier Teile hat mindestens ein Stichwort.
+            source: /aufbau/kurve-pruefen/#regel
+          - text: Im Spannungsaufbau wird das Problem größer.
+            source: /aufbau/kurve-pruefen/#regel
+          - text: Beim Höhepunkt entscheidet sich, wie es ausgeht.
+            source: /aufbau/kurve-pruefen/#regel
+          - text: Vor dem Höhepunkt steht noch nicht, wie es ausgeht.
+            source: /aufbau/kurve-pruefen/#regel
+        solution: |
+          *Eine Möglichkeit:*
+
+          - **Einleitung:** Sportfest, ich, Staffellauf
+          - **Spannungsaufbau:** Schnürsenkel offen, Gegner zieht vorbei
+          - **Höhepunkt:** Schuh verloren, auf Socken ins Ziel gesprintet
+          - **Schluss:** Urkunde, grüne Socke
+      - type: text
+        text: |
+          Heb deinen Plan auf. Du kannst später daraus eine ganze Geschichte schreiben.

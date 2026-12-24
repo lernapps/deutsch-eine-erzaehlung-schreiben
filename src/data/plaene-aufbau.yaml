@@ -1,0 +1,45 @@
+- id: wanderung
+  auftrag: Plane eine Geschichte von einer Nachtwanderung. Leg die Stichworte auf die Kurve.
+  frei: true
+  woerter:
+    - Klasse am Waldrand
+    - Taschenlampe geht aus
+    - Knacken im Gebüsch
+    - Licht auf die Gestalt
+    - heißer Kakao
+  muster:
+    - einleitung
+    - spannungsaufbau
+    - spannungsaufbau
+    - hoehepunkt
+    - schluss
+- id: geburtstag
+  auftrag: Plane eine Geschichte von einem Geburtstag. Leg die Stichworte auf die Kurve.
+  frei: true
+  woerter:
+    - Opas Geburtstag
+    - Torte fehlt
+    - Gäste klingeln
+    - Spur aus Sahne bis zur Hundehütte
+    - Kekse statt Torte
+  muster:
+    - einleitung
+    - spannungsaufbau
+    - spannungsaufbau
+    - hoehepunkt
+    - schluss
+- id: schiff
+  auftrag: Plane eine Geschichte von einer Bootsfahrt. Leg die Stichworte auf die Kurve.
+  frei: true
+  woerter:
+    - See am Morgen
+    - Ruder fällt ins Wasser
+    - dunkle Wolken
+    - mit dem Hut ans Ufer gepaddelt
+    - trockene Socken
+  muster:
+    - einleitung
+    - spannungsaufbau
+    - spannungsaufbau
+    - hoehepunkt
+    - schluss

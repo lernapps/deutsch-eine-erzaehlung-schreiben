@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: deutsch-eine-erzaehlung-schreiben, first version
@@ -184,9 +184,10 @@ Je Seite (Einstieg, Wechsel, Lohn, Geschichte): Einstieg ist eine Aufgabe vor de
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel aufbau fertig: Wiederholung Schreibplan, Seite kurve-pruefen mit pruefen, vergleichen, Fahrplan, offener Aufgabe
+      Creator: Orchestrator: „Ja, die anderen Seiten folgen diesem Muster.“ Ja auch zur Abweichung bei pruefen.
+- [x] Kapitel aufbau fertig: Wiederholung Schreibplan, Seite kurve-pruefen mit pruefen, vergleichen, Fahrplan, offener Aufgabe
 - [ ] Kapitel spannend: Wiederholung wörtliche Rede, Verbwahl, Spannungsmittel, Höhepunkt dehnen
 - [ ] Kapitel vorgaben: Reizwörter (freie Pläne), gezeichnete Bildfolge, Erzählkern
 - [ ] Kapitel nacherzaehlen: Der süße Brei, andere Sicht

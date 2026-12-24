@@ -1,0 +1,50 @@
+- id: erzaehlung
+  name: Erzählung
+  checkliste:
+    - Hat meine Geschichte Einleitung, Hauptteil mit Höhepunkt und Schluss?
+  auftraege:
+    - id: lesebuch
+      anlass: Die Klasse sammelt Geschichten für ein Lesebuch.
+      adressat: deine Mitschülerinnen und Mitschüler
+      schreibform: Erzählung, die unterhält
+  karten:
+    - id: wer
+      text: Ich überlege, wer meine Geschichte lesen wird.
+      stationen:
+        - 1
+    - id: wozu
+      text: Ich überlege, ob meine Geschichte zum Lachen oder zum Gruseln sein soll.
+      stationen:
+        - 1
+    - id: sammeln
+      text: Ich sammle Ideen in einer Mindmap.
+      stationen:
+        - 2
+    - id: verteilen
+      text: Ich verteile meine Stichworte auf die Erzählkurve.
+      stationen:
+        - 2
+    - id: hp
+      text: Ich lege in Stichworten fest, was beim Höhepunkt passiert.
+      stationen:
+        - 2
+    - id: saetze
+      text: Ich schreibe aus meinen Stichworten ganze Sätze.
+      stationen:
+        - 3
+    - id: einleitung
+      text: Ich schreibe die Einleitung als ersten Absatz.
+      stationen:
+        - 3
+    - id: pruefen
+      text: Ich prüfe meinen fertigen Text mit der Checkliste.
+      stationen:
+        - 4
+    - id: verbessern
+      text: Ich ersetze in meinem Text ein blasses Verb durch ein treffendes.
+      stationen:
+        - 4
+    - id: vorlesen
+      text: Ich lese den fertigen Text laut und verbessere holprige Sätze.
+      stationen:
+        - 4
