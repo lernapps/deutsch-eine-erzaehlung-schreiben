@@ -21,6 +21,32 @@
       "competencies": [
         "erzaehlung-aufbauen"
       ]
+    },
+    {
+      "path": "spannend/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/woertliche-rede-zeichensetzen"
+    },
+    {
+      "path": "spannend/treffende-verben/",
+      "title": "Treffende Verben",
+      "competencies": [
+        "spannend-erzaehlen"
+      ]
+    },
+    {
+      "path": "spannend/spannungsmittel/",
+      "title": "Spannungsmittel",
+      "competencies": [
+        "spannend-erzaehlen"
+      ]
+    },
+    {
+      "path": "spannend/hoehepunkt-dehnen/",
+      "title": "Den Höhepunkt dehnen",
+      "competencies": [
+        "spannend-erzaehlen"
+      ]
     }
   ]
 }
