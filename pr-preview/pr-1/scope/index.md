@@ -61,6 +61,20 @@ Das Märchen „Der süße Brei“ (Brüder Grimm) nacherzählen: die wichtigen 
 
 Aus der Sicht einer Figur nacherzählen: in der Ich-Form, mit dem, was die Figur sieht, hört, denkt und fühlt. Die Figur weiß nicht, was sie nicht erlebt hat oder was in anderen vorgeht. Die Handlung der Vorlage bleibt.
 
+## Fortsetzen und umschreiben
+
+### Das brauchst du hier
+
+Wiederholung: Eine Figur hat Eigenschaften (dauerhaft) und Gefühle (für den Augenblick); beide erkennt man an ihrem Verhalten und kann sie mit einer Textstelle belegen.
+
+### Leerstellen füllen
+
+Eine Leerstelle ist etwas, das eine Geschichte nicht erzählt, zum Beispiel was eine Figur denkt oder was zwischen zwei Augenblicken geschah. Man füllt sie so, dass nichts dem Text widerspricht.
+
+### Weiterschreiben und umschreiben
+
+Eine Geschichte fortsetzen: Die Fortsetzung passt zu den Eigenschaften und Wünschen der Figuren und zu dem, was vorher geschah. Sie widerspricht nichts. Umschreiben: Dieselbe Geschichte aus der Sicht einer anderen Figur erzählen.
+
 ## Gehört nicht dazu
 
 - die Zeichensetzung bei wörtlicher Rede als eigener Lernstoff (nur wiederholt)

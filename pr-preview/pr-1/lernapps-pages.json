@@ -75,6 +75,25 @@
       "competencies": [
         "nacherzaehlen"
       ]
+    },
+    {
+      "path": "fortsetzen/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/figuren-untersuchen"
+    },
+    {
+      "path": "fortsetzen/leerstellen/",
+      "title": "Leerstellen füllen",
+      "competencies": [
+        "fortsetzen-und-umschreiben"
+      ]
+    },
+    {
+      "path": "fortsetzen/weiterschreiben/",
+      "title": "Weiterschreiben und umschreiben",
+      "competencies": [
+        "fortsetzen-und-umschreiben"
+      ]
     }
   ]
 }
