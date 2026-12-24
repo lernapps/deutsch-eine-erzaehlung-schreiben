@@ -113,14 +113,14 @@ blocks:
         explanation: Wörtliche Rede und kleine Handlungen machen aus einem Bericht eine Szene.
       - type: single-choice
         id: rede
-        text: Am Höhepunkt ruft jemand etwas. Welcher Satz mit eingeschobenem Begleitsatz ist richtig?
+        text: Am Höhepunkt ruft jemand etwas. In welchem Satz steht der Begleitsatz in der Mitte, und alle Zeichen stimmen?
         options:
           - text: „Halt, rief Sara, die Brücke ist morsch!“
             correct: false
             info: Hier steht der Begleitsatz mit in den Anführungszeichen. Schließ die Rede vor ihm und öffne sie danach wieder.
           - text: „Halt“, rief Sara, „die Brücke ist morsch!“
             correct: true
-            info: Die Rede ist zweimal eingeschlossen, der Begleitsatz steht zwischen zwei Kommas.
+            info: Beide Teile der Rede haben eigene Anführungszeichen, der Begleitsatz steht zwischen zwei Kommas.
           - text: „Halt“ rief Sara „die Brücke ist morsch!“
             correct: false
             info: Vor und nach dem Begleitsatz fehlen die Kommas.

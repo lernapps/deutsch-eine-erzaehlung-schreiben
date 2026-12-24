@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          So steht es im Märchen über die **Mutter**. Danach erzählt sie selbst und sagt „ich“.
+          So steht es im Märchen über die **Mutter**. Erzählt sie selbst davon, sagt sie „ich“.
       - type: quote
         text:
           "Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst

@@ -97,10 +97,10 @@ blocks:
         id: fortsetzung-ordnen
         text: Tom erzählt, was unten geschah. Bring seine Sätze in die richtige Reihenfolge.
         items:
-          - Ich kletterte die Sprossen hinunter, nur ganz kurz, dachte ich.
-          - Unten rutschte ich aus, und meine Füße fanden die Leiter nicht mehr.
-          - Ich tastete im Dunkeln umher und stieß gegen Blech, dass es klapperte.
-          - Da fiel von oben Licht auf mich, und ich hörte Pia meinen Namen rufen.
+          - Ich stieg die Leiter hinunter.
+          - Unten rutschte ich aus.
+          - Im Dunkeln stieß ich gegen Blech.
+          - Da rief oben Pia mit der Lampe.
         hint: "Frag bei jedem Satz: Wo ist Tom gerade, und was muss vorher geschehen sein?"
         explanation: "Hinunter, ausrutschen, im Dunkeln suchen, gefunden werden: So wächst die Spannung und löst sich."
       - type: single-choice
@@ -172,7 +172,7 @@ blocks:
       - type: open-task
         id: eigene-geschichte
         task: |
-          Zum Abschluss: Hol deinen Plan von der Seite „Die Kurve prüfen“ (oder plane neu) und schreib daraus deine ganze Geschichte. Überarbeite sie danach mit den Fragen 1 bis 3.
+          Zum Abschluss: Nimm den eigenen Plan, den du auf der Seite „Die Kurve prüfen“ unter „Jetzt du“ gemacht hast, oder mach einen neuen in Stichworten. Schreib daraus deine ganze Geschichte. Überarbeite sie danach mit den Fragen 1 bis 3.
         points:
           - text: Die Geschichte hat Einleitung, Hauptteil mit Höhepunkt und Schluss.
             source: /aufbau/erzaehlkurve/#regel

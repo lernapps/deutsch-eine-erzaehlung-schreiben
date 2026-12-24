@@ -4,3 +4,10 @@ summary: Aus Reizwörtern, Bildern und einem Erzählkern wird deine Geschichte.
 pages:
   - reizwoerter
   - bilder-und-kern
+selfAssessment:
+  pages:
+    - exercises:
+        - /vorgaben/reizwoerter/#tragend
+        - /vorgaben/reizwoerter/#traegt-nicht
+        - /vorgaben/bilder-und-kern/#bilder-ordnen
+        - /vorgaben/bilder-und-kern/#dazwischen

@@ -166,7 +166,9 @@ blocks:
           - text: Das Mädchen bekam den Topf. Die Mutter kochte allein, und die Nachbarn halfen ihr, den Topf anzuhalten.
             correct: false
             info: Die Hilfe der Nachbarn ist erfunden und ändert die Handlung.
-          - text: Das Mädchen bekam im Wald den Topf. Die Mutter kochte allein, und Brei füllte die Stadt, bis das Kind „steh“ rief.
+          - text:
+              Das Mädchen bekam im Wald den Topf. Die Mutter kannte das Wort zum Aufhören nicht, und Brei füllte die Stadt, bis
+              das Kind „steh“ rief.
             correct: true
             info: Reihenfolge und Ereignisse stimmen, die Wörter sind eigene.
           - text: Das Mädchen ging in den Wald und traf eine alte Frau. Die beiden redeten lange über das Wetter und die Bäume.
