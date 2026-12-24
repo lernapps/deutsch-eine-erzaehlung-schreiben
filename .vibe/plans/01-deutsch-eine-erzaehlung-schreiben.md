@@ -190,7 +190,7 @@ Je Seite (Einstieg, Wechsel, Lohn, Geschichte): Einstieg ist eine Aufgabe vor de
 - [x] Kapitel aufbau fertig: Wiederholung Schreibplan, Seite kurve-pruefen mit pruefen, vergleichen, Fahrplan, offener Aufgabe
 - [x] Kapitel spannend: Wiederholung wörtliche Rede, Verbwahl, Spannungsmittel, Höhepunkt dehnen
 - [x] Kapitel vorgaben: Reizwörter (freie Pläne), gezeichnete Bildfolge, Erzählkern
-- [ ] Kapitel nacherzaehlen: Der süße Brei, andere Sicht
+- [x] Kapitel nacherzaehlen: Der süße Brei, andere Sicht
 - [ ] Kapitel fortsetzen: Wiederholung Figuren, Leerstellen, Weiterschreiben
 - [ ] Test über alle Aufgaben: Lösungsposition verteilt, gleich viele Optionen, Generator lehnt nichts Richtiges ab
 - [ ] Prüfer (Kind, Fach), dann Fable-Prüfer; Funde beheben; Prüfer noch einmal über geänderte Seiten

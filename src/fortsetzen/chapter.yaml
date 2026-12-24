@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fortsetzen und umschreiben
+summary: Lücken füllen, Geschichten weiterschreiben und neu erzählen.
+pages:
+  - das-brauchst-du
+  - leerstellen
+  - weiterschreiben

@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Leerstellen füllen
+description: Finden, was eine Geschichte nicht erzählt, und es passend ergänzen.
+competencies:
+  - fortsetzen-und-umschreiben
+scope: |
+  Eine Leerstelle ist etwas, das eine Geschichte nicht erzählt, zum Beispiel was eine Figur denkt oder was zwischen zwei Augenblicken geschah. Man füllt sie so, dass nichts dem Text widerspricht.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was fehlt hier?
+    blocks:
+      - type: quote
+        text: |
+          **Die Schachtel.** Ben und Aylin wollten sich um drei am Brunnen treffen, um zusammen für den Vorlesewettbewerb zu üben. Aylin wartete bis fünf. Am nächsten Morgen legte Ben wortlos eine kleine Schachtel auf ihren Tisch und ging schnell an seinen Platz. Bis zur großen Pause sah er nicht ein einziges Mal zu ihr hinüber.
+        origin:
+          author: Für diese App geschrieben
+          year: 2026
+        source: Eigener Text, für diese App geschrieben
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: luecke
+        text: Was erzählt die Geschichte nicht?
+        options:
+          - text: Wo sich die beiden treffen wollten.
+            correct: false
+            info: "Das steht da: am Brunnen."
+          - text: Wie lange Aylin gewartet hat.
+            correct: false
+            info: "Auch das steht da: bis fünf."
+          - text: Warum Ben nicht zum Brunnen kam.
+            correct: true
+            info: Den Grund musst du dir selbst denken.
+          - text: Wofür die beiden üben wollten.
+            correct: false
+            info: Für den Vorlesewettbewerb.
+        explanation: Was nicht erzählt wird und trotzdem wichtig ist, nennt man eine Leerstelle.
+  - type: section
+    id: regel
+    title: Die Lücke füllen
+    blocks:
+      - type: text
+        text: |
+          Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, aber:
+
+          - Deine Ergänzung **widerspricht dem Text nicht**.
+          - Sie passt zu dem, wie die Figur **handelt**.
+          - Du weißt, was im Text steht und was du nur **vermutest**.
+      - type: definition
+        term: Leerstelle
+        explanation: Etwas, das eine Geschichte nicht erzählt und das du selbst ergänzen kannst.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: sicher
+        text: Was steht sicher im Text? Es können mehrere Antworten stimmen.
+        options:
+          - text: Aylin hat zwei Stunden lang gewartet.
+            correct: true
+            info: Von drei bis fünf sind es zwei Stunden.
+          - text: Ben hat das Treffen mit Absicht vergessen.
+            correct: false
+            info: Warum er fehlte, steht nirgends.
+          - text: Ben hat etwas auf Aylins Tisch gelegt.
+            correct: true
+            info: Die kleine Schachtel.
+          - text: In der Schachtel liegt eine Entschuldigung.
+            correct: false
+            info: Der Inhalt wird nicht verraten.
+        explanation: Alles andere ist Vermutung. Vermutungen sind erlaubt, wenn sie zum Text passen.
+      - type: single-choice
+        id: gedanken
+        text: Ben geht zu seinem Platz. Welcher Gedanke passt am besten zu seinem Verhalten?
+        options:
+          - text: „Wie toll, dass Aylin gestern gar nicht gemerkt hat, dass ich fehlte.“
+            correct: false
+            info: Sie hat bis fünf gewartet, und er bringt ihr etwas. Er weiß, dass es aufgefallen ist.
+          - text: „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“
+            correct: true
+            info: "Er sagt nichts, geht schnell und sieht weg: Er ist unsicher."
+          - text: „Jetzt erzähle ich allen laut, was in der Schachtel ist.“
+            correct: false
+            info: Er legt sie wortlos hin. Er will keine Aufmerksamkeit.
+          - text: „Ich habe noch nie etwas von Aylin gehört. Wer ist das überhaupt?“
+            correct: false
+            info: Die beiden waren verabredet. Er kennt sie.
+        explanation: Was eine Figur denkt, muss zu dem passen, was sie tut.
+      - type: matching
+        id: gedanken-augenblick
+        text: Auch die Gedanken sind Leerstellen. Welcher Gedanke passt zu welchem Augenblick?
+        pairs:
+          - left: Aylin steht um kurz nach drei am Brunnen.
+            right: „Er kommt bestimmt gleich.“
+          - left: Aylin geht um fünf nach Hause.
+            right: „Jetzt reicht es mir aber.“
+          - left: Ben steht morgens mit der Schachtel vor der Klassentür.
+            right: „Wie fange ich bloß an?“
+          - left: Aylin entdeckt die Schachtel auf ihrem Tisch.
+            right: „Was soll das denn sein?“
+        explanation: Ein passender Gedanke ergibt sich aus dem, was die Figur in diesem Augenblick erlebt.
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: luecke-schreiben
+        task: |
+          Was ist in der Schachtel, und was geschah, bevor Ben sie mitbrachte? Schreib vier bis sechs Sätze.
+        points:
+          - text: Deine Ergänzung widerspricht keinem Satz der Geschichte.
+            source: /fortsetzen/leerstellen/#regel
+          - text: Sie passt zu Bens Verhalten am Morgen.
+            source: /fortsetzen/leerstellen/#regel
+          - text: Man erfährt, warum er nicht am Brunnen war.
+            source: /fortsetzen/leerstellen/#regel
+          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
+            kind: form
+        solution: |
+          *Eine Möglichkeit:* Ben hatte am Nachmittag seine Oma ins Krankenhaus begleitet und das Treffen völlig vergessen. Abends fiel es ihm ein. Weil er sich schämte, bastelte er aus Pappe ein kleines Lesezeichen und schrieb darauf: „Morgen um drei? Diesmal komme ich.“
