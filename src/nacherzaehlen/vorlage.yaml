@@ -19,6 +19,7 @@ blocks:
           Lies das Märchen der Brüder Grimm. Die Schreibweise ist an heute angepasst, Wörter und Sätze sind unverändert.
 
           *fromm:* gläubig und gut. *Jammer:* Not. *da steht es:* da hört es auf. *ledig:* frei von etwas. *Auf eine Zeit:* einmal. *wollts:* wollte es.
+      # reading-text
       - type: quote
         text: |
           **Der süße Brei.** Es war einmal ein armes frommes Mädchen, das lebte mit seiner Mutter allein, und sie hatten nichts mehr zu essen. Da ging das Kind hinaus in den Wald, und begegnete ihm da eine alte Frau, die wusste seinen Jammer schon und schenkte ihm ein Töpfchen, zu dem sollt es sagen: „Töpfchen, koche“, so kochte es guten süßen Hirsenbrei, und wenn es sagte: „Töpfchen, steh“, so hörte es wieder auf zu kochen.
@@ -41,14 +42,14 @@ blocks:
             info: "Die Vorlage sagt: Sie weiß das Wort nicht."
           - text: Der Topf ist zerbrochen und lässt sich nicht anhalten.
             correct: false
-            info: Er ist heil. Auf „Töpfchen, steh“ hört er sofort.
+            info: Er ist heil.
           - text: Die alte Frau hat der Familie den Topf wieder weggenommen.
             correct: false
             info: Die Frau kommt nach der Begegnung im Wald nicht mehr vor.
           - text: Das Mädchen hat ihn mit Absicht weiterkochen lassen.
             correct: false
             info: Das Mädchen ist fort, als die Mutter kocht.
-        explanation: Weil die Mutter das Wort nicht weiß, entsteht die Not.
+        explanation: So entsteht die Not.
   - type: section
     id: regel
     title: So erzählst du nach
@@ -175,7 +176,7 @@ blocks:
           - text: Das Mädchen ging in den Wald und traf eine alte Frau. Die beiden redeten lange über das Wetter und die Bäume.
             correct: false
             info: "Das Wichtigste fehlt: der Topf und die Not."
-        explanation: Eine Nacherzählung behält, was für die Handlung wichtig ist, in der richtigen Reihenfolge.
+        explanation: Wichtiges bleibt, in der richtigen Reihenfolge.
       - type: single-choice
         id: vergangenheit
         text:

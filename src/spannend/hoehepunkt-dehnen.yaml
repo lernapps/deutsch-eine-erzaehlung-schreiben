@@ -48,6 +48,13 @@ blocks:
           Weg zum Bus bleibt langweilig.
 
           **Merke: Dehne den Augenblick, an dem sich alles entscheidet. Alles andere darf kurz sein.**
+      - type: figure
+        image: images/erzaehlkurve.svg
+        alt: "Die Erzählkurve: flach in der Einleitung, steigend im Spannungsaufbau, oben beim Höhepunkt, fallend im Schluss."
+        caption: Gedehnt wird dort, wo die Kurve am höchsten ist.
+        source: eigene Zeichnung
+        author: lernapps
+        licence: CC-BY-4.0
   - type: section
     id: uebung
     title: Übung

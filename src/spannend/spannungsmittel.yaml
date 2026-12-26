@@ -64,24 +64,24 @@ blocks:
           - left: Licht aus. Tür zu. Niemand da.
             right: kurze Sätze
         hint: "Frag bei jedem Satz: Was genau bekommt der Leser mit, und wie ist der Satz gebaut?"
-        explanation: Diese drei Werkzeuge helfen, die Antwort hinauszuschieben.
+        explanation: Alle drei halten die Frage offen.
       - type: single-choice
         id: andeuten
         text: Vier Sätze aus einer Geschichte mit einer Dose. Welcher deutet nur an, was noch kommt?
         options:
           - text: Ich hob den Deckel erst nur einen winzigen Spalt und sah noch einmal zur Tür.
             correct: false
-            info: Hier passiert das Öffnen schon, nur langsam. Das schiebt die Antwort hinaus.
+            info: "Das Öffnen läuft schon: Es wird verzögert."
           - text: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen.
             correct: true
-            info: Es wird nur halb verraten, dass etwas Unangenehmes kommt. Was, bleibt offen.
+            info: "Halb verraten: Etwas Unangenehmes kommt."
           - text: In der Dose lag ein Frosch, der mich mit großen Augen anstarrte.
             correct: false
             info: Damit ist die Frage beantwortet.
           - text: Die Dose stand wie immer im Schrank neben den Tellern.
             correct: false
             info: Dieser Satz stellt keine Frage.
-        explanation: Andeuten stellt früh eine Frage, Verzögern schiebt die Antwort kurz vor dem Höhepunkt hinaus.
+        explanation: Andeuten fragt früh, Verzögern schiebt hinaus.
       - type: single-choice
         id: wirkung
         text: „Die Kiste wackelte. Ein Mal. Zwei Mal. Dann nichts.“ Was bewirken die kurzen Sätze?
@@ -117,11 +117,14 @@ blocks:
             info: Jeder Satz bringt dich näher heran, aber das Ergebnis fehlt noch.
         explanation: "Verzögern heißt: kurz vor der Auflösung kleine Schritte erzählen, ohne sie zu verraten."
       # reading-text
-      - type: text
+      - type: quote
         text: |
-          Eine ganze Geschichte:
-
           (1) Am Abend sollte ich nur schnell den Müll hinausbringen. (2) Später wünschte ich, ich hätte bis morgen gewartet. (3) In der Tonne rumpelte es. (4) Ich fasste den Deckel, ließ wieder los, sah mich um und fasste noch einmal zu. (5) Deckel auf. Zwei Augen. Ein Fauchen. (6) Es war der dicke Waschbär aus Nachbars Garten.
+        origin:
+          author: Für diese App geschrieben
+          year: 2026
+        source: Eigener Text, für diese App geschrieben
+        licence: CC-BY-4.0
       - type: single-choice
         id: satz-vier
         text: Was passiert an Stelle 4 mit der Frage, was in der Tonne ist?
@@ -137,25 +140,17 @@ blocks:
             info: Die Antwort kommt erst an Stelle 6.
           - text: Sie wird durch eine neue Frage ersetzt.
             correct: false
-            info: An Stelle 4 geht es weiter um dieselbe Tonne.
+            info: Es geht um dieselbe Tonne.
         explanation: Die Verzögerung steht kurz vor der Auflösung.
-      - type: single-choice
-        id: wo-kurz
-        text: An Stelle 5 werden die Sätze plötzlich ganz kurz. In welchem Teil der Kurve sind wir?
-        options:
-          - text: in der Einleitung
-            correct: false
-            info: "Die Einleitung ist Stelle 1: ruhig und ohne Problem."
-          - text: am Anfang des Spannungsaufbaus
-            correct: false
-            info: Er beginnt beim Rumpeln an Stelle 3.
-          - text: am Höhepunkt
-            correct: true
-            info: Der Deckel geht auf, jetzt entscheidet sich, was in der Tonne ist.
-          - text: im Schluss
-            correct: false
-            info: "Der Schluss ist Stelle 6: Die Spannung löst sich."
-        explanation: Kurze Sätze setzt du dort ein, wo es am spannendsten ist.
+      - type: ordering
+        id: spannung-ordnen
+        text: Bring die Sätze so in Reihenfolge, dass die Antwort erst ganz am Ende kommt.
+        items:
+          - Ich wollte nur schnell mein Rad aus dem Keller holen.
+          - Auf der Treppe hörte ich unten ein Scheppern.
+          - Meine Hand ging zum Lichtschalter und zuckte wieder zurück.
+          - Licht an. Zwischen den Eimern saß unser Kater.
+        explanation: Ruhe, Frage, Zögern, Antwort.
   - type: section
     id: dein-text
     title: Jetzt du
