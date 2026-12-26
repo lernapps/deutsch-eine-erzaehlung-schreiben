@@ -44,7 +44,7 @@ Kinder verstehen auf jeder Seite, wozu sie da ist und wie ihre Teile zusammenhä
 
 **Didaktik und Umfang:** Bausteine, Seiten, Komponenten und Stoff bleiben. Roter Faden der App: Die Klasse sammelt Geschichten für ein Lesebuch (steht schon auf der ersten Wiederholung); Mitschüler schicken Entwürfe, du hilfst. So verlangt jede offene Aufgabe Urteil und Überarbeiten, nicht den Fall davor mit neuem Wort.
 
-**Fable-Prüfung:** 5 schwere Funde (Checklisten ließen gute Antworten durchfallen oder passten nicht zur Musterlösung), 13 mittlere (Einstiege und erste Absätze verrieten den Fund, Überlappung bei „Pia ist vorsichtig/gründlich“), kleine. Behoben. Offen: die oben genannten zwei; `reiz-legen` prüft nur den einen Höhepunkt (Komponente unverändert, nur Wörter angepasst).
+**Fable-Prüfung:** 5 schwere Funde (Checklisten ließen gute Antworten durchfallen oder passten nicht zur Musterlösung), 13 mittlere (Einstiege und erste Absätze verrieten den Fund, Überlappung bei „Pia ist vorsichtig/gründlich“), kleine. Behoben, Rollen und „buk“ nach Rückmeldung des Orchestrators; `reiz-legen` prüft nur den einen Höhepunkt (Komponente unverändert, nur Wörter angepasst).
 
 ## Explore
 
@@ -169,16 +169,17 @@ page, which a link. -->
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Orchestrator (Creator: merge, wenn es für Dich schlüssig ist): Gemergt (PR #3).
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Katalogeintrag unverändert) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Als kleiner PR nach main statt direktem Push (Auftrag)) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: Katalogeintrag unverändert) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -190,14 +191,16 @@ page, which a link. -->
 
 ### Phases reached
 
-Code abgeschlossen, Vorschau-PR 3 offen; Veröffentlichen (Merge) macht der Orchestrator.
+Commit; Vorschau geprüft, PR 3 gemergt und veröffentlicht, Seite unter lernapps.net bestätigt.
 
 ### Creator turns after the plan
 
-Keine. Der Orchestrator antwortete einmal (Ja zu Recherche und Plan).
+Keine direkten. Über den Orchestrator: Ja zu Recherche und Plan; zwei Nachbesserungen (Rollen der Figuren, „backte“); Merge und Auftrag für diese Rückschau.
 
 ### Where I had to guess
 
 - Branch `ueberarbeitung` (Auftrag) statt `increment/02-…`.
-- Lerner- und Fachprüfung lagen beim Fable-Prüfer (beides in seinem Auftrag).
-- Nicht geändert: Rollenmuster der Figurennamen und „buk“ (Fable, leicht).
+- Lerner- und Fachprüfung lagen beim Fable-Prüfer (beides in seinem Auftrag); Korrekturen danach nicht erneut geprüft.
+- Screenshots nur stichprobenweise angesehen.
+- Plan und Rückschau kommen als kleiner PR nach `main` statt als direkter Push.
+- Offen: `reiz-legen` prüft nur den einen Höhepunkt (vom Orchestrator akzeptiert).
