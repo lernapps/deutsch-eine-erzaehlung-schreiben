@@ -6,6 +6,10 @@ competencies:
 scope: |
   Eine Leerstelle ist etwas, das eine Geschichte nicht erzählt, zum Beispiel was eine Figur denkt oder was zwischen zwei Augenblicken geschah. Man füllt sie so, dass nichts dem Text widerspricht.
 blocks:
+  - type: text
+    text: |
+      Aus einer anderen Sicht hast du gemerkt: Jede Figur kennt nur einen Teil. Manches erzählt eine Geschichte sogar gar nicht.
+      So geht es dir, wenn jemand nicht zur Verabredung kommt und du dir selbst Gründe ausmalst, manchmal die falschen.
   - type: section
     id: einstieg
     title: Was fehlt hier?
@@ -41,13 +45,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, aber:
+          Warum Ben nicht kam, steht nirgends. Diese Lücke heißt **Leerstelle**, und du darfst sie füllen. Gut gefüllt ist sie,
+          wenn die Ergänzung keinem Satz widerspricht und zu dem passt, was die Figur tut. „Ben musste mit seiner Oma zum Arzt“
+          passt. „Ben saß um drei am Brunnen“ passt nicht, denn dann hätte Aylin ihn gesehen. Außerdem hältst du auseinander,
+          was im Text steht und was du nur **vermutest**.
 
-          - Deine Ergänzung **widerspricht dem Text nicht**.
-          - Sie passt zu dem, wie die Figur **handelt**.
-          - Du weißt, was im Text steht und was du nur **vermutest**.
-
-          **Passt:** Ben musste mit seiner Oma zum Arzt. **So nicht:** Ben saß um drei am Brunnen. Dann hätte Aylin ihn gesehen.
+          **Merke: Eine Vermutung ist gut, wenn du eine Textstelle nennen kannst, zu der sie passt.**
       - type: definition
         term: Leerstelle
         explanation: Etwas, das eine Geschichte nicht erzählt und das du selbst ergänzen kannst.
@@ -85,7 +88,7 @@ blocks:
         id: gedanken
         text: Ben geht zu seinem Platz. Welcher Gedanke passt am besten zu seinem Verhalten?
         options:
-          - text: „Gleich erzähle ich ihr alles ganz laut vor der ganzen Klasse.“
+          - text: „Gleich erzähle ich es ihr. Ganz laut, vor der ganzen Klasse.“
             correct: false
             info: Er legt die Schachtel wortlos hin und sieht weg. Er will gerade nicht reden.
           - text: „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“
@@ -135,15 +138,35 @@ blocks:
       - type: open-task
         id: luecke-schreiben
         task: |
-          Was ist in der Schachtel, und was geschah, bevor Ben sie mitbrachte? Schreib vier bis sechs Sätze.
+          Du hast die Geschichte gelesen. Aylins Freundin Lea schreibt eine Nachricht. Antworte Lea: Was steht wirklich im Text, was
+          vermutet sie nur? Schreib dann in zwei bis drei Sätzen, was am Nachmittag passiert sein kann.
+        material:
+          - type: quote
+            text: |
+              **Die Schachtel.** Ben und Aylin wollten sich um drei am Brunnen treffen, um zusammen für den Vorlesewettbewerb zu üben. Aylin war pünktlich da und wartete bis fünf. Am nächsten Morgen legte Ben wortlos eine kleine Schachtel auf ihren Tisch und ging schnell an seinen Platz. Bis zur großen Pause sah er nicht ein einziges Mal zu ihr hinüber.
+            origin:
+              author: Für diese App geschrieben
+              year: 2026
+            source: Eigener Text, für diese App geschrieben
+            licence: CC-BY-4.0
+
+          - type: text
+            text: |
+              **Lea:** „Ben hat dich versetzt, weil er dich nicht mag. Er hat dich den ganzen Vormittag nicht angeschaut. Wirf die
+              Schachtel weg!“
         points:
-          - text: Deine Ergänzung widerspricht keinem Satz der Geschichte.
+          - text: "Sicher ist: Ben kam nicht, legte wortlos eine Schachtel hin und sah weg. Dass er Aylin nicht mag, vermutet Lea nur."
             source: /fortsetzen/leerstellen/#regel
-          - text: Sie passt zu Bens Verhalten am Morgen.
+          - text: "Gegen Leas Vermutung nenne ich die Stelle „legte Ben wortlos eine kleine Schachtel auf ihren Tisch“: Wer jemanden nicht mag, bringt kaum etwas mit."
             source: /fortsetzen/leerstellen/#regel
-          - text: Man erfährt, warum er nicht am Brunnen war.
+          - text: "Ich erkläre sein Wegsehen anders (etwa: Er schämt sich) und nenne dazu eine Stelle aus dem Text."
             source: /fortsetzen/leerstellen/#regel
-          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
-            kind: form
+          - text: "Mein Nachmittag erklärt sein Fehlen, lässt Aylins Warten bis fünf wahr und steht als Vermutung da (etwa mit „vielleicht“)."
+            source: /fortsetzen/leerstellen/#regel
         solution: |
-          *Eine Möglichkeit:* Ben hatte am Nachmittag seine Oma ins Krankenhaus begleitet und das Treffen völlig vergessen. Abends fiel es ihm ein. Weil er sich schämte, bastelte er aus Pappe ein kleines Lesezeichen und schrieb darauf: „Heute um drei? Diesmal komme ich.“
+          *Eine Möglichkeit:* „Lea, dass er mich nicht mag, steht nirgends. Er hat mir wortlos eine Schachtel hingelegt, und wer
+          jemanden nicht mag, bringt ihm kaum etwas mit. Dass er schnell an seinen Platz ging und nicht hersah, heißt
+          vielleicht, dass er sich schämt.“
+
+          Vielleicht ist Ben am Nachmittag mit dem Rad gestürzt und musste mit seiner Mutter zum Arzt. Abends tat
+          es ihm leid, und er bastelte etwas für Aylin.

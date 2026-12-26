@@ -42,35 +42,35 @@
   dazu: "Die Schlafsäcke lagen schon bereit."
 - id: kuchen
   titel: "Der Kuchen für Opa"
-  namen: [Lea, Sofia, Ida]
+  namen: [Ali, Ben, Luca]
   zeiten: [Samstag, Sonntag, Donnerstag]
-  einleitung: "Am {zeit} wollte {name} in der Küche für ihren Opa einen Kuchen backen."
-  problem: "Doch das letzte Ei fiel ihr aus der Hand und zerplatzte auf dem Boden."
+  einleitung: "Am {zeit} wollte {name} in der Küche für seinen Opa einen Kuchen backen."
+  problem: "Doch das letzte Ei fiel ihm aus der Hand und zerplatzte auf dem Boden."
   steigerungen:
-    - "Zuerst klingelte sie bei der Nachbarin, aber die war nicht zu Hause."
-    - "Dann rannte sie zum Laden an der Ecke, aber der hatte gerade zugemacht."
+    - "Zuerst klingelte er bei der Nachbarin, aber die war nicht zu Hause."
+    - "Dann rannte er zum Laden an der Ecke, aber der hatte gerade zugemacht."
     - "Jetzt hörte {name} auch noch den Schlüssel in der Tür: Opa kam eine ganze Stunde zu früh."
   hoehepunkt: "{name} rührte blitzschnell Apfelmus statt Ei in den Teig, und tatsächlich kam ein wunderbar goldgelber Kuchen aus dem Ofen."
-  schluss: "Am Nachmittag saß {name} mit Opa am Küchentisch, und er nahm sich sogar zwei Stücke."
+  schluss: "Am Nachmittag saß {name} mit Opa am Küchentisch, und Opa nahm sich sogar zwei Stücke."
   dazu: "Mehl und Zucker standen schon auf dem Tisch."
 - id: vulkan
   titel: "{name} und der Vulkan"
-  namen: [Ali, Ben, Luca]
+  namen: [Lea, Sofia, Ida]
   zeiten: [Montag, Dienstag, Freitag]
-  einleitung: "Am {zeit} sollte {name} in der Schule sein selbst gebasteltes Vulkanmodell zeigen."
-  problem: "Auf dem Schulweg merkte er, dass der Vulkan an einer Seite eingedrückt war."
+  einleitung: "Am {zeit} sollte {name} in der Schule ihr selbst gebasteltes Vulkanmodell zeigen."
+  problem: "Auf dem Schulweg merkte sie, dass der Vulkan an einer Seite eingedrückt war."
   steigerungen:
-    - "Zuerst versuchte er, die Stelle unterwegs mit Kaugummi zu flicken, doch der hielt nicht."
-    - "Dann fing es auch noch an zu regnen, und die rote Farbe lief ihm über die Jacke."
-    - "Kaum stand er im Klassenzimmer, rief ihn die Lehrerin als Ersten auf."
-  hoehepunkt: "Als er vor der Klasse stand, holte {name} tief Luft und erklärte, so sehe ein Vulkan nach einem Ausbruch aus, und alle klatschten."
-  schluss: "Zu Hause erzählte er stolz, dass sein kaputter Vulkan der beste in der ganzen Klasse gewesen war."
-  dazu: "Er hatte eine Woche lang daran gebaut."
+    - "Zuerst versuchte sie, die Stelle unterwegs mit Kaugummi zu flicken, doch der hielt nicht."
+    - "Dann fing es auch noch an zu regnen, und die rote Farbe lief ihr über die Jacke."
+    - "Kaum stand sie im Klassenzimmer, rief die Lehrerin sie als Ersten auf."
+  hoehepunkt: "Als sie vor der Klasse stand, holte {name} tief Luft und erklärte, so sehe ein Vulkan nach einem Ausbruch aus, und alle klatschten."
+  schluss: "Zu Hause erzählte sie stolz, dass ihr kaputter Vulkan der beste in der ganzen Klasse gewesen war."
+  dazu: "Sie hatte eine Woche lang daran gebaut."
 - id: pfannkuchen
   titel: "Pfannkuchen im Sturm"
   namen: [Paula, Frieda, Greta]
   zeiten: [Mittwoch, Donnerstag, Sonntag]
-  einleitung: "An einem eiskalten {zeit} buk die Pinguindame {name} auf dem Leuchtturm Pfannkuchen."
+  einleitung: "An einem eiskalten {zeit} backte die Pinguindame {name} auf dem Leuchtturm Pfannkuchen."
   problem: "Da riss ein Sturmwind das Fenster auf."
   steigerungen:
     - "Zuerst segelte nur ein Pfannkuchen hinaus über den Hafen."
