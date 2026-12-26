@@ -6,6 +6,10 @@ competencies:
 scope: |
   Aus der Sicht einer Figur nacherzählen: in der Ich-Form, mit dem, was die Figur sieht, hört, denkt und fühlt. Die Figur weiß nicht, was sie nicht erlebt hat oder was in anderen vorgeht. Die Handlung der Vorlage bleibt.
 blocks:
+  - type: text
+    text: |
+      Beim Nacherzählen standest du außen und hast alles gesehen. Wie war es für jemanden mittendrin? Das kennst du von einem Streit:
+      Jede Person erzählt ihn anders, weil jede nur ihren Teil mitbekommen hat.
   - type: section
     id: einstieg
     title: Die Mutter erzählt
@@ -46,19 +50,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Wenn du aus der **Sicht einer Figur** erzählst, sagst du „ich“. Stell dir bei jedem Satz die Frage: **Kann die Figur das wissen?**
+          Die Mutter sagt „ich“ und erzählt nur, was sie selbst erlebt: Sie steht im Brei und weiß nicht weiter. Wenn du aus
+          der **Sicht einer Figur** erzählst, prüfst du darum jeden Satz mit einer Frage: **Kann die Figur das wissen?** Sie weiß,
+          was sie sieht, hört, denkt und fühlt. Was anderswo passiert oder was andere denken, weiß sie nicht. Vermuten darf sie
+          („Vielleicht ist meine Tochter noch im Wald“), aber behaupten darf sie es nicht. Die Handlung der Vorlage bleibt.
 
-          - Sie weiß, was sie sieht, hört und selbst denkt.
-          - Sie weiß nicht, was anderswo passiert oder was andere denken.
-          - Die Handlung der Vorlage bleibt gleich.
-
-          **So nicht** (Mutter): „Ich kochte Brei, während meine Tochter gerade am Waldrand umkehrte.“ Das kann sie nicht sehen.
-      - type: note
-        title: Vermuten ist erlaubt
-        blocks:
-          - type: text
-            text: |
-              Die Mutter kann sagen: „Vielleicht ist meine Tochter noch im Wald.“ Sie weiß es nicht, sie vermutet es.
+          **Merke: Nur was die Figur erleben oder vermuten kann.**
   - type: section
     id: uebung
     title: Übung
@@ -119,18 +116,25 @@ blocks:
       - type: open-task
         id: sicht-schreiben
         task: |
-          Erzähle aus der Sicht des **Mädchens**, wie es heimkommt und die Stadt voller Brei sieht. Schreib vier bis sechs Sätze in der Ich-Form.
+          Die Nachbarin steht vor der Tür und ruft: „Was war bei euch bloß los? Mein ganzer Flur klebt! Hat deine Tochter das
+          angestellt?“ Antworte als Mutter in vier bis sechs Sätzen.
+        material:
+          - type: quote
+            text: "Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht."
+            origin:
+              author: Brüder Grimm
+              work: Der süße Brei
+              year: 1857
+            source: Wikisource, Kinder- und Haus-Märchen Band 2, 1857, Seite 90, KHM 103
+            licence: gemeinfrei
         points:
-          - text: Du schreibst in der Ich-Form.
+          - text: Ich (die Mutter) sage, dass ich selbst „Töpfchen, koche“ gesagt habe und das Wort zum Aufhören nicht wusste.
             source: /nacherzaehlen/andere-sicht/#regel
-          - text: Alles, was du erzählst, kann das Mädchen wissen.
+          - text: Ich sage der Nachbarin, dass meine Tochter fort war und den Topf erst am Ende angehalten hat.
             source: /nacherzaehlen/andere-sicht/#regel
-          - text: Die Handlung passt zur Vorlage.
+          - text: Ich erzähle nichts, was die Mutter nicht wissen kann, etwa was das Mädchen draußen gedacht hat.
             source: /nacherzaehlen/andere-sicht/#regel
-          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
-            kind: form
         solution: |
-          *Eine Möglichkeit:* Schon von Weitem roch ich süßen Brei. Als ich um die Ecke bog, klebte er bis zu den Fenstern. „Mutter!“, rief ich und watete durch die Gasse. Vor unserer Tür rief ich: „Töpfchen, steh!“ Zum Glück hörte das Töpfchen sofort auf.
-      - type: text
-        text: |
-          Deine **Erzähl-Checkliste**, Frage 4: Halte ich die Reihenfolge der Vorlage ein, erzähle ich mit eigenen Worten, und weiß meine Erzählfigur nur, was sie wissen kann?
+          *Eine Möglichkeit:* „Ach, Nachbarin, das war ich! Ich habe ‚Töpfchen, koche‘ gesagt, und als ich satt war, wusste ich
+          das Wort zum Aufhören nicht. Der Brei stieg mir bis zu den Knöcheln, und ich konnte nichts tun. Meine Tochter war
+          unterwegs und hat damit nichts zu tun. Erst als sie heimkam und ‚Töpfchen, steh‘ rief, war Ruhe.“

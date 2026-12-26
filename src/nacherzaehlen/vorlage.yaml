@@ -6,6 +6,10 @@ competencies:
 scope: |
   Das Märchen „Der süße Brei“ (Brüder Grimm) nacherzählen: die wichtigen Ereignisse in der Reihenfolge der Vorlage, mit eigenen Worten, in der Vergangenheit, ohne Neues hinzuzuerfinden, das die Handlung ändert.
 blocks:
+  - type: text
+    text: |
+      Bisher hast du Geschichten selbst erfunden. Oft erzählst du aber eine weiter, die es schon gibt: den Film für jemanden, der
+      ihn verpasst hat, oder ein Märchen für ein jüngeres Kind. Wer zuhört, verlässt sich darauf, dass es so war.
   - type: section
     id: einstieg
     title: Die Vorlage
@@ -51,16 +55,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Beim **Nacherzählen** gibst du eine Geschichte weiter, die es schon gibt.
+          Du hast gerade gemerkt: Ohne das fehlende Wort versteht niemand die Not. Beim **Nacherzählen** gibst du eine
+          Geschichte weiter, die es schon gibt. Behalte, was für die Handlung wichtig ist, in der Reihenfolge der Vorlage, und
+          erfinde nichts, was die Handlung ändert. Nimm **eigene Worte**, und bleib in der Vergangenheit, auch wenn das Märchen
+          manchmal in die Gegenwart springt: Aus „da kocht es“ wird „da kochte es“. „Die Mutter kocht Brei, weil sie ein Fest
+          feiert“ wäre zweimal falsch: Vom Fest steht nichts da, und „kocht“ ist Gegenwart.
 
-          - Erzähle in der **Reihenfolge** der Vorlage.
-          - Lass nichts Wichtiges weg und erfinde nichts, was die Handlung ändert.
-          - Erzähle mit **eigenen Worten**, nicht abgeschrieben.
-          - Schreib in der Vergangenheit. Das Märchen springt manchmal in die Gegenwart („da kocht es“). Du bleibst bei „da kochte es“.
-
-          **Probe:** Steht das so in der Geschichte?
-
-          **So nicht:** „Die Mutter kocht Brei, weil sie ein Fest feiert.“ Vom Fest steht nichts da, und „kocht“ ist Gegenwart.
+          **Merke: Frag bei jedem Satz: Steht das so in der Geschichte?**
   - type: section
     id: uebung
     title: Übung
@@ -237,15 +238,25 @@ blocks:
       - type: open-task
         id: brei-nacherzaehlen
         task: |
-          Erzähle „Der süße Brei“ in fünf bis acht Sätzen nach. Schau dabei nicht in die Vorlage, nur danach zum Prüfen.
+          Nele hat das Märchen für ein jüngeres Kind aufgeschrieben, aber es stimmt nicht alles. Finde, was nicht zur Vorlage
+          passt, und schreib die Geschichte richtig in fünf bis acht Sätzen neu.
+        material:
+          - type: text
+            text: |
+              „Ein armes Mädchen bekommt von einer alten Frau ein Töpfchen, das süßen Brei kocht. Einmal kochte die Mutter Brei.
+              Als sie satt war, rief sie ‚Töpfchen, steh‘, aber der Topf war kaputt. Der Brei lief durch Haus und Straßen, bis
+              die Nachbarn einen großen Deckel darauf legten.“
         points:
-          - text: Die wichtigen Ereignisse stehen in der Reihenfolge der Vorlage.
+          - text: Im ersten Satz heißt es „bekam“, nicht „bekommt“, denn ich erzähle in der Vergangenheit.
             source: /nacherzaehlen/vorlage/#regel
-          - text: Nichts Wichtiges fehlt, nichts Neues ändert die Handlung.
+          - text: Der Topf ist nicht kaputt. Die Mutter weiß das Wort zum Aufhören nicht.
             source: /nacherzaehlen/vorlage/#regel
-          - text: Du erzählst mit eigenen Worten.
+          - text: Nicht die Nachbarn mit einem Deckel, sondern das Mädchen hält den Topf mit „Töpfchen, steh“ an.
             source: /nacherzaehlen/vorlage/#regel
-          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
-            kind: form
+          - text: Meine Fassung hat die Reihenfolge der Vorlage und meine eigenen Worte.
+            source: /nacherzaehlen/vorlage/#regel
         solution: |
-          *Eine Möglichkeit:* Ein Mädchen lebte mit seiner Mutter in großer Armut. Im Wald schenkte ihm eine alte Frau ein Töpfchen. Auf „Töpfchen, koche“ machte es Brei, auf „Töpfchen, steh“ hörte es auf. Einmal war das Mädchen fort, und die Mutter ließ den Topf kochen. Weil sie das Wort zum Anhalten nicht kannte, lief der Brei durch Haus und Straße. Erst als das Mädchen heimkam, hörte der Topf auf. Wer in die Stadt wollte, musste sich durchessen.
+          *Eine Möglichkeit:* Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen. Auf ein bestimmtes Wort kochte
+          es süßen Brei, auf ein anderes hörte es auf. Einmal war das Mädchen fort, und die Mutter ließ den Topf kochen. Weil sie
+          das zweite Wort nicht wusste, quoll der Brei durch Haus und Straßen. Erst als das Mädchen heimkam und „Töpfchen, steh“
+          rief, war Ruhe.

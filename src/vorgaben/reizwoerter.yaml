@@ -6,6 +6,11 @@ competencies:
 scope: |
   Bei einer Reizwortgeschichte müssen alle vorgegebenen Wörter vorkommen und die Handlung tragen. Ein Wort trägt die Geschichte, wenn ohne es etwas Wichtiges anders liefe. Die Geschichte hat genau einen Höhepunkt.
 blocks:
+  - type: text
+    text: |
+      Bisher kamen die Ideen von dir. In der Klassenarbeit oder beim Lesebuch gibt oft jemand anderes Dinge vor: „Erzähl eine
+      Geschichte mit diesen drei Wörtern.“ Wer sie nur irgendwo erwähnt, hat eine Geschichte, in der man sie auch weglassen
+      könnte.
   - type: section
     id: einstieg
     title: Drei Wörter
@@ -36,17 +41,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Bei einer **Reizwortgeschichte** bekommst du Wörter, die alle vorkommen müssen. So planst du:
+          In der guten Idee ist der Keller die Falle, der Hund findet die Rettung, und der Schlüssel öffnet die Tür. So
+          entsteht eine **Reizwortgeschichte**: Überleg zuerst, welches Wort am spannendsten ist, es passt oft zum Problem oder
+          Höhepunkt. Dann verbinde die Wörter durch eine Handlung, in der eines zum nächsten führt, und entscheide dich für
+          **einen** Höhepunkt. Ob ein Wort mitarbeitet, prüfst du mit der **Streichprobe**: Streich es in Gedanken. Läuft die
+          Geschichte ohne Änderung weiter, trägt das Wort noch nicht.
 
-          1. Überlege, welches Wort am spannendsten ist. Es passt oft zum Problem oder zum Höhepunkt.
-          2. Verbinde die Wörter durch eine Handlung: Eines führt zum nächsten.
-          3. Entscheide dich für **einen** Höhepunkt.
-      - type: note
-        title: Die Probe
-        blocks:
-          - type: text
-            text: |
-              Streich in Gedanken ein Wort. Geht die Geschichte ohne Änderung weiter? Dann trägt das Wort noch nicht.
+          **Merke: Jedes Wort muss etwas auslösen oder lösen.**
   - type: section
     id: uebung
     title: Übung
@@ -180,15 +181,29 @@ blocks:
       - type: open-task
         id: reiz-schreiben
         task: |
-          Schreib eine kurze Geschichte mit den Reizwörtern **Brücke**, **Trompete** und **Nebel**. Plane zuerst in Stichworten an der Erzählkurve.
+          Luca soll fürs Lesebuch eine Geschichte mit **Brücke**, **Trompete** und **Nebel** schreiben und zeigt dir den Plan.
+          Sag Luca, welches Wort noch nicht mitarbeitet und woran du das merkst. Ändere dann den Plan, und erzähle die
+          Höhepunkt-Stelle in drei bis fünf Sätzen.
+        material:
+          - type: text
+            text: |
+              **Einleitung:** Ich gehe mit meiner Trompete zur Brücke. **Spannungsaufbau:** Dichter Nebel, ich finde den Weg
+              nicht. **Höhepunkt:** Ich sehe die Laterne am anderen Ufer. **Schluss:** Zu Hause lege ich die Trompete auf den
+              Tisch.
         points:
-          - text: Alle drei Reizwörter kommen vor.
+          - text: "Ich habe gesagt, dass die Trompete nicht mitarbeitet: Ohne sie findet Luca über die Laterne trotzdem heim."
             source: /vorgaben/reizwoerter/#regel
-          - text: Fehlte eines der Wörter, müsste die Geschichte anders laufen.
+          - text: In meinem Plan löst die Trompete etwas aus oder löst das Problem, zum Beispiel hört jemand ihren Ton und hilft.
             source: /vorgaben/reizwoerter/#regel
-          - text: Es gibt genau einen Höhepunkt.
+          - text: Brücke und Nebel machen weiter das Problem, sie sind nicht bloß erwähnt.
             source: /vorgaben/reizwoerter/#regel
-          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
-            kind: form
+          - text: Meine Geschichte hat genau einen Höhepunkt.
+            source: /vorgaben/reizwoerter/#regel
         solution: |
-          *Eine Möglichkeit:* Am Morgen übte ich auf der alten Brücke Trompete. Plötzlich zog so dichter Nebel auf, dass ich das Ufer nicht mehr sah. Irgendwo rief mein kleiner Bruder. Ich blies, so laut ich konnte, und er ging dem Klang nach, bis er vor mir stand. Seitdem darf ich sogar sonntags üben.
+          *Eine Möglichkeit:* „Deine Trompete könntest du streichen, du findest ja auch so heim.“
+
+          **Plan:** Ich gehe zur Brücke, um Trompete zu üben. Nebel zieht auf, ich sehe das Ufer nicht. Ich blase, so laut ich
+          kann. Mein Bruder hört den Ton. Wir gehen zusammen heim.
+
+          **Höhepunkt:** Ich sah das Ufer nicht mehr. Meine Hände waren kalt. Ich setzte die Trompete an und blies, so laut ich
+          konnte. „Hier bin ich!“, rief ich danach. Da antwortete eine Stimme aus dem Nebel.

@@ -6,6 +6,10 @@ competencies:
 scope: |
   Bei einer Bildergeschichte bringt man die Bilder in die richtige Reihenfolge und erzählt auch, was zwischen ihnen passiert. Ein Erzählkern ist eine knappe Nachricht über ein Ereignis; daraus macht man Einleitung, Spannungsaufbau, Höhepunkt und Schluss und erfindet Einzelheiten dazu, ohne dem Kern zu widersprechen.
 blocks:
+  - type: text
+    text: |
+      Reizwörter geben dir nur Wörter. Eine Bildergeschichte oder ein **Erzählkern** gibt dir auch schon vor, was passiert. Wie bei
+      Urlaubsfotos, die du jemandem zeigst: Die Bilder sind Augenblicke, das Dazwischen musst du erzählen.
   - type: section
     id: einstieg
     title: Bilder ordnen
@@ -38,22 +42,14 @@ blocks:
     blocks:
       - type: text
         text: |
-          Eine **Bildfolge** zeigt nur Augenblicke. Du erzählst auch, was dazwischen passiert, was jemand denkt und sagt.
+          Beim Ordnen hast du etwas erschlossen, was auf keinem Bild steht: Der Flicken muss nach dem Hängenbleiben gekommen
+          sein. Genau das gehört in deine Geschichte, also auch, was zwischen den Bildern passiert, was jemand denkt und sagt.
+          Ein Erzählkern ist eine knappe Nachricht, zum Beispiel „Eine Katze fährt mit dem Linienbus“. Daraus machst du eine
+          Geschichte mit allen vier Teilen: Nachmittag an der Haltestelle, die Katze springt hinein, an der Endstation läuft sie
+          zu einer Haustür, dort wohnt sie. Namen und Einzelheiten darfst du erfinden. „Die Katze blieb zu Hause“ widerspricht
+          dem Kern.
 
-          Ein **Erzählkern** ist eine knappe Nachricht, zum Beispiel: „Ein Junge findet im Bus eine Geige.“ Daraus machst du eine Geschichte mit allen vier Teilen. Du darfst Namen, Orte und Einzelheiten erfinden. Dem Kern darfst du nicht widersprechen.
-      - type: example
-        title: Vom Kern zum Plan
-        blocks:
-          - type: text
-            text: |
-              Kern: „Eine Katze fährt mit dem Linienbus.“
-
-              - **Einleitung:** Nachmittag, Haltestelle, Busfahrerin Aylin
-              - **Spannungsaufbau:** Katze springt hinein, niemand kann sie fangen
-              - **Höhepunkt:** An der Endstation läuft sie zu einer Haustür
-              - **Schluss:** Sie wohnt dort
-
-              **So nicht:** „Die Katze wollte mitfahren, blieb aber zu Hause.“ Das widerspricht dem Kern.
+          **Merke: Erfinde, was dazwischen passiert, aber widersprich weder Bild noch Kern.**
       - type: definition
         term: Erzählkern
         explanation: Eine knappe Nachricht über ein Ereignis, aus der du eine ganze Geschichte machst.
@@ -151,20 +147,32 @@ blocks:
     title: Jetzt du
     blocks:
       - type: open-task
-        id: kern-schreiben
+        id: bilder-schreiben
         task: |
-          Erzählkern: „Ein Junge findet im Bus eine Geige.“ Schreib dazu eine ganze Geschichte mit Einleitung, Hauptteil und Schluss.
+          Die Lesebuch-Redaktion schickt dir die vier Bilder: „Bitte eine Geschichte dazu.“ Ordne die Bilder im Kopf und
+          erzähle die Geschichte in sechs bis zehn Sätzen. Erfinde, was zwischen den Bildern passiert.
+        material:
+          - type: figure
+            image: images/drachen-bilder.svg
+            alt:
+              "Vier Zeichnungen. Bild A: Ein Kind steigt auf einer Leiter zu einem Drachen im Baum. Bild B: Ein Kind lässt einen
+              Drachen fliegen. Bild C: Ein Kind hält einen Drachen mit Flicken, die Sonne geht unter. Bild D: Der
+              Drachen hängt im Baum, das Kind hält die Schnur."
+            caption: Die Bildfolge. Die Reihenfolge findest du selbst.
+            source: eigene Zeichnung
+            author: lernapps
+            licence: CC-BY-4.0
         points:
-          - text: Die Geschichte passt zum Erzählkern und widerspricht ihm nicht.
+          - text: "Meine Geschichte folgt den Bildern: Drachen fliegt, hängt im Baum, Jana klettert, am Abend ist er geflickt."
             source: /vorgaben/bilder-und-kern/#regel
-          - text: Sie hat Einleitung, Spannungsaufbau, Höhepunkt und Schluss.
+          - text: Ich erzähle, warum der Drachen in den Baum gerät.
             source: /vorgaben/bilder-und-kern/#regel
-          - text: Du hast Einzelheiten erfunden, die man sich vorstellen kann.
+          - text: Ich erzähle, wie der Riss entsteht, den der Flicken zudeckt.
             source: /vorgaben/bilder-und-kern/#regel
-          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
-            kind: form
+          - text: Mein Höhepunkt ist der Augenblick auf der Leiter, und Jana denkt oder sagt dabei etwas.
+            source: /vorgaben/bilder-und-kern/#regel
         solution: |
-          *Eine Möglichkeit:* Nach der Schule saß Emil im Bus der Linie 7. Unter dem Sitz vor ihm stand ein schwarzer Kasten mit einer Geige. An der nächsten Haltestelle sah er eine Frau, die verzweifelt winkte, doch der Bus fuhr schon los. „Halten Sie an!“, rief Emil, drängte sich nach vorn und hob den Kasten hoch. Der Fahrer bremste. Zwei Wochen später saß Emil in der ersten Reihe und hörte der Frau beim Geigen zu.
-      - type: text
-        text: |
-          Deine **Erzähl-Checkliste**, Frage 3: Kommen alle Vorgaben vor, und tragen sie meine Geschichte?
+          *Eine Möglichkeit:* Am Nachmittag ließ Jana ihren neuen Drachen auf der Wiese steigen. Plötzlich drehte der Wind, und
+          der Drachen stürzte in die Krone des alten Baums. Jana zog an der Schnur, aber er saß fest. Sie holte Papas Leiter aus
+          dem Schuppen. Ganz oben wackelte der Ast. „Nur noch ein Stück“, flüsterte sie und griff zu. Ratsch! Beim Ziehen riss
+          das Papier ein. Zu Hause klebte Jana einen blauen Flicken darauf, gerade als die Sonne unterging.
