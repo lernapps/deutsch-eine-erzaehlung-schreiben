@@ -6,6 +6,11 @@ competencies:
 scope: |
   Eine Erzählung prüfen: Sind Einleitung, Spannungsaufbau, Höhepunkt und Schluss da? Erfährt man erst am Höhepunkt, wie es ausgeht? Dazu ein Plan in Stichworten.
 blocks:
+  - type: text
+    text: |
+      Auf der Erzählkurve hat jeder Teil seinen Platz. Darum taugt sie auch zum Prüfen. Bevor deine Geschichte ins Lesebuch
+      kommt, liest sie jemand aus der Klasse. Du willst vorher selbst merken, wenn die Antwort wäre: „Hä, und wie ging das?“
+      oder „Das wusste ich doch schon“.
   - type: section
     id: einstieg
     title: Was stimmt hier nicht?
@@ -37,18 +42,15 @@ blocks:
     blocks:
       - type: text
         text: |
-          Bevor du eine Geschichte abgibst, prüfst du sie an der Erzählkurve. Stell zwei Fragen:
+          Omas Frage zeigt die Lücke: Lenas Geschichte springt vom Problem direkt zum Abend. Es gibt Einleitung,
+          Spannungsaufbau und Schluss, aber der Höhepunkt fehlt. Solche Lücken findest du, wenn du die vier Teile auf der
+          Kurve abzählst.
 
-          1. **Sind alle Teile da?** Einleitung, Spannungsaufbau, Höhepunkt, Schluss.
-          2. **Erfährt man erst am Höhepunkt, wie es ausgeht?** Wer es früher verrät, nimmt die Spannung.
-      - type: example
-        title: Zu früh verraten
-        blocks:
-          - type: text
-            text: |
-              **So nicht:** Unser Hamster war weg, aber später fand ich ihn im Schuh. Zuerst suchte ich unter dem Bett.
+          Es gibt noch einen zweiten Fehler, bei dem alle Teile da sind: „Unser Hamster war weg, aber später fand ich ihn im
+          Schuh. Zuerst suchte ich unter dem Bett.“ Hier ist die Antwort schon da, bevor die Suche beginnt. Besser: „Plötzlich
+          war er weg. Ich suchte unter dem Bett. Da raschelte es im Schuh: Er war es!“
 
-              **Besser:** Am Montag fütterte ich unseren Hamster. Plötzlich war er weg. Ich suchte unter dem Bett. Da raschelte es im Schuh: Er war es! Abends saß er wieder im Käfig.
+          **Merke: Sind alle vier Teile da, und erfährt man den Ausgang erst am Höhepunkt?**
   - type: section
     id: uebung
     title: Übung
@@ -183,10 +185,6 @@ blocks:
           rejected:
             - seed: 1
               answer: a
-  - type: section
-    id: dein-text
-    title: Jetzt du
-    blocks:
       - type: vue-component
         id: stichworte
         component: Erzaehlkurve
@@ -239,26 +237,31 @@ blocks:
                   Gäste klingeln: hoehepunkt
                   Opas Geburtstag: hoehepunkt
                 folge: []
+  - type: section
+    id: dein-text
+    title: Jetzt du
+    blocks:
       - type: open-task
         id: eigener-plan
         task: |
-          Denk dir eine eigene Geschichte aus, die bei dir zu Hause, in der Schule oder an einem erfundenen Ort spielt. Schreib zu jedem der vier Teile Stichworte: Das ist dein Schreibplan.
+          Paula bittet dich, ihren Entwurf zu prüfen, bevor er ins Lesebuch geht. Schreib ihr, was nicht stimmt (es sind zwei
+          Dinge), und gib ihr die Geschichte verbessert zurück.
+        material:
+          - type: text
+            text: |
+              „Am Mittwoch fuhr ich mit meinem Bruder Jan Schlitten. Zum Glück bekam ich seinen Handschuh später wieder. Am
+              Hang kippte Jan um, und sein Handschuh flog in den Bach. Abends tranken wir Kakao.“
         points:
-          - text: Jeder der vier Teile hat mindestens ein Stichwort.
+          - text: "Ich habe geschrieben, dass „Zum Glück bekam ich seinen Handschuh später wieder“ den Ausgang zu früh verrät."
             source: /aufbau/kurve-pruefen/#regel
-          - text: Im Spannungsaufbau wird das Problem größer.
+          - text: "Ich habe geschrieben, dass der Höhepunkt fehlt: Man erfährt nicht, wie der Handschuh aus dem Bach kommt."
             source: /aufbau/kurve-pruefen/#regel
-          - text: Beim Höhepunkt entscheidet sich, wie es ausgeht.
-            source: /aufbau/kurve-pruefen/#regel
-          - text: Vor dem Höhepunkt steht noch nicht, wie es ausgeht.
+          - text: "In meiner Fassung ist der verratende Satz weg, und zwischen Bach und Kakao holt jemand den Handschuh heraus."
             source: /aufbau/kurve-pruefen/#regel
         solution: |
-          *Eine Möglichkeit:*
+          *Eine Möglichkeit:* „Paula, dein zweiter Satz verrät, dass alles gut geht. Und wie der Handschuh aus dem Bach kommt,
+          fehlt.“
 
-          - **Einleitung:** Sportfest, ich, Staffellauf
-          - **Spannungsaufbau:** Schnürsenkel offen, Gegner zieht vorbei
-          - **Höhepunkt:** Schuh verloren, auf Socken ins Ziel gesprintet
-          - **Schluss:** Urkunde, grüne Socke
-      - type: text
-        text: |
-          Heb deinen Plan auf. Du kannst später daraus eine ganze Geschichte schreiben.
+          Am Mittwoch fuhr ich mit meinem Bruder Jan Schlitten. Am Hang kippte Jan um, und sein Handschuh flog in den Bach. Er
+          trieb schnell auf das Rohr unter dem Weg zu. Ich legte mich auf den Bauch, streckte den Stock aus und angelte den
+          Handschuh im letzten Augenblick heraus. Abends tranken wir Kakao.
