@@ -138,7 +138,7 @@ page, which a link. -->
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Kapitel aufbau umbauen (Musterseite erzaehlkurve, kurve-pruefen, Wiederholung nur erster Absatz) ohne Sub-Agent
-- [ ] Kapitel spannend umbauen (verben, spannungsmittel neu geordnet, dehnen) ohne Sub-Agent
+- [x] Kapitel spannend umbauen (verben, spannungsmittel neu geordnet, dehnen) ohne Sub-Agent
 - [ ] Kapitel vorgaben umbauen (reizwoerter, bilder-und-kern) ohne Sub-Agent
 - [ ] Kapitel nacherzaehlen umbauen (vorlage, andere-sicht) ohne Sub-Agent
 - [ ] Kapitel fortsetzen umbauen (leerstellen: Checkliste nennt die belegende Textstelle; weiterschreiben) ohne Sub-Agent
