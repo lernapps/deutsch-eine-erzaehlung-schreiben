@@ -16,7 +16,7 @@ blocks:
     blocks:
       - type: quote
         text: |
-          **Die Klappe.** Hinter dem Schuppen fanden Pia und ihr Bruder Tom eine hölzerne Klappe im Boden. Tom packte sofort den eisernen Ring. „Warte“, sagte Pia. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Sie zählte die Schritte bis zum Haus, damit sie die Stelle wiederfand. Als sie mit der Lampe zurückkam, stand die Klappe offen, und Tom war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
+          **Die Klappe.** Hinter dem Schuppen fanden Tom und seine Schwester Pia eine hölzerne Klappe im Boden. Pia packte sofort den eisernen Ring. „Warte“, sagte Tom. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Er zählte die Schritte bis zum Haus, damit er die Stelle wiederfand. Als er mit der Lampe zurückkam, stand die Klappe offen, und Pia war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
         origin:
           author: Für diese App geschrieben
           year: 2026
@@ -28,13 +28,13 @@ blocks:
         options:
           - text: In der Einleitung, bevor etwas passiert ist.
             correct: false
-            info: "Die Klappe ist offen, Tom ist weg: Es ist längst etwas passiert."
+            info: "Die Klappe ist offen, Pia ist weg: Es ist längst etwas passiert."
           - text: Im Spannungsaufbau, vor der Entscheidung.
             correct: true
             info: Das Problem ist groß, aber noch ist nichts entschieden.
           - text: Beim Höhepunkt, an dem sich alles klärt.
             correct: false
-            info: Noch weiß niemand, wo Tom ist.
+            info: Noch weiß niemand, wo Pia ist.
           - text: Im Schluss, wenn die Spannung sinkt.
             correct: false
             info: Die Spannung steigt gerade.
@@ -46,8 +46,8 @@ blocks:
       - type: text
         text: |
           „Die Klappe“ bricht ab, während die Spannung noch steigt. Beim **Fortsetzen** fehlen darum noch Höhepunkt und Schluss.
-          Deine Fortsetzung passt, wenn die Figuren bleiben, wie sie waren: Pia ist vorsichtig und holt erst Licht, Tom ist
-          ungeduldig. Außerdem darf die Fortsetzung nichts vergessen, was schon geschah. „Pia sprang blind ins Dunkle“ passt nicht zu ihr, „Pia
+          Deine Fortsetzung passt, wenn die Figuren bleiben, wie sie waren: Tom ist vorsichtig und holt erst Licht, Pia ist
+          ungeduldig. Außerdem darf die Fortsetzung nichts vergessen, was schon geschah. „Tom sprang blind ins Dunkle“ passt nicht zu ihm, „Tom
           legte sich flach an den Rand und leuchtete“ schon. Beim **Umschreiben** erzählst du dieselben Ereignisse aus der Sicht
           einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
 
@@ -58,92 +58,92 @@ blocks:
     blocks:
       - type: multiple-choice
         id: beleg
-        text: Fortsetzen kannst du nur, was du kennst. Welche Stellen zeigen, dass Pia vorsichtig ist?
+        text: Fortsetzen kannst du nur, was du kennst. Welche Stellen zeigen, dass Tom vorsichtig ist?
         options:
           - text: „Wir holen erst eine Lampe und sagen Oma Bescheid.“
             correct: true
-            info: Pia sorgt für Licht und Hilfe, bevor etwas passiert.
-          - text: Sie zählte die Schritte bis zum Haus.
+            info: Tom sorgt für Licht und Hilfe, bevor etwas passiert.
+          - text: Er zählte die Schritte bis zum Haus.
             correct: true
-            info: Sie will die Stelle sicher wiederfinden.
-          - text: Tom packte sofort den eisernen Ring.
+            info: Er will die Stelle sicher wiederfinden.
+          - text: Pia packte sofort den eisernen Ring.
             correct: false
-            info: Das zeigt etwas über Tom, er ist ungeduldig.
+            info: Das zeigt etwas über Pia, sie ist ungeduldig.
           - text: Aus dem Dunkeln kam ein leises Klappern.
             correct: false
-            info: Das macht neugierig, sagt aber nichts über Pia.
+            info: Das macht neugierig, sagt aber nichts über Tom.
         explanation: Eine Eigenschaft belegst du mit dem, was eine Figur sagt oder tut.
       - type: single-choice
         id: fortsetzung
-        text: Welche Fortsetzung passt zu Pia und zum bisherigen Geschehen?
+        text: Welche Fortsetzung passt zu Tom und zum bisherigen Geschehen?
         material:
           - type: quote
             text: |
-              **Die Klappe.** Hinter dem Schuppen fanden Pia und ihr Bruder Tom eine hölzerne Klappe im Boden. Tom packte sofort den eisernen Ring. „Warte“, sagte Pia. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Sie zählte die Schritte bis zum Haus, damit sie die Stelle wiederfand. Als sie mit der Lampe zurückkam, stand die Klappe offen, und Tom war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
+              **Die Klappe.** Hinter dem Schuppen fanden Tom und seine Schwester Pia eine hölzerne Klappe im Boden. Pia packte sofort den eisernen Ring. „Warte“, sagte Tom. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Er zählte die Schritte bis zum Haus, damit er die Stelle wiederfand. Als er mit der Lampe zurückkam, stand die Klappe offen, und Pia war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
             origin:
               author: Für diese App geschrieben
               year: 2026
             source: Eigener Text, für diese App geschrieben
             licence: CC-BY-4.0
         options:
-          - text: Pia stieg mit der Lampe sofort allein hinunter, um ihren Bruder zu holen.
+          - text: Tom stieg mit der Lampe sofort allein hinunter, um seine Schwester zu holen.
             correct: false
-            info: Mutig und lieb, aber Pia will erst Oma Bescheid sagen.
-          - text: Pia leuchtete hinunter, rief nach Tom und wartete, bis Oma neben ihr stand.
+            info: Mutig und lieb, aber Tom will erst Oma Bescheid sagen.
+          - text: Tom leuchtete hinunter, rief nach Pia und wartete, bis Oma neben ihm stand.
             correct: true
-            info: Sie bleibt vorsichtig, und das Klappern wird zum nächsten Schritt.
-          - text: Pia rief Oma, die beiden schlossen die Klappe und aßen drinnen Kuchen.
+            info: Er bleibt vorsichtig, und das Klappern wird zum nächsten Schritt.
+          - text: Tom rief Oma, die beiden schlossen die Klappe und aßen drinnen Kuchen.
             correct: false
-            info: Dann ist Tom vergessen, und die Spannung wird nie gelöst.
-          - text: Tom saß am Küchentisch und sagte, eine Klappe habe es nie gegeben.
+            info: Dann ist Pia vergessen, und die Spannung wird nie gelöst.
+          - text: Pia saß am Küchentisch und sagte, eine Klappe habe es nie gegeben.
             correct: false
-            info: Er widerspricht dem, was beide gesehen haben.
+            info: Sie widerspricht dem, was beide gesehen haben.
         explanation: Eine gute Fortsetzung wächst aus Figuren und Ereignissen.
       - type: ordering
         id: fortsetzung-ordnen
-        text: Tom erzählt, was unten geschah. Bring seine Sätze in die richtige Reihenfolge.
+        text: Pia erzählt, was unten geschah. Bring ihre Sätze in die richtige Reihenfolge.
         items:
           - Ich stieg die Leiter hinunter.
           - Unten rutschte ich aus.
           - Dabei stieß ich gegen Blech, und es schepperte.
-          - Da rief oben Pia mit der Lampe.
+          - Da rief oben Tom mit der Lampe.
         hint: "Frag: Was muss vorher geschehen sein?"
         explanation: So wächst die Spannung und löst sich.
       - type: single-choice
         id: widerspruch
         text:
-          "Diese Fortsetzung hat einen Fehler: „Ohne Lampe stieg Pia die Leiter hinunter. Unten saß Tom und hielt einen
+          "Diese Fortsetzung hat einen Fehler: „Ohne Lampe stieg Tom die Leiter hinunter. Unten saß Pia und hielt einen
           alten Kessel.“ Welchen?"
         options:
-          - text: Tom darf keinen Kessel finden.
+          - text: Pia darf keinen Kessel finden.
             correct: false
-            info: Was er findet, darfst du erfinden.
-          - text: Pia hatte doch eine Lampe geholt und ist vorsichtig.
+            info: Was sie findet, darfst du erfinden.
+          - text: Tom hatte doch eine Lampe geholt und ist vorsichtig.
             correct: true
-            info: Sie ging extra die Lampe holen. Dass sie ohne Lampe hinuntersteigt, widerspricht dem Text und ihrem Wesen.
+            info: Er ging extra die Lampe holen. Dass er ohne Lampe hinuntersteigt, widerspricht dem Text und seinem Wesen.
           - text: Die Leiter ist zu kurz beschrieben.
             correct: false
             info: Wie lang sie ist, ist nicht wichtig.
-          - text: Tom darf unten nicht sitzen, er muss verschwunden bleiben.
+          - text: Pia darf unten nicht sitzen, sie muss verschwunden bleiben.
             correct: false
-            info: Wo Tom wieder auftaucht, darfst du selbst entscheiden.
+            info: Wo Pia wieder auftaucht, darfst du selbst entscheiden.
         explanation: Lies die Vorlage noch einmal, bevor du deine Fortsetzung schreibst.
       - type: single-choice
         id: umschreiben
-        text: "Umschreiben aus Toms Sicht: Welcher Satz passt?"
+        text: "Umschreiben aus Pias Sicht: Welcher Satz passt?"
         options:
-          - text: Ich wollte nur kurz hineinschauen, während Pia die Lampe holte.
+          - text: Ich wollte nur kurz hineinschauen, während Tom die Lampe holte.
             correct: true
-            info: Er erzählt in der Ich-Form, was er selbst tut und will.
-          - text: Ich wusste, dass Pia genau dreißig Schritte zum Haus gezählt hatte.
+            info: Sie erzählt in der Ich-Form, was sie selbst tut und will.
+          - text: Ich wusste, dass Tom genau dreißig Schritte zum Haus gezählt hatte.
             correct: false
-            info: Was Pia zählt, kann er nicht wissen.
-          - text: Tom wollte nur kurz hineinschauen, während Pia die Lampe holte.
+            info: Was Tom zählt, kann sie nicht wissen.
+          - text: Pia wollte nur kurz hineinschauen, während Tom die Lampe holte.
             correct: false
-            info: Er erzählt nicht mit „ich“.
+            info: Hier erzählt niemand mit „ich“.
           - text: Ich holte zuerst die Lampe und sagte Oma Bescheid.
             correct: false
-            info: Das hat Pia getan. Die Handlung bleibt.
+            info: Das hat Tom getan. Die Handlung bleibt.
         explanation: Beim Umschreiben ändert sich, wer erzählt, nicht was geschieht.
   - type: section
     id: dein-text
@@ -157,22 +157,22 @@ blocks:
         material:
           - type: text
             text: |
-              „Pia warf die Lampe weg und kletterte hinterher. Unten sagte Tom: ‚Ich habe gehört, wie du Oma alles erzählt hast.‘ Dann war alles wieder gut.“
+              „Tom warf die Lampe weg und kletterte hinterher. Unten sagte Pia: ‚Ich habe gehört, wie du Oma alles erzählt hast.‘ Dann war alles wieder gut.“
         points:
-          - text: "Pia wirft die Lampe nicht weg. Sie ist vorsichtig, leuchtet hinunter oder wartet auf Oma."
+          - text: "Tom wirft die Lampe nicht weg. Er ist vorsichtig, leuchtet hinunter oder wartet auf Oma."
             source: /fortsetzen/weiterschreiben/#regel
-          - text: "Tom hat nicht gehört, was Pia Oma erzählt hat: Er war da schon unten, und das Haus ist weit weg."
+          - text: "Pia hat nicht gehört, was Tom Oma erzählt hat: Sie war da schon unten, und das Haus ist weit weg."
             source: /fortsetzen/weiterschreiben/#regel
           - text: "Meine Fortsetzung erklärt das Klappern aus dem Dunkeln."
             source: /fortsetzen/weiterschreiben/#regel
-          - text: "Vor dem Schluss gibt es einen Höhepunkt, an dem sich klärt, was mit Tom ist."
+          - text: "Vor dem Schluss gibt es einen Höhepunkt, an dem sich klärt, was mit Pia ist."
             source: /fortsetzen/weiterschreiben/#regel
         solution: |
-          *Eine Möglichkeit:* „Otto, Pia würde die Lampe nie wegwerfen, und Tom kann nichts gehört haben. Außerdem fehlt der Höhepunkt.“
+          *Eine Möglichkeit:* „Otto, Tom würde die Lampe nie wegwerfen, und Pia kann nichts gehört haben. Außerdem fehlt der Höhepunkt.“
 
-          Pia hielt die Lampe über das Loch. „Tom?“, rief sie. Wieder klapperte es. Sie wartete, bis Oma neben ihr kniete, und
-          dann stiegen beide vorsichtig hinab. Unten hockte Tom zwischen alten Milchkannen, die er beim Stolpern umgeworfen
-          hatte. „Ich wollte nur kurz gucken“, murmelte er. Oma lachte, und Pia zählte erleichtert die Stufen nach oben.
+          Tom hielt die Lampe über das Loch. „Pia?“, rief er. Wieder klapperte es. Er wartete, bis Oma neben ihm kniete, und
+          dann stiegen beide vorsichtig hinab. Unten hockte Pia zwischen alten Milchkannen, die sie beim Stolpern umgeworfen
+          hatte. „Ich wollte nur kurz gucken“, murmelte sie. Oma lachte, und Tom zählte erleichtert die Stufen nach oben.
       - type: open-task
         id: eigene-geschichte
         task: |
@@ -193,10 +193,10 @@ blocks:
           - text: "Den Höhepunkt habe ich gedehnt, mit mindestens einem Satz wörtlicher Rede."
             source: /spannend/hoehepunkt-dehnen/#regel
         solution: |
-          *Eine Möglichkeit.* Plan: Schulfest, Kuchenstand · Kasse weg · alle suchen · Mina kriecht unter die Bühne · Kasse zurück
+          *Eine Möglichkeit.* Plan: Schulfest, Kuchenstand · Kasse weg · alle suchen · Milo kriecht unter die Bühne · Kasse zurück
 
-          Beim Schulfest half Mina am Kuchenstand. Sie war so ängstlich, dass sie nicht einmal allein in den Keller ging. Da merkte
-          sie, dass die Kasse mit dem Geld für den Klassenausflug weg war. Alle suchten, niemand fand sie. Schließlich sah Mina
-          etwas Blaues unter der Bühne. Dort war es stockdunkel. Ihr Herz klopfte. Was, wenn da eine Ratte saß? Sie kniete sich
-          hin und schob den Vorhang zur Seite. Staub kitzelte in ihrer Nase. Langsam streckte sie die Hand aus. Etwas Kaltes! „Ich
-          hab sie!“, rief Mina so laut, dass oben der Chor verstummte. Am Abend trug sie die Kasse selbst zur Lehrerin.
+          Beim Schulfest half Milo am Kuchenstand. Er war so ängstlich, dass er nicht einmal allein in den Keller ging. Da merkte
+          er, dass die Kasse mit dem Geld für den Klassenausflug weg war. Alle suchten, niemand fand sie. Schließlich sah Milo
+          etwas Blaues unter der Bühne. Dort war es stockdunkel. Sein Herz klopfte. Was, wenn da eine Ratte saß? Er kniete sich
+          hin und schob den Vorhang zur Seite. Staub kitzelte in seiner Nase. Langsam streckte er die Hand aus. Etwas Kaltes! „Ich
+          hab sie!“, rief Milo so laut, dass oben der Chor verstummte. Am Abend trug er die Kasse selbst zur Lehrerin.
