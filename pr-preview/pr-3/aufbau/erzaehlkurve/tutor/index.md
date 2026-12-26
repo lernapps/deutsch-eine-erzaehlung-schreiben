@@ -43,9 +43,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Einleitung, Spannungsaufbau, Höhepunkt und Schluss erkennen und auf die Erzählkurve legen.
 
-Auf dem Schreibfahrplan stehst du jetzt beim Plan. Wozu einen Plan? Du kennst das vom Abendessen: Jemand erzählt, und
-schon nach dem ersten Satz hört keiner mehr richtig zu, weil alle wissen, wie es ausgeht. Damit deine Geschichte für das
-Lesebuch bis zum letzten Satz gelesen wird, braucht sie einen Bauplan.
+Deine Klasse sammelt Geschichten für ein Lesebuch. Bevor du schreibst, brauchst du einen Plan. Wozu? Du kennst das vom
+Abendessen: Jemand erzählt, und schon nach dem ersten Satz hört keiner mehr richtig zu. Woran liegt das?
 
 ### Zweimal dieselbe Nacht
 
@@ -190,7 +189,7 @@ Bild: Die Erzählkurve. Sie verläuft in der Einleitung flach, steigt im Spannun
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe Emil geschrieben, dass man schon im zweiten Satz erfährt, was in der Kiste ist: die Rollschuhe. Quelle: [/aufbau/erzaehlkurve/#regel](../../../aufbau/erzaehlkurve/#regel)
+  - P1 (Inhalt) Ich habe Emil geschrieben, dass die Kiste gleich am Anfang aufgeht und man sofort erfährt, was darin ist. Quelle: [/aufbau/erzaehlkurve/#regel](../../../aufbau/erzaehlkurve/#regel)
   - P2 (Inhalt) Meine Einleitung nennt, wer da ist (ich und Oma), wann (Sonntag, Regen) und wo (Dachboden). Quelle: [/aufbau/erzaehlkurve/#regel](../../../aufbau/erzaehlkurve/#regel)
   - P3 (Inhalt) In meiner Einleitung ist die Kiste noch zu, und die Rollschuhe kommen nicht vor. Quelle: [/aufbau/erzaehlkurve/#regel](../../../aufbau/erzaehlkurve/#regel)
 - Musterantwort: *Eine Möglichkeit:* „Emil, man weiß schon im zweiten Satz, dass Rollschuhe in der Kiste sind. So ist niemand mehr neugierig.“ An einem verregneten Sonntag suchte ich mit Oma auf dem Dachboden nach den Weihnachtskugeln. Hinter einem alten Stuhl stand eine Kiste, die ich noch nie gesehen hatte.

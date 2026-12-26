@@ -43,9 +43,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Verben aus den Wortfeldern gehen und sagen passend zur Stimmung wählen.
 
-Dein Plan steht auf der Kurve. Ob jemand die Stelle vor sich sieht, entscheidet jetzt jedes einzelne Wort. Liest
-jemand im Lesebuch „Er ging zur Tür“, weiß niemand: Schleicht er, weil alle schlafen, oder stapft er, weil er sauer
-ist?
+Dein Plan steht auf der Kurve. Ob jemand beim Lesen die Stelle vor sich sieht, entscheidet jetzt jedes einzelne Wort.
+Du merkst es, wenn dir jemand etwas erzählt und du fragen musst: „Ja, aber wie hat er das gemacht?“
 
 ### Was siehst du?
 
@@ -78,13 +77,14 @@ Wortfeld gehen:
 
 Wortfeld sagen:
 - So fühlt es sich an | Verben
-- leise, geheim | flüstern, wispern, raunen
+- leise, geheim | flüstern, wispern, raunen, hauchen
 - laut | rufen, brüllen, schreien
 - ängstlich | stammeln, stottern
 - genervt | murren, maulen, stöhnen
 - bittend | flehen, betteln
 - für sich | murmeln
 - fröhlich | jubeln, lachen
+- angeberisch | prahlen
 
 ### Übung
 
@@ -267,7 +267,7 @@ Wortfeld sagen:
 
 ### Aufgabe verbessern
 
-- Aufgabe: „Nachts ging ich durch den Flur, ohne Opa zu wecken, und ging wieder ins Bett, als eine Diele knarrte.“ Welche Fassung passt?
+- Aufgabe: „Nachts ging ich durch den Flur, ohne Opa zu wecken, und ging wieder ins Bett, als eine Diele knarrte.“ In welcher Fassung merkt man, dass ich Opa nicht wecken will?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Nachts stapfte ich durch den Flur und kroch wieder ins Bett, als eine Diele knarrte. – Wer stapft, weckt Opa bestimmt auf.
@@ -280,15 +280,15 @@ Wortfeld sagen:
 
 ### Aufgabe verben-schreiben
 
-- Aufgabe: Greta schickt dir ihre Stelle fürs Lesebuch: „Alles klingt gleich, und ich will doch, dass man merkt, dass ich nicht erwischt werden will.“ Schreib die Stelle mit treffenden Verben neu. Begründe eines deiner Verben in einem Satz. Ein „sagte“ darfst du behalten, wenn es dafür keinen Grund zum Tauschen gibt.
+- Aufgabe: Greta schickt dir ihre Stelle fürs Lesebuch: „Alles klingt gleich, und ich will doch, dass man merkt, dass ich nicht erwischt werden will.“ Schreib die Stelle mit treffenden Verben neu. Begründe eines deiner Verben in einem Satz. Ein „sagte“ darf bleiben, wenn man dort nicht hören muss, wie jemand spricht.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Für die beiden „ging“ habe ich leise oder eilige Verben (etwa schlich, tappte, huschte), keine wie stapfte oder schlenderte. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
-  - P2 (Inhalt) Mein „Oh nein“ klingt leise (etwa flüsterte, wisperte, hauchte), denn niemand soll es hören. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
-  - P3 (Inhalt) Bei Mamas Frage habe ich entschieden: Ich lasse „sagte“ oder nehme ein Verb, das passt (etwa rief, weil sie aus dem Flur fragt). Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
-  - P4 (Inhalt) Mein Grund nennt, dass die Erzählerin nicht erwischt werden will. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
-- Musterantwort: *Eine Möglichkeit:* Ich schlich ins Wohnzimmer. Auf dem Boden lag Mamas Vase in Scherben. „Oh nein“, hauchte ich. Da hörte ich Mama im Flur. Ich huschte hinter das Sofa. „Bist du da?“, rief Mama. „Ich habe ‚huschte‘ gewählt, weil es schnell und leise ist: Ich will nicht erwischt werden.“
+  - P1 (Inhalt) Für die beiden „ging“ habe ich leise oder eilige Verben (etwa schlich, tappte, huschte), denn die Erzählerin will nicht erwischt werden. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
+  - P2 (Inhalt) Mein Verb bei „Oh nein“ zeigt Schreck oder ist leise (etwa stammelte, hauchte, flüsterte). Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
+  - P3 (Inhalt) Mamas Satz ist eine Frage aus dem Flur: Ich habe „fragte“ oder „rief“ genommen oder „sagte“ gelassen und kann sagen, warum. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
+  - P4 (Inhalt) Mein Grund nennt, wie sich die Erzählerin fühlt oder was sie will. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
+- Musterantwort: *Eine Möglichkeit:* Ich schlich zurück ins Wohnzimmer, um die Scherben zu verstecken. Auf dem Boden lag Mamas Vase in Scherben. „Oh nein“, hauchte ich. Da hörte ich Mama im Flur. Ich huschte hinter das Sofa. „Bist du da?“, rief Mama. „Ich habe ‚huschte‘ gewählt, weil es schnell und leise ist: Ich will nicht erwischt werden.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#verben-schreiben](../?via=tutor#verben-schreiben)

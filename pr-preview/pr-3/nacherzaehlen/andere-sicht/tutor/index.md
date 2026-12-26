@@ -48,7 +48,7 @@ Jede Person erzählt ihn anders, weil jede nur ihren Teil mitbekommen hat.
 
 ### Die Mutter erzählt
 
-So steht es im Märchen über die **Mutter**. Erzählt sie selbst davon, sagt sie „ich“.
+So steht es im Märchen über die **Mutter**.
 
 > Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht.
 >
@@ -58,7 +58,7 @@ So steht es im Märchen über die **Mutter**. Erzählt sie selbst davon, sagt si
 
 ### Kann die Figur das wissen?
 
-Die Mutter sagt „ich“ und erzählt nur, was sie selbst erlebt: Sie steht im Brei und weiß nicht weiter. Wenn du aus
+Die Beeren am Bach kann die Mutter nicht kennen, den Brei an ihren Füßen schon. Wenn du aus
 der **Sicht einer Figur** erzählst, prüfst du darum jeden Satz mit einer Frage: **Kann die Figur das wissen?** Sie weiß,
 was sie sieht, hört, denkt und fühlt. Was anderswo passiert oder was andere denken, weiß sie nicht. Vermuten darf sie
 („Vielleicht ist meine Tochter noch im Wald“), aber behaupten darf sie es nicht. Die Handlung der Vorlage bleibt.
@@ -79,15 +79,15 @@ was sie sieht, hört, denkt und fühlt. Was anderswo passiert oder was andere de
 
 ### Aufgabe wer-ich
 
-- Aufgabe: „Ich stand bis zu den Knöcheln im Brei und wusste nicht weiter.“ Warum passt der Satz zur Mutter?
+- Aufgabe: Die Mutter erzählt später selbst. Einen dieser Sätze kann sie so nicht sagen. Welchen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er beschreibt, was sie selbst erlebt und fühlt. – Sie steht im Brei und weiß nicht weiter: Das erlebt sie selbst.
-  - ✗ Er beschreibt, was das Mädchen im Wald erlebt. – Im Wald ist von Brei in der Küche keine Rede.
-  - ✗ Er erzählt, was die alte Frau denkt. – Die alte Frau kommt in der Küche nicht vor.
-  - ✗ Er fasst das Ende der ganzen Geschichte zusammen. – Am Ende hört der Topf auf. Hier ist die Not noch da.
-- Lösung: Er beschreibt, was sie selbst erlebt und fühlt.
-- Erklärung: Eine Ich-Erzählerin erzählt, was sie selbst sieht, tut, denkt und fühlt.
+  - ✓ „Während ich aß, pflückte mein Kind gerade Beeren am Bach.“ – Die Mutter war nicht dabei. Sie weiß nicht, was das Mädchen draußen tat.
+  - ✗ „Der Brei stieg mir in der Küche bis zu den Knöcheln.“ – Das spürt und sieht sie selbst.
+  - ✗ „Ich war längst satt, aber der Topf kochte immer weiter.“ – Das erlebt sie selbst.
+  - ✗ „Das Wort zum Aufhören wollte mir einfach nicht einfallen.“ – Ihre eigenen Gedanken kennt sie.
+- Lösung: „Während ich aß, pflückte mein Kind gerade Beeren am Bach.“
+- Erklärung: Wer „ich“ sagt, kann nur erzählen, was er selbst erlebt, denkt oder vermutet.
 - Link: [../?via=tutor#wer-ich](../?via=tutor#wer-ich)
 
 ### Aufgabe wissen
@@ -128,7 +128,7 @@ was sie sieht, hört, denkt und fühlt. Was anderswo passiert oder was andere de
 
 - Aufgabe: Die Nachbarin steht vor der Tür und ruft: „Was war bei euch bloß los? Mein ganzer Flur klebt! Hat deine Tochter das angestellt?“ Antworte als Mutter in vier bis sechs Sätzen.
 - Material:
-  - > Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht.
+  - > Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht. … Endlich, wie nur noch ein einziges Haus übrig ist, da kommt das Kind heim und spricht nur: „Töpfchen, steh“, da steht es und hört auf zu kochen.
   - >
   - > – Brüder Grimm, Der süße Brei, 1857
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren

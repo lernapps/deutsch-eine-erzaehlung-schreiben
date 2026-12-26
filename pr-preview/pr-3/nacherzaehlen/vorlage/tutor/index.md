@@ -64,7 +64,7 @@ Lies das Märchen der Brüder Grimm. Die Schreibweise ist an heute angepasst, W�
 
 ### So erzählst du nach
 
-Du hast gerade gemerkt: Ohne das fehlende Wort versteht niemand die Not. Beim **Nacherzählen** gibst du eine
+Fassung B behält, was die Not erklärt. Beim **Nacherzählen** gibst du eine
 Geschichte weiter, die es schon gibt. Behalte, was für die Handlung wichtig ist, in der Reihenfolge der Vorlage, und
 erfinde nichts, was die Handlung ändert. Nimm **eigene Worte**, und bleib in der Vergangenheit, auch wenn das Märchen
 manchmal in die Gegenwart springt: Aus „da kocht es“ wird „da kochte es“. „Die Mutter kocht Brei, weil sie ein Fest
@@ -92,15 +92,15 @@ feiert“ wäre zweimal falsch: Vom Fest steht nichts da, und „kocht“ ist Ge
 
 ### Aufgabe warum-wort
 
-- Aufgabe: Warum hört der Topf nicht auf, als die Mutter satt ist?
+- Aufgabe: Was versteht das Kind bei Fassung A nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Mutter kennt das Wort zum Aufhören nicht. – Die Vorlage sagt: Sie weiß das Wort nicht.
-  - ✗ Der Topf ist zerbrochen und lässt sich nicht anhalten. – Er ist heil.
-  - ✗ Die alte Frau hat der Familie den Topf wieder weggenommen. – Die Frau kommt nach der Begegnung im Wald nicht mehr vor.
-  - ✗ Das Mädchen hat ihn mit Absicht weiterkochen lassen. – Das Mädchen ist fort, als die Mutter kocht.
-- Lösung: Die Mutter kennt das Wort zum Aufhören nicht.
-- Erklärung: So entsteht die Not.
+  - ✓ Warum der Topf nicht aufhört zu kochen. – Das fehlende Wort erklärt die ganze Not.
+  - ✗ Dass der Brei durch das ganze Haus läuft. – Das steht in beiden Fassungen.
+  - ✗ Wer in dieser Geschichte den Topf kochen lässt. – Die Mutter steht in beiden Fassungen.
+  - ✗ Wohin der Brei läuft, als er über den Rand steigt. – Auch das sagen beide Fassungen.
+- Lösung: Warum der Topf nicht aufhört zu kochen.
+- Erklärung: Was die Handlung erklärt, darf nicht fehlen.
 - Link: [../?via=tutor#warum-wort](../?via=tutor#warum-wort)
 
 ### Aufgabe brei-legen
@@ -165,7 +165,7 @@ feiert“ wäre zweimal falsch: Vom Fest steht nichts da, und „kocht“ ist Ge
   - ✗ Die Mutter kochte Brei, bis die ganze Straße voll war. Danach ging das Mädchen in den Wald und bekam den Topf. – Die Reihenfolge ist vertauscht: Erst kommt der Topf, dann die Not.
   - ✗ Das Mädchen bekam den Topf. Die Mutter kochte allein, und die Nachbarn halfen ihr, den Topf anzuhalten. – Die Hilfe der Nachbarn ist erfunden und ändert die Handlung.
   - ✓ Das Mädchen bekam im Wald den Topf. Die Mutter kannte das Wort zum Aufhören nicht, und Brei füllte die Stadt, bis das Kind „steh“ rief. – Reihenfolge und Ereignisse stimmen, die Wörter sind eigene.
-  - ✗ Das Mädchen ging in den Wald und traf eine alte Frau. Die beiden redeten lange über das Wetter und die Bäume. – Das Wichtigste fehlt: der Topf und die Not.
+  - ✗ Das Mädchen ging in den Wald und traf dort eine alte Frau. Die beiden redeten lange über das Wetter und über die Bäume. – Das Wichtigste fehlt: der Topf und die Not.
 - Lösung: Das Mädchen bekam im Wald den Topf. Die Mutter kannte das Wort zum Aufhören nicht, und Brei füllte die Stadt, bis das Kind „steh“ rief.
 - Erklärung: Wichtiges bleibt, in der richtigen Reihenfolge.
 - Link: [../?via=tutor#nacherzaehlung](../?via=tutor#nacherzaehlung)
@@ -211,15 +211,15 @@ feiert“ wäre zweimal falsch: Vom Fest steht nichts da, und „kocht“ ist Ge
 
 ### Aufgabe brei-nacherzaehlen
 
-- Aufgabe: Nele hat das Märchen für ein jüngeres Kind aufgeschrieben, aber es stimmt nicht alles. Finde, was nicht zur Vorlage passt, und schreib die Geschichte richtig in fünf bis acht Sätzen neu.
+- Aufgabe: Nele hat das Märchen für ein jüngeres Kind aufgeschrieben. Drei Dinge stimmen nicht: zwei mit der Handlung, eines mit der Zeit. Finde sie, und schreib die Geschichte richtig in fünf bis acht Sätzen neu.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Im ersten Satz heißt es „bekam“, nicht „bekommt“, denn ich erzähle in der Vergangenheit. Quelle: [/nacherzaehlen/vorlage/#regel](../../../nacherzaehlen/vorlage/#regel)
+  - P1 (Inhalt) Im ersten Satz heißt es „bekam“ und „kochte“, nicht „bekommt“ und „kocht“, denn ich erzähle in der Vergangenheit. Quelle: [/nacherzaehlen/vorlage/#regel](../../../nacherzaehlen/vorlage/#regel)
   - P2 (Inhalt) Der Topf ist nicht kaputt. Die Mutter weiß das Wort zum Aufhören nicht. Quelle: [/nacherzaehlen/vorlage/#regel](../../../nacherzaehlen/vorlage/#regel)
   - P3 (Inhalt) Nicht die Nachbarn mit einem Deckel, sondern das Mädchen hält den Topf mit „Töpfchen, steh“ an. Quelle: [/nacherzaehlen/vorlage/#regel](../../../nacherzaehlen/vorlage/#regel)
-  - P4 (Inhalt) Meine Fassung hat die Reihenfolge der Vorlage und meine eigenen Worte. Quelle: [/nacherzaehlen/vorlage/#regel](../../../nacherzaehlen/vorlage/#regel)
+  - P4 (Inhalt) In meiner Fassung steht, dass das Mädchen fort war, als die Mutter kochte. Das fehlt bei Nele. Quelle: [/nacherzaehlen/vorlage/#regel](../../../nacherzaehlen/vorlage/#regel)
 - Musterantwort: *Eine Möglichkeit:* Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen. Auf ein bestimmtes Wort kochte es süßen Brei, auf ein anderes hörte es auf. Einmal war das Mädchen fort, und die Mutter ließ den Topf kochen. Weil sie das zweite Wort nicht wusste, quoll der Brei durch Haus und Straßen. Erst als das Mädchen heimkam und „Töpfchen, steh“ rief, war Ruhe.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#brei-nacherzaehlen](../?via=tutor#brei-nacherzaehlen)

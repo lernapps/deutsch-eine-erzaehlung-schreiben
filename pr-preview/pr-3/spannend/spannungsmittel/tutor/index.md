@@ -43,8 +43,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Andeutung, Verzögerung, Gedanken und Gefühle, Geräusche und kurze Sätze einsetzen.
 
-Treffende Verben lassen die Leser sehen, was passiert. Damit sie auch weiterlesen wollen, muss noch eine Frage offen
-sein: Wie geht das aus? Wer in der Pause etwas erzählt und sofort sagt „Es war nur die Katze“, hat die Zuhörer verloren.
+Treffende Verben lassen die Leser sehen, was passiert. Damit sie auch weiterlesen wollen, braucht es noch etwas. Du kennst
+es aus der Pause: Manchen hört man bis zum Schluss zu, anderen nur drei Sätze lang.
 
 ### Wann klopft dein Herz?
 
@@ -73,7 +73,7 @@ besteht oft aus diesen Werkzeugen: „Ich griff nach der Klinke. Irgendwo tropft
 
 - Aufgabe `verzoegern` (unten)
 
-> (1) Am Abend sollte ich nur schnell den Müll hinausbringen. (2) Später wünschte ich, ich hätte bis morgen gewartet. (3) In der Tonne rumpelte es. (4) Ich fasste den Deckel, ließ wieder los, sah mich um und fasste noch einmal zu. (5) Deckel auf. Zwei Augen. Ein Fauchen. (6) Es war der dicke Waschbär aus Nachbars Garten.
+> (1) Am Abend sollte ich nur schnell den Müll hinausbringen. (2) Später wünschte ich, ich hätte bis zum nächsten Morgen gewartet. (3) In der Tonne rumpelte es. (4) Ich fasste den Deckel, ließ wieder los, sah mich um und fasste noch einmal zu. (5) Deckel auf. Zwei Augen. Ein Fauchen. (6) Es war der dicke Waschbär aus Nachbars Garten.
 >
 > – Für diese App geschrieben, 2026
 
@@ -90,7 +90,7 @@ besteht oft aus diesen Werkzeugen: „Ich griff nach der Klinke. Irgendwo tropft
 - Aufgabe: Ein Kind kommt abends in den Schuppen. Welcher Anfang macht dich neugierig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Im Schuppen lag wie immer unser alter, grüner Gartenschlauch. – Alles ist gesagt. Es gibt nichts zu erwarten.
+  - ✗ Im Schuppen lag unser Gartenschlauch. Er lag dort wie immer. – Alles ist gesagt. Es gibt nichts zu erwarten.
   - ✓ Die Schuppentür stand offen. Dabei schloss Opa sie immer ab. – Du fragst dich sofort: Wer war da? Etwas ist anders als sonst.
   - ✗ Der Schuppen ist aus Holz, hat ein Fenster und ist grün gestrichen. – Das beschreibt nur, wie er aussieht.
   - ✗ Im Schuppen war eine Katze, die sich dort ausruhte. – Die Auflösung steht schon da. Es bleibt keine Frage offen.
@@ -102,9 +102,9 @@ besteht oft aus diesen Werkzeugen: „Ich griff nach der Klinke. Irgendwo tropft
 
 - Aufgabe: Mit welchem Werkzeug wird die Frage offen gehalten?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Was, wenn Mama den Zettel schon gefunden hatte? – Gedanken und Gefühle; Unter meinem Bett schabte etwas, und dann quietschte leise eine Feder. – Geräusche; Licht aus. Tür zu. Niemand da. – kurze Sätze
+- Lösung: Was, wenn gar nicht Opa die Tür geöffnet hatte? – Gedanken und Gefühle; Drinnen schabte etwas, und dann quietschte leise eine Feder. – Geräusche; Stille. Ein Schatten. Schritte. – kurze Sätze
 - Erklärung: Alle drei halten die Frage offen.
-- Tipp der App: Frag bei jedem Satz: Was genau bekommt der Leser mit, und wie ist der Satz gebaut?
+- Tipp der App: Frag bei jedem Satz: Was genau bekommt man beim Lesen mit, und wie ist der Satz gebaut?
 - Link: [../?via=tutor#mittel-zuordnen](../?via=tutor#mittel-zuordnen)
 
 ### Aufgabe andeuten
@@ -113,7 +113,7 @@ besteht oft aus diesen Werkzeugen: „Ich griff nach der Klinke. Irgendwo tropft
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich hob den Deckel erst nur einen winzigen Spalt und sah noch einmal zur Tür. – Das Öffnen läuft schon: Es wird verzögert.
-  - ✓ Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen. – Halb verraten: Etwas Unangenehmes kommt.
+  - ✓ Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen. – Halb verraten: Unangenehmes kommt.
   - ✗ In der Dose lag ein Frosch, der mich mit großen Augen anstarrte. – Damit ist die Frage beantwortet.
   - ✗ Die Dose stand wie immer im Schrank neben den Tellern. – Dieser Satz stellt keine Frage.
 - Lösung: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen.
@@ -151,12 +151,12 @@ besteht oft aus diesen Werkzeugen: „Ich griff nach der Klinke. Irgendwo tropft
 - Aufgabe: Was passiert an Stelle 4 mit der Frage, was in der Tonne ist?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie wird zum ersten Mal angedeutet. – Angedeutet wird sie schon an Stelle 2: „Später wünschte ich ...“.
-  - ✓ Die Antwort wird hinausgeschoben. – Greifen, loslassen, umsehen: Das Öffnen wird hinausgeschoben.
+  - ✗ Sie taucht an dieser Stelle zum ersten Mal auf. – Die Frage entsteht schon an Stelle 3.
+  - ✓ Sie bleibt offen, die Antwort wird hinausgeschoben. – Greifen, loslassen, umsehen: Das Öffnen wird hinausgeschoben.
   - ✗ Sie wird beantwortet. – Die Antwort kommt erst an Stelle 6.
   - ✗ Sie wird durch eine neue Frage ersetzt. – Es geht um dieselbe Tonne.
-- Lösung: Die Antwort wird hinausgeschoben.
-- Erklärung: Die Verzögerung steht kurz vor der Auflösung.
+- Lösung: Sie bleibt offen, die Antwort wird hinausgeschoben.
+- Erklärung: Verzögert wird kurz davor.
 - Link: [../?via=tutor#satz-vier](../?via=tutor#satz-vier)
 
 ### Aufgabe spannung-ordnen
@@ -169,15 +169,15 @@ besteht oft aus diesen Werkzeugen: „Ich griff nach der Klinke. Irgendwo tropft
 
 ### Aufgabe mittel-schreiben
 
-- Aufgabe: Ida will ihre Stelle ins Lesebuch bringen und fragt: „Warum ist das so langweilig?“ Schreib Ida eine bessere Fassung in vier bis sechs Sätzen. Der Käfer darf bleiben.
+- Aufgabe: Ida will ihre Stelle ins Lesebuch bringen und fragt: „Warum ist das so langweilig?“ Antworte Ida in einem Satz, und schreib dann eine bessere Fassung in fünf bis acht Sätzen. Der Käfer darf bleiben.
 - Material:
   - „In meiner Brotdose bewegte sich etwas. Ich machte sie auf. Es war nur ein Marienkäfer.“
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Der Marienkäfer kommt erst im letzten Satz vor. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
-  - P2 (Inhalt) Zwischen dem Bewegen und dem Öffnen liegen mindestens zwei Schritte, die die Antwort hinausschieben. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
-  - P3 (Inhalt) Ein Geräusch oder ein Gedanke passt zur Dose, etwa ein Kratzen oder die Frage, was darin ist. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
+  - P1 (Inhalt) Ich habe Ida geschrieben, dass man schon im dritten Satz erfährt, was in der Dose ist. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
+  - P2 (Inhalt) In meiner Fassung kommt der Marienkäfer erst ganz am Ende vor. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
+  - P3 (Inhalt) Vor dem Öffnen schieben mindestens zwei Schritte die Antwort hinaus, darunter ein Geräusch oder ein Gedanke zur Dose. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
   - P4 (Inhalt) Direkt vor der Auflösung stehen kurze Sätze. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
-- Musterantwort: *Eine Möglichkeit:* In meiner Brotdose bewegte sich etwas. Schab, schab. Hatte ich heute Morgen wirklich nur Brot eingepackt? Ich legte die Hand auf den Deckel und zog sie wieder weg. Deckel auf. Ein roter Punkt. Ein Marienkäfer!
+- Musterantwort: *Eine Möglichkeit:* „Ida, man erfährt schon im dritten Satz, was es ist.“ In meiner Brotdose bewegte sich etwas. Schab, schab. Hatte ich heute Morgen wirklich nur Brot eingepackt? Ich legte die Hand auf den Deckel und zog sie wieder weg. Deckel auf. Ein roter Punkt. Ein Marienkäfer!
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#mittel-schreiben](../?via=tutor#mittel-schreiben)

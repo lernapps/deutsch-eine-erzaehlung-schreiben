@@ -44,8 +44,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Aus vorgegebenen Wörtern eine Geschichte planen, in der jedes wichtig ist.
 
 Bisher kamen die Ideen von dir. In der Klassenarbeit oder beim Lesebuch gibt oft jemand anderes Dinge vor: „Erzähl eine
-Geschichte mit diesen drei Wörtern.“ Wer sie nur irgendwo erwähnt, hat eine Geschichte, in der man sie auch weglassen
-könnte.
+Geschichte mit diesen drei Wörtern.“ Wie machst du daraus eine Geschichte und keine Aufzählung?
 
 ### Drei Wörter
 
@@ -196,7 +195,7 @@ Geschichte ohne Änderung weiter, trägt das Wort noch nicht.
 
 ### Aufgabe zwei-hoehepunkte
 
-- Aufgabe: Kim plant: „Ich finde im Wald eine Höhle. Ich rette ein Reh aus einem Zaun. Am nächsten Tag gewinne ich den Staffellauf.“ Was ist schwierig?
+- Aufgabe: Kim plant: „Ich finde im Wald eine Höhle. Ich rette ein Reh aus einem Zaun. Am nächsten Tag gewinne ich den Staffellauf.“ Was stimmt an Kims Plan nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Geschichte hat zu wenige Figuren, die miteinander sprechen. – Eine Geschichte kann auch mit einer Figur spannend sein.
@@ -216,8 +215,8 @@ Geschichte ohne Änderung weiter, trägt das Wort noch nicht.
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich habe gesagt, dass die Trompete nicht mitarbeitet: Ohne sie findet Luca über die Laterne trotzdem heim. Quelle: [/vorgaben/reizwoerter/#regel](../../../vorgaben/reizwoerter/#regel)
   - P2 (Inhalt) In meinem Plan löst die Trompete etwas aus oder löst das Problem, zum Beispiel hört jemand ihren Ton und hilft. Quelle: [/vorgaben/reizwoerter/#regel](../../../vorgaben/reizwoerter/#regel)
-  - P3 (Inhalt) Brücke und Nebel machen weiter das Problem, sie sind nicht bloß erwähnt. Quelle: [/vorgaben/reizwoerter/#regel](../../../vorgaben/reizwoerter/#regel)
+  - P3 (Inhalt) Brücke und Nebel machen zusammen das Problem: Auf der Brücke sieht man im Nebel kein Ufer. Quelle: [/vorgaben/reizwoerter/#regel](../../../vorgaben/reizwoerter/#regel)
   - P4 (Inhalt) Meine Geschichte hat genau einen Höhepunkt. Quelle: [/vorgaben/reizwoerter/#regel](../../../vorgaben/reizwoerter/#regel)
-- Musterantwort: *Eine Möglichkeit:* „Deine Trompete könntest du streichen, du findest ja auch so heim.“ **Plan:** Ich gehe zur Brücke, um Trompete zu üben. Nebel zieht auf, ich sehe das Ufer nicht. Ich blase, so laut ich kann. Mein Bruder hört den Ton. Wir gehen zusammen heim. **Höhepunkt:** Ich sah das Ufer nicht mehr. Meine Hände waren kalt. Ich setzte die Trompete an und blies, so laut ich konnte. „Hier bin ich!“, rief ich danach. Da antwortete eine Stimme aus dem Nebel.
+- Musterantwort: *Eine Möglichkeit:* „Deine Trompete könntest du streichen, du findest ja auch so heim.“ **Plan:** Ich gehe mit der Trompete über die lange Brücke. Nebel zieht auf, ich sehe kein Ufer. Ich blase, so laut ich kann. Mein Bruder hört den Ton. Wir gehen zusammen heim. **Höhepunkt:** Ich sah kein Ufer mehr. Meine Hände waren kalt. Ich setzte die Trompete an und blies, so laut ich konnte. Der Ton hallte über das Wasser. Stille. Dann rief eine Stimme aus dem Nebel: „Bleib stehen, ich komme!“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#reiz-schreiben](../?via=tutor#reiz-schreiben)

@@ -58,7 +58,7 @@ Das überzeugt nur, wenn sich die Figuren noch wie sie selbst benehmen.
 
 „Die Klappe“ bricht ab, während die Spannung noch steigt. Beim **Fortsetzen** fehlen darum noch Höhepunkt und Schluss.
 Deine Fortsetzung passt, wenn die Figuren bleiben, wie sie waren: Pia ist vorsichtig und holt erst Licht, Tom ist
-ungeduldig. Und wenn sie nichts vergisst, was schon geschah. „Pia sprang blind ins Dunkle“ passt nicht zu ihr, „Pia
+ungeduldig. Außerdem darf die Fortsetzung nichts vergessen, was schon geschah. „Pia sprang blind ins Dunkle“ passt nicht zu ihr, „Pia
 legte sich flach an den Rand und leuchtete“ schon. Beim **Umschreiben** erzählst du dieselben Ereignisse aus der Sicht
 einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
 
@@ -97,9 +97,14 @@ einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
 
 ### Aufgabe beleg
 
-- Aufgabe: Fortsetzen kannst du nur, was du kennst. Was zeigt welche Stelle?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Wir holen erst eine Lampe und sagen Oma Bescheid.“ – Pia ist vorsichtig.; Sie zählte die Schritte bis zum Haus. – Pia ist gründlich.; Tom packte sofort den eisernen Ring. – Tom ist ungeduldig.; Aus dem Dunkeln kam ein leises Klappern. – Zu den Figuren sagt das nichts, es macht neugierig.
+- Aufgabe: Fortsetzen kannst du nur, was du kennst. Welche Stellen zeigen, dass Pia vorsichtig ist?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Wir holen erst eine Lampe und sagen Oma Bescheid.“ – Pia sorgt für Licht und Hilfe, bevor etwas passiert.
+  - ✓ Sie zählte die Schritte bis zum Haus. – Sie will die Stelle sicher wiederfinden.
+  - ✗ Tom packte sofort den eisernen Ring. – Das zeigt etwas über Tom, er ist ungeduldig.
+  - ✗ Aus dem Dunkeln kam ein leises Klappern. – Das macht neugierig, sagt aber nichts über Pia.
+- Lösung: „Wir holen erst eine Lampe und sagen Oma Bescheid.“; Sie zählte die Schritte bis zum Haus.
 - Erklärung: Eine Eigenschaft belegst du mit dem, was eine Figur sagt oder tut.
 - Link: [../?via=tutor#beleg](../?via=tutor#beleg)
 
@@ -120,7 +125,7 @@ einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
 
 - Aufgabe: Tom erzählt, was unten geschah. Bring seine Sätze in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Ich stieg die Leiter hinunter., 2. Unten rutschte ich aus., 3. Im Dunkeln stieß ich gegen Blech., 4. Da rief oben Pia mit der Lampe.
+- Lösung: 1. Ich stieg die Leiter hinunter., 2. Unten rutschte ich aus., 3. Dabei stieß ich gegen Blech, und es schepperte., 4. Da rief oben Pia mit der Lampe.
 - Erklärung: So wächst die Spannung und löst sich.
 - Tipp der App: Frag: Was muss vorher geschehen sein?
 - Link: [../?via=tutor#fortsetzung-ordnen](../?via=tutor#fortsetzung-ordnen)
@@ -155,14 +160,14 @@ einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
 
 - Aufgabe: Otto hat „Die Klappe“ für das Lesebuch weitergeschrieben. Sag Otto, was nicht zur Geschichte passt, und schreib eine bessere Fortsetzung in mindestens sechs Sätzen.
 - Material:
-
+  - „Pia warf die Lampe weg und kletterte hinterher. Unten sagte Tom: ‚Ich habe gehört, wie du Oma alles erzählt hast.‘ Dann war alles wieder gut.“
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Pia springt nicht blind. Sie ist vorsichtig, leuchtet hinunter oder wartet auf Oma. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
-  - P2 (Inhalt) Tom sagt nichts über Pias Zählen: Sie zählte auf dem Weg zum Haus, das konnte er nicht wissen. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
+  - P1 (Inhalt) Pia wirft die Lampe nicht weg. Sie ist vorsichtig, leuchtet hinunter oder wartet auf Oma. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
+  - P2 (Inhalt) Tom hat nicht gehört, was Pia Oma erzählt hat: Er war da schon unten, und das Haus ist weit weg. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
   - P3 (Inhalt) Meine Fortsetzung erklärt das Klappern aus dem Dunkeln. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
   - P4 (Inhalt) Vor dem Schluss gibt es einen Höhepunkt, an dem sich klärt, was mit Tom ist. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
-- Musterantwort: *Eine Möglichkeit:* „Otto, Pia würde nie einfach springen, und Tom weiß nichts vom Zählen. Außerdem fehlt der Höhepunkt.“ Pia hielt die Lampe über das Loch. „Tom?“, rief sie. Wieder klapperte es. Sie wartete, bis Oma neben ihr kniete, und dann stiegen beide vorsichtig hinab. Unten hockte Tom zwischen alten Milchkannen, die er beim Stolpern umgeworfen hatte. „Ich wollte nur kurz gucken“, murmelte er. Oma lachte, und Pia zählte erleichtert die Stufen nach oben.
+- Musterantwort: *Eine Möglichkeit:* „Otto, Pia würde die Lampe nie wegwerfen, und Tom kann nichts gehört haben. Außerdem fehlt der Höhepunkt.“ Pia hielt die Lampe über das Loch. „Tom?“, rief sie. Wieder klapperte es. Sie wartete, bis Oma neben ihr kniete, und dann stiegen beide vorsichtig hinab. Unten hockte Tom zwischen alten Milchkannen, die er beim Stolpern umgeworfen hatte. „Ich wollte nur kurz gucken“, murmelte er. Oma lachte, und Pia zählte erleichtert die Stufen nach oben.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#fortsetzung-schreiben](../?via=tutor#fortsetzung-schreiben)
 
@@ -177,6 +182,6 @@ einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
   - P2 (Inhalt) Was fehlt, verschwindet im Spannungsaufbau, und wo es ist, erfährt man erst am Höhepunkt. Quelle: [/aufbau/kurve-pruefen/#regel](../../../aufbau/kurve-pruefen/#regel)
   - P3 (Inhalt) Am Höhepunkt handelt die ängstliche Figur selbst, und man merkt ihr die Angst an. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
   - P4 (Inhalt) Den Höhepunkt habe ich gedehnt, mit mindestens einem Satz wörtlicher Rede. Quelle: [/spannend/hoehepunkt-dehnen/#regel](../../../spannend/hoehepunkt-dehnen/#regel)
-- Musterantwort: *Eine Möglichkeit:* Beim Schulfest half Mina am Kuchenstand, weil sie dort mit niemandem reden musste. Da merkte sie, dass die Kasse mit dem Geld für den Klassenausflug weg war. Alle suchten, niemand fand sie. Schließlich sah Mina etwas Blaues unter der Bühne, auf der gerade der Chor sang. Ihr Herz klopfte. Sie kniete sich hin, kroch unter den Vorhang und streckte die Hand aus. „Halt, hier ist sie!“, rief sie so laut, dass der Chor verstummte. Am Abend durfte Mina die Kasse selbst zur Lehrerin tragen.
+- Musterantwort: *Eine Möglichkeit.* Plan: Schulfest, Kuchenstand · Kasse weg · alle suchen · Mina kriecht unter die Bühne · Kasse zurück Beim Schulfest half Mina am Kuchenstand. Sie war so ängstlich, dass sie nicht einmal allein in den Keller ging. Da merkte sie, dass die Kasse mit dem Geld für den Klassenausflug weg war. Alle suchten, niemand fand sie. Schließlich sah Mina etwas Blaues unter der Bühne. Dort war es stockdunkel. Ihr Herz klopfte. Was, wenn da eine Ratte saß? Sie kniete sich hin und schob den Vorhang zur Seite. Staub kitzelte in ihrer Nase. Langsam streckte sie die Hand aus. Etwas Kaltes! „Ich hab sie!“, rief Mina so laut, dass oben der Chor verstummte. Am Abend trug sie die Kasse selbst zur Lehrerin.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-geschichte](../?via=tutor#eigene-geschichte)

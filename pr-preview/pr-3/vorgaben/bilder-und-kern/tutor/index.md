@@ -54,7 +54,9 @@ Urlaubsfotos, die du jemandem zeigst: Die Bilder sind Augenblicke, das Dazwische
 
 Beim Ordnen hast du etwas erschlossen, was auf keinem Bild steht: Der Flicken muss nach dem Hängenbleiben gekommen
 sein. Genau das gehört in deine Geschichte, also auch, was zwischen den Bildern passiert, was jemand denkt und sagt.
-Ein Erzählkern ist eine knappe Nachricht, zum Beispiel „Eine Katze fährt mit dem Linienbus“. Daraus machst du eine
+
+
+Manchmal bekommst du statt Bildern nur einen Satz, einen **Erzählkern**, zum Beispiel „Eine Katze fährt mit dem Linienbus“. Auch hier fehlt das Dazwischen. Du machst daraus eine
 Geschichte mit allen vier Teilen: Nachmittag an der Haltestelle, die Katze springt hinein, an der Endstation läuft sie
 zu einer Haustür, dort wohnt sie. Namen und Einzelheiten darfst du erfinden. „Die Katze blieb zu Hause“ widerspricht
 dem Kern.
@@ -143,7 +145,7 @@ Ein neuer Erzählkern: **„Ein Mädchen findet einen Schlüssel und öffnet dam
 
 ### Aufgabe bilder-schreiben
 
-- Aufgabe: Die Lesebuch-Redaktion schickt dir die vier Bilder: „Bitte eine Geschichte dazu.“ Ordne die Bilder im Kopf und erzähle die Geschichte in sechs bis zehn Sätzen. Erfinde, was zwischen den Bildern passiert.
+- Aufgabe: Die Lesebuch-Redaktion schickt dir die vier Bilder: „Bitte eine Geschichte dazu.“ Das Kind heißt Jana. Ordne die Bilder im Kopf und erzähle die Geschichte in sechs bis zehn Sätzen. Erfinde, was zwischen den Bildern passiert.
 - Material:
   - Bild: Vier Zeichnungen. Bild A: Ein Kind steigt auf einer Leiter zu einem Drachen im Baum. Bild B: Ein Kind lässt einen Drachen fliegen. Bild C: Ein Kind hält einen Drachen mit Flicken, die Sonne geht unter. Bild D: Der Drachen hängt im Baum, das Kind hält die Schnur. Bildunterschrift: Die Bildfolge. Die Reihenfolge findest du selbst.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
