@@ -48,7 +48,7 @@ Das überzeugt nur, wenn sich die Figuren noch wie sie selbst benehmen.
 
 ### Ein offenes Ende
 
-> **Die Klappe.** Hinter dem Schuppen fanden Pia und ihr Bruder Tom eine hölzerne Klappe im Boden. Tom packte sofort den eisernen Ring. „Warte“, sagte Pia. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Sie zählte die Schritte bis zum Haus, damit sie die Stelle wiederfand. Als sie mit der Lampe zurückkam, stand die Klappe offen, und Tom war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
+> **Die Klappe.** Hinter dem Schuppen fanden Tom und seine Schwester Pia eine hölzerne Klappe im Boden. Pia packte sofort den eisernen Ring. „Warte“, sagte Tom. „Wir holen erst eine Lampe und sagen Oma Bescheid.“ Er zählte die Schritte bis zum Haus, damit er die Stelle wiederfand. Als er mit der Lampe zurückkam, stand die Klappe offen, und Pia war nirgends zu sehen. Aus dem Dunkeln kam ein leises Klappern.
 >
 > – Für diese App geschrieben, 2026
 
@@ -57,8 +57,8 @@ Das überzeugt nur, wenn sich die Figuren noch wie sie selbst benehmen.
 ### So passt es
 
 „Die Klappe“ bricht ab, während die Spannung noch steigt. Beim **Fortsetzen** fehlen darum noch Höhepunkt und Schluss.
-Deine Fortsetzung passt, wenn die Figuren bleiben, wie sie waren: Pia ist vorsichtig und holt erst Licht, Tom ist
-ungeduldig. Außerdem darf die Fortsetzung nichts vergessen, was schon geschah. „Pia sprang blind ins Dunkle“ passt nicht zu ihr, „Pia
+Deine Fortsetzung passt, wenn die Figuren bleiben, wie sie waren: Tom ist vorsichtig und holt erst Licht, Pia ist
+ungeduldig. Außerdem darf die Fortsetzung nichts vergessen, was schon geschah. „Tom sprang blind ins Dunkle“ passt nicht zu ihm, „Tom
 legte sich flach an den Rand und leuchtete“ schon. Beim **Umschreiben** erzählst du dieselben Ereignisse aus der Sicht
 einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
 
@@ -87,9 +87,9 @@ einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
 - Aufgabe: An welcher Stelle der Erzählkurve bricht die Geschichte ab?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ In der Einleitung, bevor etwas passiert ist. – Die Klappe ist offen, Tom ist weg: Es ist längst etwas passiert.
+  - ✗ In der Einleitung, bevor etwas passiert ist. – Die Klappe ist offen, Pia ist weg: Es ist längst etwas passiert.
   - ✓ Im Spannungsaufbau, vor der Entscheidung. – Das Problem ist groß, aber noch ist nichts entschieden.
-  - ✗ Beim Höhepunkt, an dem sich alles klärt. – Noch weiß niemand, wo Tom ist.
+  - ✗ Beim Höhepunkt, an dem sich alles klärt. – Noch weiß niemand, wo Pia ist.
   - ✗ Im Schluss, wenn die Spannung sinkt. – Die Spannung steigt gerade.
 - Lösung: Im Spannungsaufbau, vor der Entscheidung.
 - Erklärung: Deine Fortsetzung braucht also noch Höhepunkt und Schluss.
@@ -97,62 +97,62 @@ einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
 
 ### Aufgabe beleg
 
-- Aufgabe: Fortsetzen kannst du nur, was du kennst. Welche Stellen zeigen, dass Pia vorsichtig ist?
+- Aufgabe: Fortsetzen kannst du nur, was du kennst. Welche Stellen zeigen, dass Tom vorsichtig ist?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Wir holen erst eine Lampe und sagen Oma Bescheid.“ – Pia sorgt für Licht und Hilfe, bevor etwas passiert.
-  - ✓ Sie zählte die Schritte bis zum Haus. – Sie will die Stelle sicher wiederfinden.
-  - ✗ Tom packte sofort den eisernen Ring. – Das zeigt etwas über Tom, er ist ungeduldig.
-  - ✗ Aus dem Dunkeln kam ein leises Klappern. – Das macht neugierig, sagt aber nichts über Pia.
-- Lösung: „Wir holen erst eine Lampe und sagen Oma Bescheid.“; Sie zählte die Schritte bis zum Haus.
+  - ✓ „Wir holen erst eine Lampe und sagen Oma Bescheid.“ – Tom sorgt für Licht und Hilfe, bevor etwas passiert.
+  - ✓ Er zählte die Schritte bis zum Haus. – Er will die Stelle sicher wiederfinden.
+  - ✗ Pia packte sofort den eisernen Ring. – Das zeigt etwas über Pia, sie ist ungeduldig.
+  - ✗ Aus dem Dunkeln kam ein leises Klappern. – Das macht neugierig, sagt aber nichts über Tom.
+- Lösung: „Wir holen erst eine Lampe und sagen Oma Bescheid.“; Er zählte die Schritte bis zum Haus.
 - Erklärung: Eine Eigenschaft belegst du mit dem, was eine Figur sagt oder tut.
 - Link: [../?via=tutor#beleg](../?via=tutor#beleg)
 
 ### Aufgabe fortsetzung
 
-- Aufgabe: Welche Fortsetzung passt zu Pia und zum bisherigen Geschehen?
+- Aufgabe: Welche Fortsetzung passt zu Tom und zum bisherigen Geschehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Pia stieg mit der Lampe sofort allein hinunter, um ihren Bruder zu holen. – Mutig und lieb, aber Pia will erst Oma Bescheid sagen.
-  - ✓ Pia leuchtete hinunter, rief nach Tom und wartete, bis Oma neben ihr stand. – Sie bleibt vorsichtig, und das Klappern wird zum nächsten Schritt.
-  - ✗ Pia rief Oma, die beiden schlossen die Klappe und aßen drinnen Kuchen. – Dann ist Tom vergessen, und die Spannung wird nie gelöst.
-  - ✗ Tom saß am Küchentisch und sagte, eine Klappe habe es nie gegeben. – Er widerspricht dem, was beide gesehen haben.
-- Lösung: Pia leuchtete hinunter, rief nach Tom und wartete, bis Oma neben ihr stand.
+  - ✗ Tom stieg mit der Lampe sofort allein hinunter, um seine Schwester zu holen. – Mutig und lieb, aber Tom will erst Oma Bescheid sagen.
+  - ✓ Tom leuchtete hinunter, rief nach Pia und wartete, bis Oma neben ihm stand. – Er bleibt vorsichtig, und das Klappern wird zum nächsten Schritt.
+  - ✗ Tom rief Oma, die beiden schlossen die Klappe und aßen drinnen Kuchen. – Dann ist Pia vergessen, und die Spannung wird nie gelöst.
+  - ✗ Pia saß am Küchentisch und sagte, eine Klappe habe es nie gegeben. – Sie widerspricht dem, was beide gesehen haben.
+- Lösung: Tom leuchtete hinunter, rief nach Pia und wartete, bis Oma neben ihm stand.
 - Erklärung: Eine gute Fortsetzung wächst aus Figuren und Ereignissen.
 - Link: [../?via=tutor#fortsetzung](../?via=tutor#fortsetzung)
 
 ### Aufgabe fortsetzung-ordnen
 
-- Aufgabe: Tom erzählt, was unten geschah. Bring seine Sätze in die richtige Reihenfolge.
+- Aufgabe: Pia erzählt, was unten geschah. Bring ihre Sätze in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Ich stieg die Leiter hinunter., 2. Unten rutschte ich aus., 3. Dabei stieß ich gegen Blech, und es schepperte., 4. Da rief oben Pia mit der Lampe.
+- Lösung: 1. Ich stieg die Leiter hinunter., 2. Unten rutschte ich aus., 3. Dabei stieß ich gegen Blech, und es schepperte., 4. Da rief oben Tom mit der Lampe.
 - Erklärung: So wächst die Spannung und löst sich.
 - Tipp der App: Frag: Was muss vorher geschehen sein?
 - Link: [../?via=tutor#fortsetzung-ordnen](../?via=tutor#fortsetzung-ordnen)
 
 ### Aufgabe widerspruch
 
-- Aufgabe: Diese Fortsetzung hat einen Fehler: „Ohne Lampe stieg Pia die Leiter hinunter. Unten saß Tom und hielt einen alten Kessel.“ Welchen?
+- Aufgabe: Diese Fortsetzung hat einen Fehler: „Ohne Lampe stieg Tom die Leiter hinunter. Unten saß Pia und hielt einen alten Kessel.“ Welchen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Tom darf keinen Kessel finden. – Was er findet, darfst du erfinden.
-  - ✓ Pia hatte doch eine Lampe geholt und ist vorsichtig. – Sie ging extra die Lampe holen. Dass sie ohne Lampe hinuntersteigt, widerspricht dem Text und ihrem Wesen.
+  - ✗ Pia darf keinen Kessel finden. – Was sie findet, darfst du erfinden.
+  - ✓ Tom hatte doch eine Lampe geholt und ist vorsichtig. – Er ging extra die Lampe holen. Dass er ohne Lampe hinuntersteigt, widerspricht dem Text und seinem Wesen.
   - ✗ Die Leiter ist zu kurz beschrieben. – Wie lang sie ist, ist nicht wichtig.
-  - ✗ Tom darf unten nicht sitzen, er muss verschwunden bleiben. – Wo Tom wieder auftaucht, darfst du selbst entscheiden.
-- Lösung: Pia hatte doch eine Lampe geholt und ist vorsichtig.
+  - ✗ Pia darf unten nicht sitzen, sie muss verschwunden bleiben. – Wo Pia wieder auftaucht, darfst du selbst entscheiden.
+- Lösung: Tom hatte doch eine Lampe geholt und ist vorsichtig.
 - Erklärung: Lies die Vorlage noch einmal, bevor du deine Fortsetzung schreibst.
 - Link: [../?via=tutor#widerspruch](../?via=tutor#widerspruch)
 
 ### Aufgabe umschreiben
 
-- Aufgabe: Umschreiben aus Toms Sicht: Welcher Satz passt?
+- Aufgabe: Umschreiben aus Pias Sicht: Welcher Satz passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ich wollte nur kurz hineinschauen, während Pia die Lampe holte. – Er erzählt in der Ich-Form, was er selbst tut und will.
-  - ✗ Ich wusste, dass Pia genau dreißig Schritte zum Haus gezählt hatte. – Was Pia zählt, kann er nicht wissen.
-  - ✗ Tom wollte nur kurz hineinschauen, während Pia die Lampe holte. – Er erzählt nicht mit „ich“.
-  - ✗ Ich holte zuerst die Lampe und sagte Oma Bescheid. – Das hat Pia getan. Die Handlung bleibt.
-- Lösung: Ich wollte nur kurz hineinschauen, während Pia die Lampe holte.
+  - ✓ Ich wollte nur kurz hineinschauen, während Tom die Lampe holte. – Sie erzählt in der Ich-Form, was sie selbst tut und will.
+  - ✗ Ich wusste, dass Tom genau dreißig Schritte zum Haus gezählt hatte. – Was Tom zählt, kann sie nicht wissen.
+  - ✗ Pia wollte nur kurz hineinschauen, während Tom die Lampe holte. – Hier erzählt niemand mit „ich“.
+  - ✗ Ich holte zuerst die Lampe und sagte Oma Bescheid. – Das hat Tom getan. Die Handlung bleibt.
+- Lösung: Ich wollte nur kurz hineinschauen, während Tom die Lampe holte.
 - Erklärung: Beim Umschreiben ändert sich, wer erzählt, nicht was geschieht.
 - Link: [../?via=tutor#umschreiben](../?via=tutor#umschreiben)
 
@@ -160,14 +160,14 @@ einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
 
 - Aufgabe: Otto hat „Die Klappe“ für das Lesebuch weitergeschrieben. Sag Otto, was nicht zur Geschichte passt, und schreib eine bessere Fortsetzung in mindestens sechs Sätzen.
 - Material:
-  - „Pia warf die Lampe weg und kletterte hinterher. Unten sagte Tom: ‚Ich habe gehört, wie du Oma alles erzählt hast.‘ Dann war alles wieder gut.“
+  - „Tom warf die Lampe weg und kletterte hinterher. Unten sagte Pia: ‚Ich habe gehört, wie du Oma alles erzählt hast.‘ Dann war alles wieder gut.“
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Pia wirft die Lampe nicht weg. Sie ist vorsichtig, leuchtet hinunter oder wartet auf Oma. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
-  - P2 (Inhalt) Tom hat nicht gehört, was Pia Oma erzählt hat: Er war da schon unten, und das Haus ist weit weg. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
+  - P1 (Inhalt) Tom wirft die Lampe nicht weg. Er ist vorsichtig, leuchtet hinunter oder wartet auf Oma. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
+  - P2 (Inhalt) Pia hat nicht gehört, was Tom Oma erzählt hat: Sie war da schon unten, und das Haus ist weit weg. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
   - P3 (Inhalt) Meine Fortsetzung erklärt das Klappern aus dem Dunkeln. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
-  - P4 (Inhalt) Vor dem Schluss gibt es einen Höhepunkt, an dem sich klärt, was mit Tom ist. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
-- Musterantwort: *Eine Möglichkeit:* „Otto, Pia würde die Lampe nie wegwerfen, und Tom kann nichts gehört haben. Außerdem fehlt der Höhepunkt.“ Pia hielt die Lampe über das Loch. „Tom?“, rief sie. Wieder klapperte es. Sie wartete, bis Oma neben ihr kniete, und dann stiegen beide vorsichtig hinab. Unten hockte Tom zwischen alten Milchkannen, die er beim Stolpern umgeworfen hatte. „Ich wollte nur kurz gucken“, murmelte er. Oma lachte, und Pia zählte erleichtert die Stufen nach oben.
+  - P4 (Inhalt) Vor dem Schluss gibt es einen Höhepunkt, an dem sich klärt, was mit Pia ist. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
+- Musterantwort: *Eine Möglichkeit:* „Otto, Tom würde die Lampe nie wegwerfen, und Pia kann nichts gehört haben. Außerdem fehlt der Höhepunkt.“ Tom hielt die Lampe über das Loch. „Pia?“, rief er. Wieder klapperte es. Er wartete, bis Oma neben ihm kniete, und dann stiegen beide vorsichtig hinab. Unten hockte Pia zwischen alten Milchkannen, die sie beim Stolpern umgeworfen hatte. „Ich wollte nur kurz gucken“, murmelte sie. Oma lachte, und Tom zählte erleichtert die Stufen nach oben.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#fortsetzung-schreiben](../?via=tutor#fortsetzung-schreiben)
 
@@ -182,6 +182,6 @@ einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
   - P2 (Inhalt) Was fehlt, verschwindet im Spannungsaufbau, und wo es ist, erfährt man erst am Höhepunkt. Quelle: [/aufbau/kurve-pruefen/#regel](../../../aufbau/kurve-pruefen/#regel)
   - P3 (Inhalt) Am Höhepunkt handelt die ängstliche Figur selbst, und man merkt ihr die Angst an. Quelle: [/fortsetzen/weiterschreiben/#regel](../../../fortsetzen/weiterschreiben/#regel)
   - P4 (Inhalt) Den Höhepunkt habe ich gedehnt, mit mindestens einem Satz wörtlicher Rede. Quelle: [/spannend/hoehepunkt-dehnen/#regel](../../../spannend/hoehepunkt-dehnen/#regel)
-- Musterantwort: *Eine Möglichkeit.* Plan: Schulfest, Kuchenstand · Kasse weg · alle suchen · Mina kriecht unter die Bühne · Kasse zurück Beim Schulfest half Mina am Kuchenstand. Sie war so ängstlich, dass sie nicht einmal allein in den Keller ging. Da merkte sie, dass die Kasse mit dem Geld für den Klassenausflug weg war. Alle suchten, niemand fand sie. Schließlich sah Mina etwas Blaues unter der Bühne. Dort war es stockdunkel. Ihr Herz klopfte. Was, wenn da eine Ratte saß? Sie kniete sich hin und schob den Vorhang zur Seite. Staub kitzelte in ihrer Nase. Langsam streckte sie die Hand aus. Etwas Kaltes! „Ich hab sie!“, rief Mina so laut, dass oben der Chor verstummte. Am Abend trug sie die Kasse selbst zur Lehrerin.
+- Musterantwort: *Eine Möglichkeit.* Plan: Schulfest, Kuchenstand · Kasse weg · alle suchen · Milo kriecht unter die Bühne · Kasse zurück Beim Schulfest half Milo am Kuchenstand. Er war so ängstlich, dass er nicht einmal allein in den Keller ging. Da merkte er, dass die Kasse mit dem Geld für den Klassenausflug weg war. Alle suchten, niemand fand sie. Schließlich sah Milo etwas Blaues unter der Bühne. Dort war es stockdunkel. Sein Herz klopfte. Was, wenn da eine Ratte saß? Er kniete sich hin und schob den Vorhang zur Seite. Staub kitzelte in seiner Nase. Langsam streckte er die Hand aus. Etwas Kaltes! „Ich hab sie!“, rief Milo so laut, dass oben der Chor verstummte. Am Abend trug er die Kasse selbst zur Lehrerin.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-geschichte](../?via=tutor#eigene-geschichte)
