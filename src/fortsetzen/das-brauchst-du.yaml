@@ -7,6 +7,9 @@ scope: |
 blocks:
   - type: text
     text: |
+      Wenn du eine Geschichte weiterschreibst, müssen die Figuren dieselben bleiben. Dafür musst du wissen, wie sie
+      sind.
+
       Kannst du das schon? Ich kann beschreiben, wie eine Figur ist, was sie fühlt und warum sie so handelt.
 
       - **Eigenschaft:** wie jemand meistens ist, zum Beispiel hilfsbereit.

@@ -6,6 +6,10 @@ competencies:
 scope: |
   Eine Geschichte fortsetzen: Die Fortsetzung passt zu den Eigenschaften und Wünschen der Figuren und zu dem, was vorher geschah. Sie widerspricht nichts. Umschreiben: Dieselbe Geschichte aus der Sicht einer anderen Figur erzählen.
 blocks:
+  - type: text
+    text: |
+      Eine Leerstelle füllst du mitten in der Geschichte. Fehlt das Ende, schreibst du weiter, wie Fans eine Serie weitererzählen.
+      Das überzeugt nur, wenn sich die Figuren noch wie sie selbst benehmen.
   - type: section
     id: einstieg
     title: Ein offenes Ende
@@ -41,15 +45,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Beim **Fortsetzen** schreibst du weiter. Deine Fortsetzung passt, wenn
+          „Die Klappe“ bricht ab, während die Spannung noch steigt. Beim **Fortsetzen** fehlen darum noch Höhepunkt und Schluss.
+          Deine Fortsetzung passt, wenn die Figuren bleiben, wie sie waren: Pia ist vorsichtig und holt erst Licht, Tom ist
+          ungeduldig. Und wenn sie nichts vergisst, was schon geschah. „Pia sprang blind ins Dunkle“ passt nicht zu ihr, „Pia
+          legte sich flach an den Rand und leuchtete“ schon. Beim **Umschreiben** erzählst du dieselben Ereignisse aus der Sicht
+          einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
 
-          - die Figuren so bleiben, wie sie waren (**Eigenschaften** und Wünsche),
-          - sie nichts vergisst oder **widerspricht**, was schon geschah,
-          - sie zu einem Höhepunkt und einem Schluss führt.
-
-          **Probe:** Würde Pia das tun? **So nicht:** „Pia sprang blind ins Dunkle.“ **Passt:** „Pia legte sich flach an den Rand und leuchtete.“
-
-          Beim **Umschreiben** erzählst du dieselben Ereignisse neu, etwa aus der Sicht einer anderen Figur. Frag wieder: Kann sie das wissen?
+          **Merke: Frag bei jedem Schritt: Würde diese Figur das tun?**
   - type: section
     id: uebung
     title: Übung
@@ -146,43 +148,51 @@ blocks:
       - type: open-task
         id: fortsetzung-schreiben
         task: |
-          Wähle: Setze „Die Klappe“ bis zum Schluss fort, **oder** erzähle sie aus Toms Sicht in der Ich-Form neu. Was unten geschah, darfst du erfinden, solange es dem Text nicht widerspricht. Schreib mindestens sechs Sätze.
+          Otto hat „Die Klappe“ für das Lesebuch weitergeschrieben. Sag Otto, was nicht zur Geschichte passt, und schreib eine
+          bessere Fortsetzung in mindestens sechs Sätzen.
+        material:
+          - type: text
+            text: |
+              „Pia sprang ohne zu zögern ins Dunkle. Unten rief Tom: ‚Ich weiß, dass du die Schritte bis zum Haus gezählt hast!‘
+              Dann war alles wieder gut.“
         points:
-          - text: Die Figuren bleiben so, wie sie im Text sind.
+          - text: Pia springt nicht blind. Sie ist vorsichtig, leuchtet hinunter oder wartet auf Oma.
             source: /fortsetzen/weiterschreiben/#regel
-          - text: Nichts widerspricht dem, was vorher geschah.
+          - text: "Tom sagt nichts über Pias Zählen: Sie zählte auf dem Weg zum Haus, das konnte er nicht wissen."
             source: /fortsetzen/weiterschreiben/#regel
-          - text: Die Fortsetzung führt zu Höhepunkt und Schluss, oder du erzählst nur, was Tom wissen kann.
+          - text: Meine Fortsetzung erklärt das Klappern aus dem Dunkeln.
             source: /fortsetzen/weiterschreiben/#regel
-          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
-            kind: form
+          - text: Vor dem Schluss gibt es einen Höhepunkt, an dem sich klärt, was mit Tom ist.
+            source: /fortsetzen/weiterschreiben/#regel
         solution: |
-          *Eine Möglichkeit (Fortsetzung):* Pia hielt die Lampe über das Loch. „Tom?“, rief sie. Wieder klapperte es. Sie wartete, bis Oma neben ihr kniete, und dann stiegen beide vorsichtig hinab. Unten hockte Tom zwischen alten Milchkannen, die er beim Stolpern umgeworfen hatte. „Ich wollte nur kurz gucken“, murmelte er. Oma lachte, und Pia zählte erleichtert die Stufen nach oben.
+          *Eine Möglichkeit:* „Otto, Pia würde nie einfach springen, und Tom weiß nichts vom Zählen. Außerdem fehlt der
+          Höhepunkt.“
 
-          *Eine Möglichkeit (Toms Sicht):* Pia wollte erst die Lampe holen, aber so lange konnte ich nicht warten. Ich zog die Klappe auf und stieg hinunter. Auf der dritten Sprosse rutschte ich ab. Ich saß im Stockdunkeln, und bei jeder Bewegung schepperte es. Endlich fiel Licht auf mein Gesicht. „Du hättest warten sollen“, sagte Pia.
-      - type: text
-        text: |
-          Deine ganze **Erzähl-Checkliste**:
-
-          1. Hat meine Geschichte Einleitung, Hauptteil mit Höhepunkt und Schluss?
-          2. Steigt die Spannung bis zum Höhepunkt, mit wörtlicher Rede und treffenden Verben?
-          3. Kommen alle Vorgaben vor, und tragen sie meine Geschichte?
-          4. Halte ich die Reihenfolge der Vorlage ein, erzähle ich mit eigenen Worten, und weiß meine Erzählfigur nur, was sie wissen kann?
-          5. Passt meine Fortsetzung zu den Figuren und zum Geschehen?
+          Pia hielt die Lampe über das Loch. „Tom?“, rief sie. Wieder klapperte es. Sie wartete, bis Oma neben ihr kniete, und
+          dann stiegen beide vorsichtig hinab. Unten hockte Tom zwischen alten Milchkannen, die er beim Stolpern umgeworfen
+          hatte. „Ich wollte nur kurz gucken“, murmelte er. Oma lachte, und Pia zählte erleichtert die Stufen nach oben.
       - type: open-task
         id: eigene-geschichte
         task: |
-          Zum Abschluss: Nimm den eigenen Plan, den du auf der Seite „Die Kurve prüfen“ unter „Jetzt du“ gemacht hast, oder mach einen neuen in Stichworten. Schreib daraus deine ganze Geschichte. Überarbeite sie danach mit den Fragen 1 bis 3.
+          Jetzt kommt dein Beitrag. Plane ihn zuerst in Stichworten auf der Erzählkurve, schreib ihn dann ganz, und prüf ihn
+          mit der Liste.
+        material:
+          - type: text
+            text: |
+              **Auftrag der Lesebuch-Redaktion:** „Die Geschichte spielt auf dem Schulfest. Etwas Wichtiges ist plötzlich weg.
+              Eine Figur, die sonst ängstlich ist, muss etwas tun.“
         points:
-          - text: Die Geschichte hat Einleitung, Hauptteil mit Höhepunkt und Schluss.
+          - text: In der Einleitung sind wir auf dem Schulfest, und noch fehlt nichts.
             source: /aufbau/erzaehlkurve/#regel
-          - text: Die Spannung steigt bis zum Höhepunkt.
-            source: /spannend/hoehepunkt-dehnen/#regel
-          - text: Treffende Verben und wörtliche Rede kommen vor.
-            source: /spannend/treffende-verben/#regel
-          - text: Alles aus deinem Plan kommt vor und ist für die Handlung wichtig.
+          - text: Was fehlt, verschwindet im Spannungsaufbau, und wo es ist, erfährt man erst am Höhepunkt.
             source: /aufbau/kurve-pruefen/#regel
-          - text: Du erzählst in der Vergangenheit und in ganzen Sätzen.
-            kind: form
+          - text: Am Höhepunkt handelt die ängstliche Figur selbst, und man merkt ihr die Angst an.
+            source: /fortsetzen/weiterschreiben/#regel
+          - text: Den Höhepunkt habe ich gedehnt, mit mindestens einem Satz wörtlicher Rede.
+            source: /spannend/hoehepunkt-dehnen/#regel
         solution: |
-          *Ein Anfang, wie er klingen kann:* Beim Sportfest stand ich als Letzte in der Staffel. Mein Schnürsenkel hing lose, aber ich sah nur auf den Stab, der gleich kommen musste.
+          *Eine Möglichkeit:* Beim Schulfest half Mina am Kuchenstand, weil sie dort mit niemandem reden musste. Da merkte sie,
+          dass die Kasse mit dem Geld für den Klassenausflug weg war. Alle suchten, niemand fand sie. Schließlich sah Mina etwas
+          Blaues unter der Bühne, auf der gerade der Chor sang. Ihr Herz klopfte. Sie kniete sich hin, kroch unter den Vorhang
+          und streckte die Hand aus. „Halt, hier ist sie!“, rief sie so laut, dass der Chor verstummte. Am Abend durfte Mina die
+          Kasse selbst zur Lehrerin tragen.
