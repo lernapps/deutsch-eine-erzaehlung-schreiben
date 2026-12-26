@@ -8,9 +8,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Dein Plan steht auf der Kurve. Ob jemand die Stelle vor sich sieht, entscheidet jetzt jedes einzelne Wort. Liest
-      jemand im Lesebuch „Er ging zur Tür“, weiß niemand: Schleicht er, weil alle schlafen, oder stapft er, weil er sauer
-      ist?
+      Dein Plan steht auf der Kurve. Ob jemand beim Lesen die Stelle vor sich sieht, entscheidet jetzt jedes einzelne Wort.
+      Du merkst es, wenn dir jemand etwas erzählt und du fragen musst: „Ja, aber wie hat er das gemacht?“
   - type: section
     id: einstieg
     title: Was siehst du?
@@ -77,7 +76,7 @@ blocks:
           - Verben
         rows:
           - - leise, geheim
-            - flüstern, wispern, raunen
+            - flüstern, wispern, raunen, hauchen
           - - laut
             - rufen, brüllen, schreien
           - - ängstlich
@@ -90,6 +89,8 @@ blocks:
             - murmeln
           - - fröhlich
             - jubeln, lachen
+          - - angeberisch
+            - prahlen
   - type: section
     id: uebung
     title: Übung
@@ -134,9 +135,7 @@ blocks:
               answer: jubelte
       - type: single-choice
         id: verbessern
-        text:
-          „Nachts ging ich durch den Flur, ohne Opa zu wecken, und ging wieder ins Bett, als eine Diele knarrte.“ Welche
-          Fassung passt?
+        text: „Nachts ging ich durch den Flur, ohne Opa zu wecken, und ging wieder ins Bett, als eine Diele knarrte.“ In welcher Fassung merkt man, dass ich Opa nicht wecken will?
         options:
           - text: Nachts stapfte ich durch den Flur und kroch wieder ins Bett, als eine Diele knarrte.
             correct: false
@@ -160,23 +159,23 @@ blocks:
         task: |
           Greta schickt dir ihre Stelle fürs Lesebuch: „Alles klingt gleich, und ich will doch, dass man merkt, dass ich nicht
           erwischt werden will.“ Schreib die Stelle mit treffenden Verben neu. Begründe eines deiner Verben in einem Satz.
-          Ein „sagte“ darfst du behalten, wenn es dafür keinen Grund zum Tauschen gibt.
+          Ein „sagte“ darf bleiben, wenn man dort nicht hören muss, wie jemand spricht.
         material:
           - type: text
             text: |
-              „Ich ging ins Wohnzimmer. Auf dem Boden lag Mamas Vase in Scherben. ‚Oh nein‘, sagte ich. Da hörte ich Mama im
+              „Ich ging zurück ins Wohnzimmer, um die Scherben zu verstecken. Auf dem Boden lag Mamas Vase in Scherben. ‚Oh nein‘, sagte ich. Da hörte ich Mama im
               Flur. Ich ging hinter das Sofa. ‚Bist du da?‘, sagte Mama.“
         points:
-          - text: Für die beiden „ging“ habe ich leise oder eilige Verben (etwa schlich, tappte, huschte), keine wie stapfte oder schlenderte.
+          - text: "Für die beiden „ging“ habe ich leise oder eilige Verben (etwa schlich, tappte, huschte), denn die Erzählerin will nicht erwischt werden."
             source: /spannend/treffende-verben/#regel
-          - text: Mein „Oh nein“ klingt leise (etwa flüsterte, wisperte, hauchte), denn niemand soll es hören.
+          - text: "Mein Verb bei „Oh nein“ zeigt Schreck oder ist leise (etwa stammelte, hauchte, flüsterte)."
             source: /spannend/treffende-verben/#regel
-          - text: "Bei Mamas Frage habe ich entschieden: Ich lasse „sagte“ oder nehme ein Verb, das passt (etwa rief, weil sie aus dem Flur fragt)."
+          - text: "Mamas Satz ist eine Frage aus dem Flur: Ich habe „fragte“ oder „rief“ genommen oder „sagte“ gelassen und kann sagen, warum."
             source: /spannend/treffende-verben/#regel
-          - text: Mein Grund nennt, dass die Erzählerin nicht erwischt werden will.
+          - text: "Mein Grund nennt, wie sich die Erzählerin fühlt oder was sie will."
             source: /spannend/treffende-verben/#regel
         solution: |
-          *Eine Möglichkeit:* Ich schlich ins Wohnzimmer. Auf dem Boden lag Mamas Vase in Scherben. „Oh nein“, hauchte ich. Da
+          *Eine Möglichkeit:* Ich schlich zurück ins Wohnzimmer, um die Scherben zu verstecken. Auf dem Boden lag Mamas Vase in Scherben. „Oh nein“, hauchte ich. Da
           hörte ich Mama im Flur. Ich huschte hinter das Sofa. „Bist du da?“, rief Mama.
 
           „Ich habe ‚huschte‘ gewählt, weil es schnell und leise ist: Ich will nicht erwischt werden.“

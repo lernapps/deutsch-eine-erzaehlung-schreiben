@@ -15,8 +15,7 @@ blocks:
     title: Die Mutter erzählt
     blocks:
       - type: text
-        text: |
-          So steht es im Märchen über die **Mutter**. Erzählt sie selbst davon, sagt sie „ich“.
+        text: So steht es im Märchen über die **Mutter**.
       - type: quote
         text:
           "Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst
@@ -29,28 +28,28 @@ blocks:
         licence: gemeinfrei
       - type: single-choice
         id: wer-ich
-        text: „Ich stand bis zu den Knöcheln im Brei und wusste nicht weiter.“ Warum passt der Satz zur Mutter?
+        text: Die Mutter erzählt später selbst. Einen dieser Sätze kann sie so nicht sagen. Welchen?
         options:
-          - text: Er beschreibt, was sie selbst erlebt und fühlt.
+          - text: „Während ich aß, pflückte mein Kind gerade Beeren am Bach.“
             correct: true
-            info: "Sie steht im Brei und weiß nicht weiter: Das erlebt sie selbst."
-          - text: Er beschreibt, was das Mädchen im Wald erlebt.
+            info: "Die Mutter war nicht dabei. Sie weiß nicht, was das Mädchen draußen tat."
+          - text: „Der Brei stieg mir in der Küche bis zu den Knöcheln.“
             correct: false
-            info: Im Wald ist von Brei in der Küche keine Rede.
-          - text: Er erzählt, was die alte Frau denkt.
+            info: Das spürt und sieht sie selbst.
+          - text: „Ich war längst satt, aber der Topf kochte immer weiter.“
             correct: false
-            info: Die alte Frau kommt in der Küche nicht vor.
-          - text: Er fasst das Ende der ganzen Geschichte zusammen.
+            info: Das erlebt sie selbst.
+          - text: „Das Wort zum Aufhören wollte mir einfach nicht einfallen.“
             correct: false
-            info: Am Ende hört der Topf auf. Hier ist die Not noch da.
-        explanation: Eine Ich-Erzählerin erzählt, was sie selbst sieht, tut, denkt und fühlt.
+            info: Ihre eigenen Gedanken kennt sie.
+        explanation: Wer „ich“ sagt, kann nur erzählen, was er selbst erlebt, denkt oder vermutet.
   - type: section
     id: regel
     title: Kann die Figur das wissen?
     blocks:
       - type: text
         text: |
-          Die Mutter sagt „ich“ und erzählt nur, was sie selbst erlebt: Sie steht im Brei und weiß nicht weiter. Wenn du aus
+          Die Beeren am Bach kann die Mutter nicht kennen, den Brei an ihren Füßen schon. Wenn du aus
           der **Sicht einer Figur** erzählst, prüfst du darum jeden Satz mit einer Frage: **Kann die Figur das wissen?** Sie weiß,
           was sie sieht, hört, denkt und fühlt. Was anderswo passiert oder was andere denken, weiß sie nicht. Vermuten darf sie
           („Vielleicht ist meine Tochter noch im Wald“), aber behaupten darf sie es nicht. Die Handlung der Vorlage bleibt.
@@ -120,7 +119,7 @@ blocks:
           angestellt?“ Antworte als Mutter in vier bis sechs Sätzen.
         material:
           - type: quote
-            text: "Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht."
+            text: "Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht. … Endlich, wie nur noch ein einziges Haus übrig ist, da kommt das Kind heim und spricht nur: „Töpfchen, steh“, da steht es und hört auf zu kochen."
             origin:
               author: Brüder Grimm
               work: Der süße Brei

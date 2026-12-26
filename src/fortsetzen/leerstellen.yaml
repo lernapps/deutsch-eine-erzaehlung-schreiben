@@ -88,7 +88,7 @@ blocks:
         id: gedanken
         text: Ben geht zu seinem Platz. Welcher Gedanke passt am besten zu seinem Verhalten?
         options:
-          - text: „Gleich erzähle ich ihr alles ganz laut vor der ganzen Klasse.“
+          - text: „Gleich erzähle ich es ihr. Ganz laut, vor der ganzen Klasse.“
             correct: false
             info: Er legt die Schachtel wortlos hin und sieht weg. Er will gerade nicht reden.
           - text: „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“
@@ -138,8 +138,8 @@ blocks:
       - type: open-task
         id: luecke-schreiben
         task: |
-          Aylins Freundin Lea schreibt eine Nachricht. Antworte Lea: Was steht wirklich im Text, was vermutet sie nur? Schreib
-          dann in zwei bis drei Sätzen, was am Nachmittag passiert sein kann.
+          Du hast die Geschichte gelesen. Aylins Freundin Lea schreibt eine Nachricht. Antworte Lea: Was steht wirklich im Text, was
+          vermutet sie nur? Schreib dann in zwei bis drei Sätzen, was am Nachmittag passiert sein kann.
         material:
           - type: quote
             text: |
@@ -155,20 +155,18 @@ blocks:
               **Lea:** „Ben hat dich versetzt, weil er dich nicht mag. Er hat dich den ganzen Vormittag nicht angeschaut. Wirf die
               Schachtel weg!“
         points:
-          - text: "Ich trenne: Sicher ist, dass Ben wortlos eine Schachtel hingelegt und weggesehen hat. Dass er Aylin nicht mag, vermutet Lea nur."
+          - text: "Sicher ist: Ben kam nicht, legte wortlos eine Schachtel hin und sah weg. Dass er Aylin nicht mag, vermutet Lea nur."
             source: /fortsetzen/leerstellen/#regel
           - text: "Gegen Leas Vermutung nenne ich die Stelle „legte Ben wortlos eine kleine Schachtel auf ihren Tisch“: Wer jemanden nicht mag, bringt kaum etwas mit."
             source: /fortsetzen/leerstellen/#regel
-          - text: "Ich erkläre sein Wegschauen anders, zum Beispiel: Er schämt sich. Dazu nenne ich „ging schnell an seinen Platz“."
+          - text: "Ich erkläre sein Wegsehen anders (etwa: Er schämt sich) und nenne dazu eine Stelle aus dem Text."
             source: /fortsetzen/leerstellen/#regel
-          - text: Mein Nachmittag erklärt, warum er fehlte, und lässt Aylins Warten bis fünf wahr.
-            source: /fortsetzen/leerstellen/#regel
-          - text: Ich nenne meine Erklärung eine Vermutung, zum Beispiel mit „vielleicht“.
+          - text: "Mein Nachmittag erklärt sein Fehlen, lässt Aylins Warten bis fünf wahr und steht als Vermutung da (etwa mit „vielleicht“)."
             source: /fortsetzen/leerstellen/#regel
         solution: |
           *Eine Möglichkeit:* „Lea, dass er mich nicht mag, steht nirgends. Er hat mir wortlos eine Schachtel hingelegt, und wer
           jemanden nicht mag, bringt ihm kaum etwas mit. Dass er schnell an seinen Platz ging und nicht hersah, heißt
           vielleicht, dass er sich schämt.“
 
-          Vielleicht musste Ben am Nachmittag auf seine kleine Schwester aufpassen und konnte nicht Bescheid sagen. Abends tat
+          Vielleicht ist Ben am Nachmittag mit dem Rad gestürzt und musste mit seiner Mutter zum Arzt. Abends tat
           es ihm leid, und er bastelte etwas für Aylin.

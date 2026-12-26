@@ -44,6 +44,8 @@ Kinder verstehen auf jeder Seite, wozu sie da ist und wie ihre Teile zusammenhä
 
 **Didaktik und Umfang:** Bausteine, Seiten, Komponenten und Stoff bleiben. Roter Faden der App: Die Klasse sammelt Geschichten für ein Lesebuch (steht schon auf der ersten Wiederholung); Mitschüler schicken Entwürfe, du hilfst. So verlangt jede offene Aufgabe Urteil und Überarbeiten, nicht den Fall davor mit neuem Wort.
 
+**Fable-Prüfung:** 5 schwere Funde (Checklisten ließen gute Antworten durchfallen oder passten nicht zur Musterlösung), 13 mittlere (Einstiege und erste Absätze verrieten den Fund, Überlappung bei „Pia ist vorsichtig/gründlich“), kleine. Behoben. Offen: die oben genannten zwei; `reiz-legen` prüft nur den einen Höhepunkt (Komponente unverändert, nur Wörter angepasst).
+
 ## Explore
 
 <!--
@@ -143,10 +145,10 @@ page, which a link. -->
 - [x] Kapitel nacherzaehlen umbauen (vorlage, andere-sicht) ohne Sub-Agent
 - [x] Kapitel fortsetzen umbauen (leerstellen: Checkliste nennt die belegende Textstelle; weiterschreiben) ohne Sub-Agent
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] (skipped: Lernerprüfung lag beim Fable-Prüfer, Funde behoben) A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] (skipped: Lernerprüfung aller Seiten lag beim Fable-Prüfer, Funde behoben) Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] (skipped: Fachprüfung lag beim Fable-Prüfer, Funde behoben) A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
@@ -187,12 +189,14 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code abgeschlossen, Vorschau-PR 3 offen; Veröffentlichen (Merge) macht der Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine. Der Orchestrator antwortete einmal (Ja zu Recherche und Plan).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Branch `ueberarbeitung` (Auftrag) statt `increment/02-…`.
+- Lerner- und Fachprüfung lagen beim Fable-Prüfer (beides in seinem Auftrag).
+- Nicht geändert: Rollenmuster der Figurennamen und „buk“ (Fable, leicht).

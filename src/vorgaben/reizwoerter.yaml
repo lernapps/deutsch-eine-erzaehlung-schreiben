@@ -9,8 +9,7 @@ blocks:
   - type: text
     text: |
       Bisher kamen die Ideen von dir. In der Klassenarbeit oder beim Lesebuch gibt oft jemand anderes Dinge vor: „Erzähl eine
-      Geschichte mit diesen drei Wörtern.“ Wer sie nur irgendwo erwähnt, hat eine Geschichte, in der man sie auch weglassen
-      könnte.
+      Geschichte mit diesen drei Wörtern.“ Wie machst du daraus eine Geschichte und keine Aufzählung?
   - type: section
     id: einstieg
     title: Drei Wörter
@@ -76,19 +75,19 @@ blocks:
               - id: schluss
                 name: Schluss
                 frage: Wie endet die Geschichte?
-            vorrat: Stichworte
-            zone: "{n} {zone}, Stichworte: {anzahl}"
+            vorrat: Reizwörter
+            zone: "{n} {zone}, Reizwörter: {anzahl}"
             platz: Platz {platz} von {von} im Spannungsaufbau
             hoch: früher
             runter: später
             leer: noch leer
             gelegt: "Liegt jetzt bei {ziel}: {karte}"
-            zurueck: "Liegt wieder bei den Stichworten: {karte}"
+            zurueck: "Liegt wieder bei den Reizwörtern: {karte}"
             falschZone: "Dieser Satz passt nicht zu „{gewaehlt}“: „{abschnitt}“ {grund}"
             falschFolge: Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Was muss vor diesem Satz passiert sein? „{abschnitt}“
             leereZone: "{zone} ist noch leer. {frage}"
-            einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
-            unbeantwortet: Leg jedes Stichwort in eines der vier Felder. Dann kannst du prüfen.
+            einHoehepunkt: Genau ein Reizwort gehört an den Höhepunkt.
+            unbeantwortet: Leg jedes Reizwort in eines der vier Felder. Dann kannst du prüfen.
             gruende:
               einleitung: Hier erfährst du, wer, wann und wo. Noch gibt es kein Problem.
               problem: Hier geht zum ersten Mal etwas schief.
@@ -96,8 +95,8 @@ blocks:
               hoehepunkt: Hier handelt die Figur, und es entscheidet sich, wie es ausgeht.
               schluss: Die Aufregung ist vorbei, und die Geschichte klingt aus.
             deineKurve: "So sieht deine Kurve aus:"
-            deineKurveText: "So viele Stichworte liegen je Teil: Einleitung {e}, Spannungsaufbau {s}, Höhepunkt {h}, Schluss {z}."
-            passtHoehepunkt: "Frag dich: Passt dein Höhepunkt zum spannendsten Stichwort?"
+            deineKurveText: "So viele Reizwörter liegen je Teil: Einleitung {e}, Spannungsaufbau {s}, Höhepunkt {h}, Schluss {z}."
+            passtHoehepunkt: "Frag dich: Passt dein Höhepunkt zum spannendsten Reizwort?"
             falschAnker: "„{wort}“ passt nicht zu „{gewaehlt}“. Frag dich: {frage}"
             muster: "Eine mögliche Lösung (andere sind auch richtig):"
         examples:
@@ -159,7 +158,7 @@ blocks:
         id: zwei-hoehepunkte
         text:
           "Kim plant: „Ich finde im Wald eine Höhle. Ich rette ein Reh aus einem Zaun. Am nächsten Tag gewinne ich den
-          Staffellauf.“ Was ist schwierig?"
+          Staffellauf.“ Was stimmt an Kims Plan nicht?"
         options:
           - text: Die Geschichte hat zu wenige Figuren, die miteinander sprechen.
             correct: false
@@ -187,23 +186,22 @@ blocks:
         material:
           - type: text
             text: |
-              **Einleitung:** Ich gehe mit meiner Trompete zur Brücke. **Spannungsaufbau:** Dichter Nebel, ich finde den Weg
-              nicht. **Höhepunkt:** Ich sehe die Laterne am anderen Ufer. **Schluss:** Zu Hause lege ich die Trompete auf den
+              **Einleitung:** Ich gehe mit meiner Trompete zur Brücke. **Spannungsaufbau:** Mitten auf der langen Brücke zieht dichter Nebel auf, ich sehe kein Ufer mehr und weiß nicht, wo es heimgeht. **Höhepunkt:** Ich sehe die Laterne am anderen Ufer. **Schluss:** Zu Hause lege ich die Trompete auf den
               Tisch.
         points:
           - text: "Ich habe gesagt, dass die Trompete nicht mitarbeitet: Ohne sie findet Luca über die Laterne trotzdem heim."
             source: /vorgaben/reizwoerter/#regel
-          - text: In meinem Plan löst die Trompete etwas aus oder löst das Problem, zum Beispiel hört jemand ihren Ton und hilft.
+          - text: "In meinem Plan löst die Trompete etwas aus oder löst das Problem, zum Beispiel hört jemand ihren Ton und hilft."
             source: /vorgaben/reizwoerter/#regel
-          - text: Brücke und Nebel machen weiter das Problem, sie sind nicht bloß erwähnt.
+          - text: "Brücke und Nebel machen zusammen das Problem: Auf der Brücke sieht man im Nebel kein Ufer."
             source: /vorgaben/reizwoerter/#regel
-          - text: Meine Geschichte hat genau einen Höhepunkt.
+          - text: "Meine Geschichte hat genau einen Höhepunkt."
             source: /vorgaben/reizwoerter/#regel
         solution: |
           *Eine Möglichkeit:* „Deine Trompete könntest du streichen, du findest ja auch so heim.“
 
-          **Plan:** Ich gehe zur Brücke, um Trompete zu üben. Nebel zieht auf, ich sehe das Ufer nicht. Ich blase, so laut ich
+          **Plan:** Ich gehe mit der Trompete über die lange Brücke. Nebel zieht auf, ich sehe kein Ufer. Ich blase, so laut ich
           kann. Mein Bruder hört den Ton. Wir gehen zusammen heim.
 
-          **Höhepunkt:** Ich sah das Ufer nicht mehr. Meine Hände waren kalt. Ich setzte die Trompete an und blies, so laut ich
-          konnte. „Hier bin ich!“, rief ich danach. Da antwortete eine Stimme aus dem Nebel.
+          **Höhepunkt:** Ich sah kein Ufer mehr. Meine Hände waren kalt. Ich setzte die Trompete an und blies, so laut ich konnte.
+          Der Ton hallte über das Wasser. Stille. Dann rief eine Stimme aus dem Nebel: „Bleib stehen, ich komme!“

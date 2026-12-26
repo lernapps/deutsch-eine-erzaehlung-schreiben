@@ -44,7 +44,9 @@ blocks:
         text: |
           Beim Ordnen hast du etwas erschlossen, was auf keinem Bild steht: Der Flicken muss nach dem Hängenbleiben gekommen
           sein. Genau das gehört in deine Geschichte, also auch, was zwischen den Bildern passiert, was jemand denkt und sagt.
-          Ein Erzählkern ist eine knappe Nachricht, zum Beispiel „Eine Katze fährt mit dem Linienbus“. Daraus machst du eine
+
+
+          Manchmal bekommst du statt Bildern nur einen Satz, einen **Erzählkern**, zum Beispiel „Eine Katze fährt mit dem Linienbus“. Auch hier fehlt das Dazwischen. Du machst daraus eine
           Geschichte mit allen vier Teilen: Nachmittag an der Haltestelle, die Katze springt hinein, an der Endstation läuft sie
           zu einer Haustür, dort wohnt sie. Namen und Einzelheiten darfst du erfinden. „Die Katze blieb zu Hause“ widerspricht
           dem Kern.
@@ -149,8 +151,8 @@ blocks:
       - type: open-task
         id: bilder-schreiben
         task: |
-          Die Lesebuch-Redaktion schickt dir die vier Bilder: „Bitte eine Geschichte dazu.“ Ordne die Bilder im Kopf und
-          erzähle die Geschichte in sechs bis zehn Sätzen. Erfinde, was zwischen den Bildern passiert.
+          Die Lesebuch-Redaktion schickt dir die vier Bilder: „Bitte eine Geschichte dazu.“ Das Kind heißt Jana. Ordne die Bilder
+          im Kopf und erzähle die Geschichte in sechs bis zehn Sätzen. Erfinde, was zwischen den Bildern passiert.
         material:
           - type: figure
             image: images/drachen-bilder.svg

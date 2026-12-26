@@ -10,8 +10,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Treffende Verben lassen die Leser sehen, was passiert. Damit sie auch weiterlesen wollen, muss noch eine Frage offen
-      sein: Wie geht das aus? Wer in der Pause etwas erzählt und sofort sagt „Es war nur die Katze“, hat die Zuhörer verloren.
+      Treffende Verben lassen die Leser sehen, was passiert. Damit sie auch weiterlesen wollen, braucht es noch etwas. Du kennst
+      es aus der Pause: Manchen hört man bis zum Schluss zu, anderen nur drei Sätze lang.
   - type: section
     id: einstieg
     title: Wann klopft dein Herz?
@@ -20,7 +20,7 @@ blocks:
         id: start
         text: Ein Kind kommt abends in den Schuppen. Welcher Anfang macht dich neugierig?
         options:
-          - text: Im Schuppen lag wie immer unser alter, grüner Gartenschlauch.
+          - text: Im Schuppen lag unser Gartenschlauch. Er lag dort wie immer.
             correct: false
             info: Alles ist gesagt. Es gibt nichts zu erwarten.
           - text: Die Schuppentür stand offen. Dabei schloss Opa sie immer ab.
@@ -57,13 +57,13 @@ blocks:
         id: mittel-zuordnen
         text: Mit welchem Werkzeug wird die Frage offen gehalten?
         pairs:
-          - left: Was, wenn Mama den Zettel schon gefunden hatte?
+          - left: Was, wenn gar nicht Opa die Tür geöffnet hatte?
             right: Gedanken und Gefühle
-          - left: Unter meinem Bett schabte etwas, und dann quietschte leise eine Feder.
+          - left: Drinnen schabte etwas, und dann quietschte leise eine Feder.
             right: Geräusche
-          - left: Licht aus. Tür zu. Niemand da.
+          - left: Stille. Ein Schatten. Schritte.
             right: kurze Sätze
-        hint: "Frag bei jedem Satz: Was genau bekommt der Leser mit, und wie ist der Satz gebaut?"
+        hint: "Frag bei jedem Satz: Was genau bekommt man beim Lesen mit, und wie ist der Satz gebaut?"
         explanation: Alle drei halten die Frage offen.
       - type: single-choice
         id: andeuten
@@ -74,7 +74,7 @@ blocks:
             info: "Das Öffnen läuft schon: Es wird verzögert."
           - text: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen.
             correct: true
-            info: "Halb verraten: Etwas Unangenehmes kommt."
+            info: "Halb verraten: Unangenehmes kommt."
           - text: In der Dose lag ein Frosch, der mich mit großen Augen anstarrte.
             correct: false
             info: Damit ist die Frage beantwortet.
@@ -119,7 +119,7 @@ blocks:
       # reading-text
       - type: quote
         text: |
-          (1) Am Abend sollte ich nur schnell den Müll hinausbringen. (2) Später wünschte ich, ich hätte bis morgen gewartet. (3) In der Tonne rumpelte es. (4) Ich fasste den Deckel, ließ wieder los, sah mich um und fasste noch einmal zu. (5) Deckel auf. Zwei Augen. Ein Fauchen. (6) Es war der dicke Waschbär aus Nachbars Garten.
+          (1) Am Abend sollte ich nur schnell den Müll hinausbringen. (2) Später wünschte ich, ich hätte bis zum nächsten Morgen gewartet. (3) In der Tonne rumpelte es. (4) Ich fasste den Deckel, ließ wieder los, sah mich um und fasste noch einmal zu. (5) Deckel auf. Zwei Augen. Ein Fauchen. (6) Es war der dicke Waschbär aus Nachbars Garten.
         origin:
           author: Für diese App geschrieben
           year: 2026
@@ -129,10 +129,10 @@ blocks:
         id: satz-vier
         text: Was passiert an Stelle 4 mit der Frage, was in der Tonne ist?
         options:
-          - text: Sie wird zum ersten Mal angedeutet.
+          - text: Sie taucht an dieser Stelle zum ersten Mal auf.
             correct: false
-            info: "Angedeutet wird sie schon an Stelle 2: „Später wünschte ich ...“."
-          - text: Die Antwort wird hinausgeschoben.
+            info: "Die Frage entsteht schon an Stelle 3."
+          - text: Sie bleibt offen, die Antwort wird hinausgeschoben.
             correct: true
             info: "Greifen, loslassen, umsehen: Das Öffnen wird hinausgeschoben."
           - text: Sie wird beantwortet.
@@ -141,7 +141,7 @@ blocks:
           - text: Sie wird durch eine neue Frage ersetzt.
             correct: false
             info: Es geht um dieselbe Tonne.
-        explanation: Die Verzögerung steht kurz vor der Auflösung.
+        explanation: Verzögert wird kurz davor.
       - type: ordering
         id: spannung-ordnen
         text: Bring die Sätze so in Reihenfolge, dass die Antwort erst ganz am Ende kommt.
@@ -158,21 +158,23 @@ blocks:
       - type: open-task
         id: mittel-schreiben
         task: |
-          Ida will ihre Stelle ins Lesebuch bringen und fragt: „Warum ist das so langweilig?“ Schreib Ida eine bessere Fassung
-          in vier bis sechs Sätzen. Der Käfer darf bleiben.
+          Ida will ihre Stelle ins Lesebuch bringen und fragt: „Warum ist das so langweilig?“ Antworte Ida in einem Satz, und
+          schreib dann eine bessere Fassung in fünf bis acht Sätzen. Der Käfer darf bleiben.
         material:
           - type: text
             text: |
               „In meiner Brotdose bewegte sich etwas. Ich machte sie auf. Es war nur ein Marienkäfer.“
         points:
-          - text: Der Marienkäfer kommt erst im letzten Satz vor.
+          - text: "Ich habe Ida geschrieben, dass man schon im dritten Satz erfährt, was in der Dose ist."
             source: /spannend/spannungsmittel/#regel
-          - text: Zwischen dem Bewegen und dem Öffnen liegen mindestens zwei Schritte, die die Antwort hinausschieben.
+          - text: "In meiner Fassung kommt der Marienkäfer erst ganz am Ende vor."
             source: /spannend/spannungsmittel/#regel
-          - text: Ein Geräusch oder ein Gedanke passt zur Dose, etwa ein Kratzen oder die Frage, was darin ist.
+          - text: "Vor dem Öffnen schieben mindestens zwei Schritte die Antwort hinaus, darunter ein Geräusch oder ein Gedanke zur Dose."
             source: /spannend/spannungsmittel/#regel
-          - text: Direkt vor der Auflösung stehen kurze Sätze.
+          - text: "Direkt vor der Auflösung stehen kurze Sätze."
             source: /spannend/spannungsmittel/#regel
         solution: |
-          *Eine Möglichkeit:* In meiner Brotdose bewegte sich etwas. Schab, schab. Hatte ich heute Morgen wirklich nur Brot
-          eingepackt? Ich legte die Hand auf den Deckel und zog sie wieder weg. Deckel auf. Ein roter Punkt. Ein Marienkäfer!
+          *Eine Möglichkeit:* „Ida, man erfährt schon im dritten Satz, was es ist.“
+
+          In meiner Brotdose bewegte sich etwas. Schab, schab. Hatte ich heute Morgen wirklich nur Brot eingepackt? Ich legte die
+          Hand auf den Deckel und zog sie wieder weg. Deckel auf. Ein roter Punkt. Ein Marienkäfer!

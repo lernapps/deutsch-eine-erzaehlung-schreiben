@@ -10,9 +10,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Auf dem Schreibfahrplan stehst du jetzt beim Plan. Wozu einen Plan? Du kennst das vom Abendessen: Jemand erzählt, und
-      schon nach dem ersten Satz hört keiner mehr richtig zu, weil alle wissen, wie es ausgeht. Damit deine Geschichte für das
-      Lesebuch bis zum letzten Satz gelesen wird, braucht sie einen Bauplan.
+      Deine Klasse sammelt Geschichten für ein Lesebuch. Bevor du schreibst, brauchst du einen Plan. Wozu? Du kennst das vom
+      Abendessen: Jemand erzählt, und schon nach dem ersten Satz hört keiner mehr richtig zu. Woran liegt das?
   - type: section
     id: einstieg
     title: Zweimal dieselbe Nacht
@@ -213,11 +212,11 @@ blocks:
               „Auf dem Dachboden riss ich aufgeregt die alte Kiste auf. Darin lagen Opas alte Rollschuhe! Meine Oma und ich
               hatten an dem verregneten Sonntag eigentlich nur die Weihnachtskugeln gesucht.“
         points:
-          - text: "Ich habe Emil geschrieben, dass man schon im zweiten Satz erfährt, was in der Kiste ist: die Rollschuhe."
+          - text: "Ich habe Emil geschrieben, dass die Kiste gleich am Anfang aufgeht und man sofort erfährt, was darin ist."
             source: /aufbau/erzaehlkurve/#regel
-          - text: Meine Einleitung nennt, wer da ist (ich und Oma), wann (Sonntag, Regen) und wo (Dachboden).
+          - text: "Meine Einleitung nennt, wer da ist (ich und Oma), wann (Sonntag, Regen) und wo (Dachboden)."
             source: /aufbau/erzaehlkurve/#regel
-          - text: In meiner Einleitung ist die Kiste noch zu, und die Rollschuhe kommen nicht vor.
+          - text: "In meiner Einleitung ist die Kiste noch zu, und die Rollschuhe kommen nicht vor."
             source: /aufbau/erzaehlkurve/#regel
         solution: |
           *Eine Möglichkeit:* „Emil, man weiß schon im zweiten Satz, dass Rollschuhe in der Kiste sind. So ist niemand mehr

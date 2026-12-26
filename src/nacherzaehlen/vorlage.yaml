@@ -35,28 +35,37 @@ blocks:
         licence: gemeinfrei
       - type: single-choice
         id: warum-wort
-        text: Warum hört der Topf nicht auf, als die Mutter satt ist?
+        text: Was versteht das Kind bei Fassung A nicht?
+        material:
+          - type: text
+            text: |
+              Zwei kurze Fassungen für ein Kind, das das Märchen nicht kennt:
+
+              **A:** „Die Mutter ließ den Topf kochen. Der Brei lief durch das ganze Haus.“
+
+              **B:** „Die Mutter ließ den Topf kochen, aber sie wusste das Wort zum Aufhören nicht. Der Brei lief durch das ganze
+              Haus.“
         options:
-          - text: Die Mutter kennt das Wort zum Aufhören nicht.
+          - text: Warum der Topf nicht aufhört zu kochen.
             correct: true
-            info: "Die Vorlage sagt: Sie weiß das Wort nicht."
-          - text: Der Topf ist zerbrochen und lässt sich nicht anhalten.
+            info: "Das fehlende Wort erklärt die ganze Not."
+          - text: Dass der Brei durch das ganze Haus läuft.
             correct: false
-            info: Er ist heil.
-          - text: Die alte Frau hat der Familie den Topf wieder weggenommen.
+            info: Das steht in beiden Fassungen.
+          - text: Wer in dieser Geschichte den Topf kochen lässt.
             correct: false
-            info: Die Frau kommt nach der Begegnung im Wald nicht mehr vor.
-          - text: Das Mädchen hat ihn mit Absicht weiterkochen lassen.
+            info: "Die Mutter steht in beiden Fassungen."
+          - text: Wohin der Brei läuft, als er über den Rand steigt.
             correct: false
-            info: Das Mädchen ist fort, als die Mutter kocht.
-        explanation: So entsteht die Not.
+            info: Auch das sagen beide Fassungen.
+        explanation: Was die Handlung erklärt, darf nicht fehlen.
   - type: section
     id: regel
     title: So erzählst du nach
     blocks:
       - type: text
         text: |
-          Du hast gerade gemerkt: Ohne das fehlende Wort versteht niemand die Not. Beim **Nacherzählen** gibst du eine
+          Fassung B behält, was die Not erklärt. Beim **Nacherzählen** gibst du eine
           Geschichte weiter, die es schon gibt. Behalte, was für die Handlung wichtig ist, in der Reihenfolge der Vorlage, und
           erfinde nichts, was die Handlung ändert. Nimm **eigene Worte**, und bleib in der Vergangenheit, auch wenn das Märchen
           manchmal in die Gegenwart springt: Aus „da kocht es“ wird „da kochte es“. „Die Mutter kocht Brei, weil sie ein Fest
@@ -173,7 +182,7 @@ blocks:
               das Kind „steh“ rief.
             correct: true
             info: Reihenfolge und Ereignisse stimmen, die Wörter sind eigene.
-          - text: Das Mädchen ging in den Wald und traf eine alte Frau. Die beiden redeten lange über das Wetter und die Bäume.
+          - text: Das Mädchen ging in den Wald und traf dort eine alte Frau. Die beiden redeten lange über das Wetter und über die Bäume.
             correct: false
             info: "Das Wichtigste fehlt: der Topf und die Not."
         explanation: Wichtiges bleibt, in der richtigen Reihenfolge.
@@ -239,8 +248,8 @@ blocks:
       - type: open-task
         id: brei-nacherzaehlen
         task: |
-          Nele hat das Märchen für ein jüngeres Kind aufgeschrieben, aber es stimmt nicht alles. Finde, was nicht zur Vorlage
-          passt, und schreib die Geschichte richtig in fünf bis acht Sätzen neu.
+          Nele hat das Märchen für ein jüngeres Kind aufgeschrieben. Drei Dinge stimmen nicht: zwei mit der Handlung, eines mit
+          der Zeit. Finde sie, und schreib die Geschichte richtig in fünf bis acht Sätzen neu.
         material:
           - type: text
             text: |
@@ -248,13 +257,13 @@ blocks:
               Als sie satt war, rief sie ‚Töpfchen, steh‘, aber der Topf war kaputt. Der Brei lief durch Haus und Straßen, bis
               die Nachbarn einen großen Deckel darauf legten.“
         points:
-          - text: Im ersten Satz heißt es „bekam“, nicht „bekommt“, denn ich erzähle in der Vergangenheit.
+          - text: "Im ersten Satz heißt es „bekam“ und „kochte“, nicht „bekommt“ und „kocht“, denn ich erzähle in der Vergangenheit."
             source: /nacherzaehlen/vorlage/#regel
-          - text: Der Topf ist nicht kaputt. Die Mutter weiß das Wort zum Aufhören nicht.
+          - text: "Der Topf ist nicht kaputt. Die Mutter weiß das Wort zum Aufhören nicht."
             source: /nacherzaehlen/vorlage/#regel
-          - text: Nicht die Nachbarn mit einem Deckel, sondern das Mädchen hält den Topf mit „Töpfchen, steh“ an.
+          - text: "Nicht die Nachbarn mit einem Deckel, sondern das Mädchen hält den Topf mit „Töpfchen, steh“ an."
             source: /nacherzaehlen/vorlage/#regel
-          - text: Meine Fassung hat die Reihenfolge der Vorlage und meine eigenen Worte.
+          - text: "In meiner Fassung steht, dass das Mädchen fort war, als die Mutter kochte. Das fehlt bei Nele."
             source: /nacherzaehlen/vorlage/#regel
         solution: |
           *Eine Möglichkeit:* Ein armes Mädchen bekam im Wald von einer alten Frau ein Töpfchen. Auf ein bestimmtes Wort kochte

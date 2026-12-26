@@ -47,7 +47,7 @@ blocks:
         text: |
           „Die Klappe“ bricht ab, während die Spannung noch steigt. Beim **Fortsetzen** fehlen darum noch Höhepunkt und Schluss.
           Deine Fortsetzung passt, wenn die Figuren bleiben, wie sie waren: Pia ist vorsichtig und holt erst Licht, Tom ist
-          ungeduldig. Und wenn sie nichts vergisst, was schon geschah. „Pia sprang blind ins Dunkle“ passt nicht zu ihr, „Pia
+          ungeduldig. Außerdem darf die Fortsetzung nichts vergessen, was schon geschah. „Pia sprang blind ins Dunkle“ passt nicht zu ihr, „Pia
           legte sich flach an den Rand und leuchtete“ schon. Beim **Umschreiben** erzählst du dieselben Ereignisse aus der Sicht
           einer anderen Figur, und dann gilt wieder: Kann sie das wissen?
 
@@ -56,18 +56,22 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: matching
+      - type: multiple-choice
         id: beleg
-        text: Fortsetzen kannst du nur, was du kennst. Was zeigt welche Stelle?
-        pairs:
-          - left: „Wir holen erst eine Lampe und sagen Oma Bescheid.“
-            right: Pia ist vorsichtig.
-          - left: Sie zählte die Schritte bis zum Haus.
-            right: Pia ist gründlich.
-          - left: Tom packte sofort den eisernen Ring.
-            right: Tom ist ungeduldig.
-          - left: Aus dem Dunkeln kam ein leises Klappern.
-            right: Zu den Figuren sagt das nichts, es macht neugierig.
+        text: Fortsetzen kannst du nur, was du kennst. Welche Stellen zeigen, dass Pia vorsichtig ist?
+        options:
+          - text: „Wir holen erst eine Lampe und sagen Oma Bescheid.“
+            correct: true
+            info: Pia sorgt für Licht und Hilfe, bevor etwas passiert.
+          - text: Sie zählte die Schritte bis zum Haus.
+            correct: true
+            info: Sie will die Stelle sicher wiederfinden.
+          - text: Tom packte sofort den eisernen Ring.
+            correct: false
+            info: Das zeigt etwas über Tom, er ist ungeduldig.
+          - text: Aus dem Dunkeln kam ein leises Klappern.
+            correct: false
+            info: Das macht neugierig, sagt aber nichts über Pia.
         explanation: Eine Eigenschaft belegst du mit dem, was eine Figur sagt oder tut.
       - type: single-choice
         id: fortsetzung
@@ -101,7 +105,7 @@ blocks:
         items:
           - Ich stieg die Leiter hinunter.
           - Unten rutschte ich aus.
-          - Im Dunkeln stieß ich gegen Blech.
+          - Dabei stieß ich gegen Blech, und es schepperte.
           - Da rief oben Pia mit der Lampe.
         hint: "Frag: Was muss vorher geschehen sein?"
         explanation: So wächst die Spannung und löst sich.
@@ -153,20 +157,18 @@ blocks:
         material:
           - type: text
             text: |
-              „Pia sprang ohne zu zögern ins Dunkle. Unten rief Tom: ‚Ich weiß, dass du die Schritte bis zum Haus gezählt hast!‘
-              Dann war alles wieder gut.“
+              „Pia warf die Lampe weg und kletterte hinterher. Unten sagte Tom: ‚Ich habe gehört, wie du Oma alles erzählt hast.‘ Dann war alles wieder gut.“
         points:
-          - text: Pia springt nicht blind. Sie ist vorsichtig, leuchtet hinunter oder wartet auf Oma.
+          - text: "Pia wirft die Lampe nicht weg. Sie ist vorsichtig, leuchtet hinunter oder wartet auf Oma."
             source: /fortsetzen/weiterschreiben/#regel
-          - text: "Tom sagt nichts über Pias Zählen: Sie zählte auf dem Weg zum Haus, das konnte er nicht wissen."
+          - text: "Tom hat nicht gehört, was Pia Oma erzählt hat: Er war da schon unten, und das Haus ist weit weg."
             source: /fortsetzen/weiterschreiben/#regel
-          - text: Meine Fortsetzung erklärt das Klappern aus dem Dunkeln.
+          - text: "Meine Fortsetzung erklärt das Klappern aus dem Dunkeln."
             source: /fortsetzen/weiterschreiben/#regel
-          - text: Vor dem Schluss gibt es einen Höhepunkt, an dem sich klärt, was mit Tom ist.
+          - text: "Vor dem Schluss gibt es einen Höhepunkt, an dem sich klärt, was mit Tom ist."
             source: /fortsetzen/weiterschreiben/#regel
         solution: |
-          *Eine Möglichkeit:* „Otto, Pia würde nie einfach springen, und Tom weiß nichts vom Zählen. Außerdem fehlt der
-          Höhepunkt.“
+          *Eine Möglichkeit:* „Otto, Pia würde die Lampe nie wegwerfen, und Tom kann nichts gehört haben. Außerdem fehlt der Höhepunkt.“
 
           Pia hielt die Lampe über das Loch. „Tom?“, rief sie. Wieder klapperte es. Sie wartete, bis Oma neben ihr kniete, und
           dann stiegen beide vorsichtig hinab. Unten hockte Tom zwischen alten Milchkannen, die er beim Stolpern umgeworfen
@@ -182,17 +184,19 @@ blocks:
               **Auftrag der Lesebuch-Redaktion:** „Die Geschichte spielt auf dem Schulfest. Etwas Wichtiges ist plötzlich weg.
               Eine Figur, die sonst ängstlich ist, muss etwas tun.“
         points:
-          - text: In der Einleitung sind wir auf dem Schulfest, und noch fehlt nichts.
+          - text: "In der Einleitung sind wir auf dem Schulfest, und noch fehlt nichts."
             source: /aufbau/erzaehlkurve/#regel
-          - text: Was fehlt, verschwindet im Spannungsaufbau, und wo es ist, erfährt man erst am Höhepunkt.
+          - text: "Was fehlt, verschwindet im Spannungsaufbau, und wo es ist, erfährt man erst am Höhepunkt."
             source: /aufbau/kurve-pruefen/#regel
-          - text: Am Höhepunkt handelt die ängstliche Figur selbst, und man merkt ihr die Angst an.
+          - text: "Am Höhepunkt handelt die ängstliche Figur selbst, und man merkt ihr die Angst an."
             source: /fortsetzen/weiterschreiben/#regel
-          - text: Den Höhepunkt habe ich gedehnt, mit mindestens einem Satz wörtlicher Rede.
+          - text: "Den Höhepunkt habe ich gedehnt, mit mindestens einem Satz wörtlicher Rede."
             source: /spannend/hoehepunkt-dehnen/#regel
         solution: |
-          *Eine Möglichkeit:* Beim Schulfest half Mina am Kuchenstand, weil sie dort mit niemandem reden musste. Da merkte sie,
-          dass die Kasse mit dem Geld für den Klassenausflug weg war. Alle suchten, niemand fand sie. Schließlich sah Mina etwas
-          Blaues unter der Bühne, auf der gerade der Chor sang. Ihr Herz klopfte. Sie kniete sich hin, kroch unter den Vorhang
-          und streckte die Hand aus. „Halt, hier ist sie!“, rief sie so laut, dass der Chor verstummte. Am Abend durfte Mina die
-          Kasse selbst zur Lehrerin tragen.
+          *Eine Möglichkeit.* Plan: Schulfest, Kuchenstand · Kasse weg · alle suchen · Mina kriecht unter die Bühne · Kasse zurück
+
+          Beim Schulfest half Mina am Kuchenstand. Sie war so ängstlich, dass sie nicht einmal allein in den Keller ging. Da merkte
+          sie, dass die Kasse mit dem Geld für den Klassenausflug weg war. Alle suchten, niemand fand sie. Schließlich sah Mina
+          etwas Blaues unter der Bühne. Dort war es stockdunkel. Ihr Herz klopfte. Was, wenn da eine Ratte saß? Sie kniete sich
+          hin und schob den Vorhang zur Seite. Staub kitzelte in ihrer Nase. Langsam streckte sie die Hand aus. Etwas Kaltes! „Ich
+          hab sie!“, rief Mina so laut, dass oben der Chor verstummte. Am Abend trug sie die Kasse selbst zur Lehrerin.

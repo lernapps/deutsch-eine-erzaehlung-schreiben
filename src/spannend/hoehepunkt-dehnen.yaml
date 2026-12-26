@@ -19,11 +19,11 @@ blocks:
           Ein Elfmeter dauert nur wenige Sekunden. Trotzdem kann man lange davon erzählen.
       - type: single-choice
         id: gedehnt
-        text: Welche Stelle erzählt den Elfmeter gedehnt?
+        text: Bei welcher Stelle stehst du selbst mit am Elfmeterpunkt?
         options:
           - text: Am Nachmittag spielten wir, es gab einen Elfmeter, ich traf, und danach gingen wir heim.
             correct: false
-            info: Ein ganzer Nachmittag passt in einen Satz. Das ist gerafft.
+            info: Ein ganzer Nachmittag passt in einen Satz. Der Schuss ist vorbei, ehe man ihn sieht.
           - text: Ich legte den Ball hin. Ich hörte mein Herz. Drei Schritte zurück. „Jetzt“, flüsterte ich.
             correct: true
             info: Jeder kleine Schritt bekommt einen eigenen Satz.
@@ -32,8 +32,8 @@ blocks:
             info: Lang ist das, aber es erzählt nichts vom Schuss.
           - text: Ich schoss den Elfmeter, er ging hinein, und wir hatten das Spiel gewonnen.
             correct: false
-            info: "Schuss und Ergebnis in einem Satz: Das ist gerafft."
-        explanation: "Gedehnt ist nicht einfach lang. Gedehnt heißt: den wichtigen Augenblick Schritt für Schritt erzählen."
+            info: "Schuss und Ergebnis stehen in einem Satz. Man erlebt den Augenblick nicht mit."
+        explanation: "Man ist dabei, wenn der wichtige Augenblick Schritt für Schritt erzählt wird. Länge allein reicht nicht."
   - type: section
     id: regel
     title: Raffen und dehnen
@@ -83,7 +83,7 @@ blocks:
           - left: Ich schob den ersten Zweig zur Seite.
             right: kleine Handlung
           - left: Feuchte Blätter klebten kalt an meinen Fingern.
-            right: spüren, sehen, hören
+            right: Sinneseindruck
           - left: Was, wenn es ein Wildschwein war?
             right: Gedanke
           - left: „Bleib hinter mir“, flüsterte ich.
@@ -122,7 +122,7 @@ blocks:
             info: Vor und nach dem Begleitsatz fehlen die Kommas.
           - text: „Halt,“ rief Sara, „die Brücke ist morsch!“
             correct: false
-            info: Das erste Komma steht hinter dem schließenden Anführungszeichen, nicht davor.
+            info: Das erste Komma gehört hinter das schließende Anführungszeichen, nicht davor.
         explanation: "Beim eingeschobenen Begleitsatz steht: Rede, Komma, Begleitsatz, Komma, Rede."
   - type: section
     id: dein-text
@@ -131,7 +131,7 @@ blocks:
       - type: open-task
         id: dehnen-schreiben
         task: |
-          Fritz schickt dir seinen Beitrag: „Es war mein bestes Spiel, aber alle sagen, er ist langweilig.“ Überarbeite ihn:
+          Fritz schickt dir seinen Beitrag: „Es war mein bestes Spiel, aber alle sagen, mein Text ist langweilig.“ Überarbeite ihn:
           Kürze, was nur Vorbereitung ist, und dehne die Stelle, an der sich alles entscheidet.
         material:
           - type: text
@@ -140,15 +140,15 @@ blocks:
               Bus kam zu spät. Dann spielten wir. In der letzten Minute flog der Ball auf mein Tor, ich hielt ihn, und wir
               hatten gewonnen.“
         points:
-          - text: Aufstehen, Käsebrot, Handschuhe und Bus stehen zusammen in höchstens zwei Sätzen.
+          - text: "Die Vorbereitung (Aufstehen, Käsebrot, Handschuhe, Bus) braucht höchstens zwei Sätze. Was unwichtig ist, darf fehlen."
             source: /spannend/hoehepunkt-dehnen/#regel
-          - text: Der Augenblick, in dem der Ball heranfliegt, ist in mehrere kleine Schritte zerlegt.
+          - text: "Der Augenblick, in dem der Ball heranfliegt, ist in mehrere kleine Schritte zerlegt."
             source: /spannend/hoehepunkt-dehnen/#regel
-          - text: In dieser Stelle steht, was ich sehe, höre oder spüre, und ein Gedanke oder wörtliche Rede.
+          - text: "In dieser Stelle steht, was ich sehe, höre oder spüre, und ein Gedanke oder wörtliche Rede."
             source: /spannend/hoehepunkt-dehnen/#regel
-          - text: Ob ich den Ball halte, erfährt man erst im letzten Satz dieser Stelle.
+          - text: "Ob ich den Ball halte, erfährt man erst am Ende dieser Stelle, und danach steht noch ein kurzer Schluss."
             source: /spannend/hoehepunkt-dehnen/#regel
         solution: |
           *Eine Möglichkeit:* Am Samstag fuhren wir viel zu spät zum Spiel. In der letzten Minute rannte der Stürmer auf mein
           Tor zu. Er holte aus. „Hände hoch!“, schrie unser Kapitän. Der Ball flog, die Sonne blendete mich. Was, wenn ich
-          danebengriff? Ich sprang und streckte die Arme. Dann klatschte das Leder in meine Handschuhe.
+          danebengriff? Ich sprang und streckte die Arme. Dann klatschte das Leder in meine Handschuhe. Abpfiff: Wir hatten gewonnen.

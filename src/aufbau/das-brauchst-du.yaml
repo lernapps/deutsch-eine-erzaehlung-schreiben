@@ -8,11 +8,11 @@ scope: |
 blocks:
   - type: text
     text: |
-      Deine Klasse sammelt Geschichten für ein Lesebuch. Bevor du losschreibst, brauchst du einen Plan, sonst weißt du
-      mitten in der Geschichte nicht weiter.
+      Deine Klasse sammelt Geschichten für ein Lesebuch. Bevor du losschreibst, brauchst du einen Plan, sonst weißt du mitten in der
+      Geschichte nicht weiter.
 
       Kannst du das schon? Ich kann Ideen mit Cluster oder Mindmap sammeln und daraus einen **Schreibplan** machen.
-      Bei einer Geschichte kannst du die Erzählkurve als Schreibplan nutzen: Du verteilst deine Ideen auf die vier Teile.
+      Für eine Geschichte zeigt dir die nächste Seite, wie so ein Plan aussieht.
   - type: vue-component
     component: SchreibfahrplanAnzeige
     props:

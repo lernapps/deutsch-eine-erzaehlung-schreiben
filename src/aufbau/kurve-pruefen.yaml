@@ -46,7 +46,7 @@ blocks:
           Spannungsaufbau und Schluss, aber der Höhepunkt fehlt. Solche Lücken findest du, wenn du die vier Teile auf der
           Kurve abzählst.
 
-          Es gibt noch einen zweiten Fehler, bei dem alle Teile da sind: „Unser Hamster war weg, aber später fand ich ihn im
+          Es gibt noch einen zweiten Fehler, die Antwort kommt zu früh: „Unser Hamster war weg, aber später fand ich ihn im
           Schuh. Zuerst suchte ich unter dem Bett.“ Hier ist die Antwort schon da, bevor die Suche beginnt. Besser: „Plötzlich
           war er weg. Ich suchte unter dem Bett. Da raschelte es im Schuh: Er war es!“
 
@@ -185,6 +185,8 @@ blocks:
           rejected:
             - seed: 1
               answer: a
+      - type: text
+        text: Dieselben zwei Fragen helfen schon beim Planen. Leg Stichworte so, dass kein Teil fehlt und nichts zu früh kommt.
       - type: vue-component
         id: stichworte
         component: Erzaehlkurve
@@ -249,19 +251,19 @@ blocks:
         material:
           - type: text
             text: |
-              „Am Mittwoch fuhr ich mit meinem Bruder Jan Schlitten. Zum Glück bekam ich seinen Handschuh später wieder. Am
+              „Am Mittwoch fuhr ich mit meinem Bruder Jan Schlitten. Zum Glück bekam Jan seinen Handschuh später wieder. Am
               Hang kippte Jan um, und sein Handschuh flog in den Bach. Abends tranken wir Kakao.“
         points:
-          - text: "Ich habe geschrieben, dass „Zum Glück bekam ich seinen Handschuh später wieder“ den Ausgang zu früh verrät."
+          - text: "Ich habe geschrieben, dass der Satz mit „Zum Glück …“ den Ausgang zu früh verrät."
             source: /aufbau/kurve-pruefen/#regel
           - text: "Ich habe geschrieben, dass der Höhepunkt fehlt: Man erfährt nicht, wie der Handschuh aus dem Bach kommt."
             source: /aufbau/kurve-pruefen/#regel
-          - text: "In meiner Fassung ist der verratende Satz weg, und zwischen Bach und Kakao holt jemand den Handschuh heraus."
+          - text: "In meiner Fassung steht der Satz mit „Zum Glück …“ nicht mehr vor dem Höhepunkt, und zwischen Bach und Kakao holt jemand den Handschuh heraus."
             source: /aufbau/kurve-pruefen/#regel
         solution: |
           *Eine Möglichkeit:* „Paula, dein zweiter Satz verrät, dass alles gut geht. Und wie der Handschuh aus dem Bach kommt,
           fehlt.“
 
           Am Mittwoch fuhr ich mit meinem Bruder Jan Schlitten. Am Hang kippte Jan um, und sein Handschuh flog in den Bach. Er
-          trieb schnell auf das Rohr unter dem Weg zu. Ich legte mich auf den Bauch, streckte den Stock aus und angelte den
+          trieb schnell auf das Rohr unter dem Weg zu. Ich legte mich auf den Bauch, streckte einen Ast aus und angelte den
           Handschuh im letzten Augenblick heraus. Abends tranken wir Kakao.
